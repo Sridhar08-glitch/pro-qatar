@@ -1,0 +1,18 @@
+import { chromium } from "@playwright/test";
+const b = await chromium.launch({ executablePath: process.env.PW_CHROMIUM });
+const ctx = await b.newContext({ baseURL: "http://127.0.0.1:3312" });
+const p = await ctx.newPage(); p.setDefaultTimeout(80000);
+const t0 = Date.now(); const log = (m) => console.log(((Date.now() - t0) / 1000).toFixed(1), m);
+p.on("pageerror", (e) => log("pageerror " + e.message.slice(0, 300)));
+const r = await ctx.request.post("/api/auth/login", { data: { identifier: "hamad.demo@example.com", password: "Demo-Pass-2026!" } }); log("login " + r.status());
+await p.goto("/company/requested-documents", { waitUntil: "domcontentloaded" }); log("dom");
+await p.getByRole("heading", { name: "Requested documents" }).waitFor(); log("heading");
+await p.getByRole("button", { name: /^To upload/ }).click(); log("filtered");
+await p.getByRole("button", { name: "Upload", exact: true }).first().click(); log("dialog");
+const d = p.getByRole("dialog");
+await d.getByTestId("file-input").setInputFiles({ name: "document.pdf", mimeType: "application/pdf", buffer: Buffer.from("%PDF-1.4\n" + "x".repeat(3000) + "\n%%EOF") }); log("picked");
+await d.getByText("Ready to send").waitFor(); log("ready");
+await p.screenshot({ path: ".livedb-company/rd.png" });
+await d.getByRole("button", { name: "Send for review" }).click();
+await d.getByRole("heading", { name: "Sent for review" }).waitFor(); log("sent");
+await b.close();

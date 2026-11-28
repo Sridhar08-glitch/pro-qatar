@@ -1,0 +1,11 @@
+{
+  "shell": { "workspace": "مساحة عمل الشركة", "switchCompany": "تبديل الشركة", "searchEmployees": "موظف", "searchRequests": "طلب", "searchDocuments": "مستند" },
+  "fmt": {
+    "days": "{count, plural, one {يوم واحد} two {يومان} few {# أيام} other {# يوماً}}",
+    "expired": "منتهية",
+    "expiredAgo": "منتهية منذ {count, plural, one {يوم واحد} two {يومين} few {# أيام} other {# يوماً}}",
+    "expiresToday": "تنتهي اليوم",
+    "inDays": "بعد {count, plural, one {يوم واحد} two {يومين} few {# أيام} other {# يوماً}}"
+  },
+  "state": { "errorTitle": "حدث خطأ ما", "errorText": "تعذّر تحميل هذه الصفحة. تحقق من اتصالك وحاول مرة أخرى.", "retry": "حاول مرة أخرى", "loading": "جارٍ التحميل" }
+}

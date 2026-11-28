@@ -1,0 +1,820 @@
+{
+ "brand": {
+  "name": "ProQatar",
+  "tagline": {
+   "en": "Every government service for your business, handled.",
+   "ar": "كل الخدمات الحكومية لأعمالك، نتولاها عنك."
+  },
+  "phone": "+974 4400 0000",
+  "whatsapp": "+974 5500 0000",
+  "email": "hello@proqatar.example",
+  "address": {
+   "en": "West Bay, Doha, Qatar",
+   "ar": "الخليج الغربي، الدوحة، قطر"
+  },
+  "disclaimer": {
+   "en": "ProQatar is a private PRO service provider. It is not a government entity and is not affiliated with any ministry. Government fees are paid at cost, with receipts.",
+   "ar": "برو قطر مزوّد خاص لخدمات المعقّبين، وليست جهة حكومية ولا تتبع أي وزارة. تُسدَّد الرسوم الحكومية بالتكلفة الفعلية مع الإيصالات."
+  }
+ },
+ "officers": [
+  {
+   "id": "o1",
+   "name": "Fatima Al-Mansouri",
+   "ar": "فاطمة المنصوري",
+   "initials": "FM",
+   "role": {
+    "en": "Senior PRO officer",
+    "ar": "معقّب أول"
+   },
+   "hue": 340
+  },
+  {
+   "id": "o2",
+   "name": "Omar Haddad",
+   "ar": "عمر حداد",
+   "initials": "OH",
+   "role": {
+    "en": "PRO officer",
+    "ar": "معقّب"
+   },
+   "hue": 210
+  },
+  {
+   "id": "o3",
+   "name": "Priya Nair",
+   "ar": "بريا ناير",
+   "initials": "PN",
+   "role": {
+    "en": "Labour specialist",
+    "ar": "أخصائية العمل"
+   },
+   "hue": 150
+  },
+  {
+   "id": "o4",
+   "name": "Khalid Al-Sulaiti",
+   "ar": "خالد السليطي",
+   "initials": "KS",
+   "role": {
+    "en": "Licensing specialist",
+    "ar": "أخصائي التراخيص"
+   },
+   "hue": 30
+  },
+  {
+   "id": "o5",
+   "name": "Mariam Yousef",
+   "ar": "مريم يوسف",
+   "initials": "MY",
+   "role": {
+    "en": "Customer care",
+    "ar": "خدمة العملاء"
+   },
+   "hue": 270
+  }
+ ],
+ "company": {
+  "id": "c-001",
+  "name": "Demo Trading W.L.L.",
+  "ar": "ديمو للتجارة ذ.م.م",
+  "plan": "business-care",
+  "officer": "o1",
+  "since": "2025-10-02",
+  "cr": {
+   "no": "123456",
+   "expiry": "2027-02-28"
+  },
+  "licence": {
+   "no": "L-778120",
+   "expiry": "2027-01-06"
+  },
+  "establishment": {
+   "no": "E-224411",
+   "expiry": "2027-06-26"
+  },
+  "tax": {
+   "no": "T-90551",
+   "expiry": "2027-10-02"
+  },
+  "chamber": {
+   "no": "QC-30981",
+   "expiry": "2026-12-14"
+  },
+  "contact": {
+   "name": "Hamad Al-Kuwari",
+   "ar": "حمد الكواري",
+   "role": "Managing director",
+   "phone": "+974 5555 0123",
+   "email": "hamad@demo-trading.example"
+  },
+  "address": {
+   "en": "Building 14, Street 230, Industrial Area, Doha",
+   "ar": "مبنى 14، شارع 230، المنطقة الصناعية، الدوحة"
+  },
+  "compliance": 82,
+  "wallet": 4250,
+  "walletCurrency": "QAR"
+ },
+ "employees": [
+  {
+   "id": "e01",
+   "name": "Ahmed Ibrahim",
+   "ar": "أحمد إبراهيم",
+   "title": "Operations manager",
+   "nat": "Egypt",
+   "dept": "Operations",
+   "qid": "2840•••••12",
+   "qidExpiry": "2026-12-05",
+   "passportExpiry": "2028-08-27",
+   "healthExpiry": "2026-12-27",
+   "workPermit": "valid",
+   "status": "active",
+   "phone": "+974 5512 0001"
+  },
+  {
+   "id": "e02",
+   "name": "Sanjay Kumar",
+   "ar": "سانجاي كومار",
+   "title": "Warehouse supervisor",
+   "nat": "India",
+   "dept": "Logistics",
+   "qid": "2851•••••07",
+   "qidExpiry": "2027-01-23",
+   "passportExpiry": "2028-01-10",
+   "healthExpiry": "2027-01-23",
+   "workPermit": "valid",
+   "status": "active",
+   "phone": "+974 5512 0002"
+  },
+  {
+   "id": "e03",
+   "name": "Maria Santos",
+   "ar": "ماريا سانتوس",
+   "title": "Accountant",
+   "nat": "Philippines",
+   "dept": "Finance",
+   "qid": "2863•••••44",
+   "qidExpiry": "2027-04-02",
+   "passportExpiry": "2029-05-16",
+   "healthExpiry": "2027-04-02",
+   "workPermit": "valid",
+   "status": "active",
+   "phone": "+974 5512 0003"
+  },
+  {
+   "id": "e04",
+   "name": "Rahim Uddin",
+   "ar": "رحيم الدين",
+   "title": "Driver",
+   "nat": "Bangladesh",
+   "dept": "Logistics",
+   "qid": "2870•••••31",
+   "qidExpiry": "2026-11-20",
+   "passportExpiry": "2027-10-22",
+   "healthExpiry": "2026-11-20",
+   "workPermit": "expired",
+   "status": "action",
+   "phone": "+974 5512 0004"
+  },
+  {
+   "id": "e05",
+   "name": "Nasser Al-Thani",
+   "ar": "ناصر آل ثاني",
+   "title": "Sales executive",
+   "nat": "Qatar",
+   "dept": "Sales",
+   "qid": "2910•••••88",
+   "qidExpiry": "2030-09-26",
+   "passportExpiry": "2031-01-04",
+   "healthExpiry": "2029-05-14",
+   "workPermit": "valid",
+   "status": "active",
+   "phone": "+974 5512 0005"
+  },
+  {
+   "id": "e06",
+   "name": "Joseph Mathew",
+   "ar": "جوزيف ماثيو",
+   "title": "Site engineer",
+   "nat": "India",
+   "dept": "Projects",
+   "qid": "2845•••••63",
+   "qidExpiry": "2026-12-19",
+   "passportExpiry": "2027-08-13",
+   "healthExpiry": "2026-12-19",
+   "workPermit": "valid",
+   "status": "active",
+   "phone": "+974 5512 0006"
+  },
+  {
+   "id": "e07",
+   "name": "Layla Hassan",
+   "ar": "ليلى حسن",
+   "title": "HR coordinator",
+   "nat": "Jordan",
+   "dept": "HR",
+   "qid": "2879•••••15",
+   "qidExpiry": "2027-09-23",
+   "passportExpiry": "2029-11-30",
+   "healthExpiry": "2027-09-23",
+   "workPermit": "valid",
+   "status": "active",
+   "phone": "+974 5512 0007"
+  },
+  {
+   "id": "e08",
+   "name": "Ali Raza",
+   "ar": "علي رضا",
+   "title": "Technician",
+   "nat": "Pakistan",
+   "dept": "Operations",
+   "qid": "2866•••••52",
+   "qidExpiry": "2027-02-08",
+   "passportExpiry": "2027-03-26",
+   "healthExpiry": "2027-02-08",
+   "workPermit": "valid",
+   "status": "active",
+   "phone": "+974 5512 0008"
+  },
+  {
+   "id": "e09",
+   "name": "Grace Wanjiru",
+   "ar": "غريس وانجيرو",
+   "title": "Receptionist",
+   "nat": "Kenya",
+   "dept": "Admin",
+   "qid": "2881•••••29",
+   "qidExpiry": "2027-06-02",
+   "passportExpiry": "2028-12-15",
+   "healthExpiry": "2027-06-02",
+   "workPermit": "valid",
+   "status": "active",
+   "phone": "+974 5512 0009"
+  },
+  {
+   "id": "e10",
+   "name": "Tariq Mahmoud",
+   "ar": "طارق محمود",
+   "title": "Procurement officer",
+   "nat": "Egypt",
+   "dept": "Procurement",
+   "qid": "2858•••••70",
+   "qidExpiry": "2026-12-11",
+   "passportExpiry": "2028-05-09",
+   "healthExpiry": "2026-12-11",
+   "workPermit": "valid",
+   "status": "active",
+   "phone": "+974 5512 0010"
+  },
+  {
+   "id": "e11",
+   "name": "Dinesh Perera",
+   "ar": "دينيش بيريرا",
+   "title": "Warehouse assistant",
+   "nat": "Sri Lanka",
+   "dept": "Logistics",
+   "qid": "2874•••••96",
+   "qidExpiry": "2027-07-24",
+   "passportExpiry": "2028-07-28",
+   "healthExpiry": "2027-07-24",
+   "workPermit": "pending",
+   "status": "new",
+   "phone": "+974 5512 0011"
+  },
+  {
+   "id": "e12",
+   "name": "Yusuf Demir",
+   "ar": "يوسف دمير",
+   "title": "Marketing specialist",
+   "nat": "Turkey",
+   "dept": "Sales",
+   "qid": "2886•••••38",
+   "qidExpiry": "2027-11-27",
+   "passportExpiry": "2029-04-24",
+   "healthExpiry": "2027-11-27",
+   "workPermit": "valid",
+   "status": "active",
+   "phone": "+974 5512 0012"
+  }
+ ],
+ "requests": [
+  {
+   "id": "r01",
+   "ref": "PQ-24817",
+   "svc": "rp-renew",
+   "who": "e04",
+   "stage": 2,
+   "status": "needs-docs",
+   "opened": "2026-11-24",
+   "eta": "2026-12-01",
+   "by": "o2",
+   "fee": 250,
+   "gov": 300,
+   "paid": false,
+   "note": "Passport copy is blurred. Please upload a clear photo."
+  },
+  {
+   "id": "r02",
+   "ref": "PQ-24790",
+   "svc": "work-visa",
+   "who": "e11",
+   "stage": 4,
+   "status": "waiting",
+   "opened": "2026-11-17",
+   "eta": "2026-12-02",
+   "by": "o3",
+   "fee": 650,
+   "gov": 500,
+   "paid": true,
+   "note": "Approved by the labour office, waiting for the visa slip."
+  },
+  {
+   "id": "r03",
+   "ref": "PQ-24771",
+   "svc": "cl-renew",
+   "who": "company",
+   "stage": 3,
+   "status": "in-progress",
+   "opened": "2026-11-21",
+   "eta": "2026-11-29",
+   "by": "o4",
+   "fee": 450,
+   "gov": 2000,
+   "paid": true,
+   "note": "Submitted. The inspector visit is not needed."
+  },
+  {
+   "id": "r04",
+   "ref": "PQ-24755",
+   "svc": "hc-new",
+   "who": "e06",
+   "stage": 5,
+   "status": "ready",
+   "opened": "2026-11-22",
+   "eta": "2026-11-26",
+   "by": "o2",
+   "fee": 150,
+   "gov": 100,
+   "paid": true,
+   "note": "Card is ready. Delivery to your office tomorrow morning."
+  },
+  {
+   "id": "r05",
+   "ref": "PQ-24702",
+   "svc": "rp-renew",
+   "who": "e10",
+   "stage": 4,
+   "status": "waiting",
+   "opened": "2026-11-20",
+   "eta": "2026-11-28",
+   "by": "o2",
+   "fee": 250,
+   "gov": 300,
+   "paid": true,
+   "note": ""
+  },
+  {
+   "id": "r06",
+   "ref": "PQ-24688",
+   "svc": "chamber-renew",
+   "who": "company",
+   "stage": 2,
+   "status": "needs-docs",
+   "opened": "2026-11-23",
+   "eta": "2026-11-30",
+   "by": "o4",
+   "fee": 300,
+   "gov": 1500,
+   "paid": false,
+   "note": "We need the signed membership form."
+  },
+  {
+   "id": "r07",
+   "ref": "PQ-24610",
+   "svc": "transfer",
+   "who": "e08",
+   "stage": 6,
+   "status": "done",
+   "opened": "2026-11-08",
+   "eta": "2026-11-23",
+   "by": "o3",
+   "fee": 500,
+   "gov": 0,
+   "paid": true,
+   "note": ""
+  },
+  {
+   "id": "r08",
+   "ref": "PQ-24577",
+   "svc": "contract-auth",
+   "who": "e12",
+   "stage": 6,
+   "status": "done",
+   "opened": "2026-11-04",
+   "eta": "2026-11-14",
+   "by": "o3",
+   "fee": 120,
+   "gov": 50,
+   "paid": true,
+   "note": ""
+  },
+  {
+   "id": "r09",
+   "ref": "PQ-24832",
+   "svc": "rp-renew",
+   "who": "e01",
+   "stage": 1,
+   "status": "in-progress",
+   "opened": "2026-11-26",
+   "eta": "2026-12-02",
+   "by": "o2",
+   "fee": 250,
+   "gov": 300,
+   "paid": false,
+   "note": "Request received today. We will start with the document check."
+  }
+ ],
+ "invoices": [
+  {
+   "no": "INV-2026-0451",
+   "date": "2026-11-24",
+   "items": "Residence renewal (Rahim Uddin)",
+   "fee": 250,
+   "gov": 300,
+   "status": "unpaid"
+  },
+  {
+   "no": "INV-2026-0447",
+   "date": "2026-11-17",
+   "items": "Work visa (Dinesh Perera)",
+   "fee": 650,
+   "gov": 500,
+   "status": "paid"
+  },
+  {
+   "no": "INV-2026-0440",
+   "date": "2026-11-21",
+   "items": "Commercial licence renewal",
+   "fee": 450,
+   "gov": 2000,
+   "status": "paid"
+  },
+  {
+   "no": "INV-2026-0432",
+   "date": "2026-11-22",
+   "items": "Health card (Joseph Mathew)",
+   "fee": 150,
+   "gov": 100,
+   "status": "paid"
+  },
+  {
+   "no": "INV-2026-0419",
+   "date": "2026-11-08",
+   "items": "Employer transfer (Ali Raza)",
+   "fee": 500,
+   "gov": 0,
+   "status": "paid"
+  },
+  {
+   "no": "INV-2026-0402",
+   "date": "2026-11-04",
+   "items": "Contract authentication (Yusuf Demir)",
+   "fee": 120,
+   "gov": 50,
+   "status": "paid"
+  }
+ ],
+ "documents": [
+  {
+   "id": "d1",
+   "name": "Commercial registration",
+   "kind": "company",
+   "expiry": "2027-02-28",
+   "status": "valid"
+  },
+  {
+   "id": "d2",
+   "name": "Commercial licence",
+   "kind": "company",
+   "expiry": "2027-01-06",
+   "status": "expiring"
+  },
+  {
+   "id": "d3",
+   "name": "Establishment card",
+   "kind": "company",
+   "expiry": "2027-06-26",
+   "status": "valid"
+  },
+  {
+   "id": "d4",
+   "name": "Tax card",
+   "kind": "company",
+   "expiry": "2027-10-02",
+   "status": "valid"
+  },
+  {
+   "id": "d5",
+   "name": "Qatar Chamber certificate",
+   "kind": "company",
+   "expiry": "2026-12-14",
+   "status": "expiring"
+  },
+  {
+   "id": "d6",
+   "name": "Lease contract",
+   "kind": "company",
+   "expiry": "2027-04-25",
+   "status": "valid"
+  },
+  {
+   "id": "d7",
+   "name": "Authorised signatory QID",
+   "kind": "company",
+   "expiry": "2027-10-02",
+   "status": "valid"
+  },
+  {
+   "id": "d8",
+   "name": "Power of attorney to ProQatar",
+   "kind": "company",
+   "expiry": "2028-04-29",
+   "status": "valid"
+  }
+ ],
+ "notifications": [
+  {
+   "id": "n1",
+   "tone": "bad",
+   "en": "Rahim Uddin's QID and health card expired 6 days ago",
+   "ar": "انتهت بطاقة رحيم الدين وبطاقته الصحية منذ 6 أيام",
+   "when": "09:12"
+  },
+  {
+   "id": "n2",
+   "tone": "warn",
+   "en": "Ahmed Ibrahim's QID expires in 9 days: renew now",
+   "ar": "تنتهي إقامة أحمد إبراهيم بعد 9 أيام: جدّد الآن",
+   "when": "08:40"
+  },
+  {
+   "id": "n3",
+   "tone": "warn",
+   "en": "Qatar Chamber certificate expires in 18 days",
+   "ar": "تنتهي شهادة غرفة قطر بعد 18 يوماً",
+   "when": "Yesterday"
+  },
+  {
+   "id": "n4",
+   "tone": "ok",
+   "en": "Health card for Joseph Mathew is ready",
+   "ar": "البطاقة الصحية لجوزيف ماثيو جاهزة",
+   "when": "Yesterday"
+  },
+  {
+   "id": "n5",
+   "tone": "info",
+   "en": "Fatima uploaded the receipt for your licence renewal",
+   "ar": "رفعت فاطمة إيصال تجديد الرخصة",
+   "when": "2 days ago"
+  }
+ ],
+ "plans": [
+  {
+   "id": "payg",
+   "en": "Pay as you go",
+   "ar": "الدفع عند الطلب",
+   "price": 0,
+   "unit": {
+    "en": "per request",
+    "ar": "لكل طلب"
+   },
+   "points": {
+    "en": [
+     "Pick any service",
+     "Our fee plus government fees at cost",
+     "Track every step online",
+     "WhatsApp updates"
+    ],
+    "ar": [
+     "اختر أي خدمة",
+     "رسومنا مع الرسوم الحكومية بالتكلفة",
+     "تابع كل خطوة عبر الإنترنت",
+     "تحديثات واتساب"
+    ]
+   }
+  },
+  {
+   "id": "business-care",
+   "en": "Business Care",
+   "ar": "رعاية الأعمال",
+   "price": 750,
+   "unit": {
+    "en": "per month",
+    "ar": "شهرياً"
+   },
+   "popular": true,
+   "points": {
+    "en": [
+     "A dedicated PRO officer",
+     "Expiry radar for every employee",
+     "Up to 10 requests a month",
+     "Compliance report each month",
+     "Priority handling"
+    ],
+    "ar": [
+     "معقّب مخصص لك",
+     "رادار انتهاء الوثائق لكل موظف",
+     "حتى 10 طلبات شهرياً",
+     "تقرير امتثال شهري",
+     "أولوية في المعالجة"
+    ]
+   }
+  },
+  {
+   "id": "enterprise",
+   "en": "Enterprise",
+   "ar": "المؤسسات",
+   "price": null,
+   "unit": {
+    "en": "custom",
+    "ar": "حسب الاتفاق"
+   },
+   "points": {
+    "en": [
+     "Unlimited requests",
+     "On-site PRO desk",
+     "Approval workflows and roles",
+     "API and reports for finance",
+     "Account manager"
+    ],
+    "ar": [
+     "طلبات غير محدودة",
+     "مكتب معقّب في موقعكم",
+     "سير موافقات وصلاحيات",
+     "تقارير وواجهة برمجة للمالية",
+     "مدير حساب"
+    ]
+   }
+  }
+ ],
+ "clients": [
+  {
+   "id": "c-001",
+   "name": "Demo Trading W.L.L.",
+   "plan": "business-care",
+   "employees": 12,
+   "open": 9,
+   "nextExpiry": -6,
+   "outstanding": 250,
+   "officer": "o1",
+   "score": 82,
+   "since": "2025-10-02",
+   "city": "Doha"
+  },
+  {
+   "id": "c-002",
+   "name": "Gulf Horizon Contracting",
+   "plan": "enterprise",
+   "employees": 148,
+   "open": 31,
+   "nextExpiry": 3,
+   "outstanding": 18400,
+   "officer": "o3",
+   "score": 71,
+   "since": "2024-05-30",
+   "city": "Doha"
+  },
+  {
+   "id": "c-003",
+   "name": "Pearl Logistics Co.",
+   "plan": "business-care",
+   "employees": 46,
+   "open": 12,
+   "nextExpiry": 7,
+   "outstanding": 2200,
+   "officer": "o2",
+   "score": 88,
+   "since": "2025-03-26",
+   "city": "Al Wakrah"
+  },
+  {
+   "id": "c-004",
+   "name": "Sidra Catering Services",
+   "plan": "payg",
+   "employees": 21,
+   "open": 4,
+   "nextExpiry": 12,
+   "outstanding": 0,
+   "officer": "o2",
+   "score": 76,
+   "since": "2026-06-29",
+   "city": "Doha"
+  },
+  {
+   "id": "c-005",
+   "name": "Alnoor Medical Supplies",
+   "plan": "business-care",
+   "employees": 18,
+   "open": 3,
+   "nextExpiry": 25,
+   "outstanding": 0,
+   "officer": "o1",
+   "score": 93,
+   "since": "2025-11-11",
+   "city": "Doha"
+  },
+  {
+   "id": "c-006",
+   "name": "Barwa Interiors W.L.L.",
+   "plan": "payg",
+   "employees": 9,
+   "open": 2,
+   "nextExpiry": 40,
+   "outstanding": 650,
+   "officer": "o4",
+   "score": 90,
+   "since": "2026-08-23",
+   "city": "Doha"
+  },
+  {
+   "id": "c-007",
+   "name": "Lusail Tech Partners",
+   "plan": "business-care",
+   "employees": 27,
+   "open": 8,
+   "nextExpiry": 5,
+   "outstanding": 980,
+   "officer": "o3",
+   "score": 69,
+   "since": "2026-02-24",
+   "city": "Lusail"
+  },
+  {
+   "id": "c-008",
+   "name": "Desert Rose Trading",
+   "plan": "payg",
+   "employees": 6,
+   "open": 1,
+   "nextExpiry": 61,
+   "outstanding": 0,
+   "officer": "o5",
+   "score": 95,
+   "since": "2026-09-27",
+   "city": "Doha"
+  },
+  {
+   "id": "c-009",
+   "name": "Qatar Green Farms",
+   "plan": "business-care",
+   "employees": 34,
+   "open": 6,
+   "nextExpiry": 14,
+   "outstanding": 1100,
+   "officer": "o4",
+   "score": 84,
+   "since": "2025-06-24",
+   "city": "Al Khor"
+  },
+  {
+   "id": "c-010",
+   "name": "Corniche Hospitality Group",
+   "plan": "enterprise",
+   "employees": 212,
+   "open": 44,
+   "nextExpiry": 2,
+   "outstanding": 26750,
+   "officer": "o3",
+   "score": 64,
+   "since": "2023-08-14",
+   "city": "Doha"
+  },
+  {
+   "id": "c-011",
+   "name": "Falcon Auto Services",
+   "plan": "payg",
+   "employees": 14,
+   "open": 2,
+   "nextExpiry": 33,
+   "outstanding": 0,
+   "officer": "o5",
+   "score": 87,
+   "since": "2026-07-29",
+   "city": "Doha"
+  },
+  {
+   "id": "c-012",
+   "name": "Nile Valley Consulting",
+   "plan": "payg",
+   "employees": 5,
+   "open": 1,
+   "nextExpiry": 88,
+   "outstanding": 0,
+   "officer": "o5",
+   "score": 97,
+   "since": "2026-10-27",
+   "city": "Doha"
+  }
+ ]
+}

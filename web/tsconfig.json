@@ -1,0 +1,55 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": false,
+    "skipLibCheck": true,
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "forceConsistentCasingInFileNames": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".next-company-mock/types/**/*.ts",
+    ".next-company/types/**/*.ts",
+    ".next-live/types/**/*.ts",
+    ".next-personal/types/**/*.ts",
+    ".next-site-dev/types/**/*.ts",
+    ".next-site/types/**/*.ts",
+    ".next-staff-mock/types/**/*.ts",
+    ".next-staff/types/**/*.ts",
+    ".next-verify/types/**/*.ts",
+    ".next/types/**/*.ts",
+    "next-env.d.ts",
+    ".next-company-dev/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    ".next-site",
+    ".livedb-site"
+  ]
+}

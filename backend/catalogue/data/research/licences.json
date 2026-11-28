@@ -1,0 +1,1677 @@
+{
+ "category": "licences",
+ "retrieved_on": "2026-11-26",
+ "services": [
+  {
+   "id": "cl-new",
+   "official_name": {
+    "en": "Commercial licence issue (Business License Issuance Service)",
+    "ar": "إصدار الرخصة التجارية"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "Single Window (singlewindow.gov.qa) run by MOCI",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Commercial licence (commercial permit) issue",
+     "amount_qar": 500,
+     "unit": "per licence, annual",
+     "conditions": "Standard fee; home-based business is QAR 300 for the licence part (MD 60 of 2024); each additional activity costs extra",
+     "source": 1
+    },
+    {
+     "label": "Establishment registration (establishment ID), issued automatically with the new licence",
+     "amount_qar": 200,
+     "unit": "per establishment",
+     "conditions": "Reported in secondary sources; confirm on Single Window",
+     "source": 9
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Annual licence (secondary sources); the CR itself may run 1 to 5 years",
+   "processing_time": {
+    "official": "Not stated officially",
+    "typical_days": [
+     1,
+     5
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration (CR)",
+     "name_ar": "السجل التجاري",
+     "notes": "Issued before the licence; same Single Window account",
+     "mandatory": true,
+     "source": 1
+    },
+    {
+     "key": "lease",
+     "name_en": "Premises lease or title deed",
+     "name_ar": "عقد الإيجار / سند الملكية",
+     "notes": "Lease should be registered with the Ministry of Municipality (see property.json). One guide advises getting initial approval from the Commercial Licences Section before signing the lease",
+     "mandatory": true,
+     "source": 1
+    },
+    {
+     "key": "floor",
+     "name_en": "Floor plan of premises",
+     "name_ar": "مخطط الموقع",
+     "notes": "",
+     "mandatory": false,
+     "source": 1
+    },
+    {
+     "key": "tn",
+     "name_en": "Trade-name reservation confirmation",
+     "name_ar": "حجز الاسم التجاري",
+     "notes": "",
+     "mandatory": true,
+     "source": 1
+    },
+    {
+     "key": "boo",
+     "name_en": "Beneficial-owner declaration",
+     "name_ar": "إقرار المستفيد الحقيقي",
+     "notes": "",
+     "mandatory": true,
+     "source": 1
+    },
+    {
+     "key": "plan",
+     "name_en": "Business plan",
+     "name_ar": "خطة العمل",
+     "notes": "Listed in one secondary guide only",
+     "mandatory": false,
+     "source": 1
+    },
+    {
+     "key": "cd",
+     "name_en": "Civil Defence certificate (final licence stage)",
+     "name_ar": "شهادة الدفاع المدني",
+     "notes": "Needed for 250 sqm or more or if the activity requires it; submitted to turn the provisional licence into the final one",
+     "mandatory": false,
+     "source": 1
+    }
+   ],
+   "steps": [
+    "Reserve trade name",
+    "Obtain CR through Business Establishment Service",
+    "Submit Business License Issuance Service with premises documents",
+    "Pay fee on approval",
+    "Receive licence certificate electronically; submit outstanding documents (Civil Defence, building completion) for the final licence"
+   ],
+   "conditions_and_exceptions": [
+    "Documents issued abroad must be attested and translated into Arabic",
+    "Activity-specific external approvals needed for regulated activities",
+    "Decision 25 of 2026 reportedly requires a separate e-commerce licence for online selling (secondary, unverified)",
+    "Home business, cloud kitchen and provisional/under-construction licences are separate routes"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qatarliving.com/en/article/commercial-licences-permits-qatar-where-to-find-rules",
+     "type": "secondary",
+     "title": "Qatar Living: Commercial Licences and Permits in Qatar: The Rules",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://marhaba.qa/lower-fees-easier-procedures-and-more-categories-for-home-businesses/",
+     "type": "secondary",
+     "title": "Marhaba: lower fees for home businesses (MD 60 of 2024)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 4,
+     "url": "https://thepeninsulaqatar.com/article/09/07/2026/moci-highlights-commercial-registration-and-licensing-framework-to-support-investment-growth",
+     "type": "secondary",
+     "title": "The Peninsula, 9 Jul 2026: MOCI commercial registration and licensing framework",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 9,
+     "url": "https://www.qatarliving.com/en/article/opening-restaurant-qatar-licenses-health-permits",
+     "type": "secondary",
+     "title": "Qatar Living: Opening a restaurant in Qatar, licences and health permits",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "The QAR 500 fee and Single Window route agree across several secondary sources including a July 2026 news piece quoting MOCI; no official page could be opened.",
+   "needs_human_verification": [
+    "Confirm current licence fee per activity type and fee for additional activities on Single Window",
+    "Confirm the licence validity (1 year vs multi-year)",
+    "Exact document list per legal form",
+    "Whether the fee is paid before or after approval"
+   ],
+   "changes_vs_catalogue": "Catalogue fee 900 is our own price scale; the government fee is about QAR 500 (QAR 300 home-business licence). Catalogue docs (cr, lease, est) are incomplete: add trade-name confirmation, beneficial-owner declaration, floor plan, Civil Defence (final stage). The establishment card is issued automatically with the licence, not a prerequisite."
+  },
+  {
+   "id": "cl-renew",
+   "official_name": {
+    "en": "Commercial licence renewal (Comprehensive Renewal)",
+    "ar": "تجديد الرخصة التجارية"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "Single Window (singlewindow.gov.qa) run by MOCI",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Commercial permit/licence renewal",
+     "amount_qar": 500,
+     "unit": "per year",
+     "conditions": "Per secondary guide 2026; home-business licence renewal is QAR 200 under MD 60 of 2024",
+     "source": 3
+    },
+    {
+     "label": "CR renewal, one main activity",
+     "amount_qar": 500,
+     "unit": "per year",
+     "conditions": "Plus QAR 300 per additional activity and QAR 100 per branch CR",
+     "source": 3
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Qatar Chamber membership renewal (usually paid in the same renewal)",
+     "amount_qar": 500,
+     "unit": "per year",
+     "conditions": "LLC and partnerships; see chamber-renew",
+     "source": 5
+    }
+   ],
+   "validity": "CR validity 1 to 5 years; licence annual per secondary",
+   "processing_time": {
+    "official": "About one day on Single Window per secondary guide",
+    "typical_days": [
+     1,
+     2
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Valid CR",
+     "name_ar": "السجل التجاري",
+     "notes": "",
+     "mandatory": true,
+     "source": 3
+    },
+    {
+     "key": "lease",
+     "name_en": "Valid lease/premises documents",
+     "name_ar": "عقد الإيجار",
+     "notes": "Lease must be valid and registered",
+     "mandatory": true,
+     "source": 3
+    },
+    {
+     "key": "cd",
+     "name_en": "Valid Civil Defence certificate where required",
+     "name_ar": "شهادة الدفاع المدني",
+     "notes": "",
+     "mandatory": false,
+     "source": 3
+    }
+   ],
+   "steps": [
+    "Log in to Single Window",
+    "Select Comprehensive Renewal",
+    "Pay CR, permit and Chamber fees",
+    "Download renewed documents"
+   ],
+   "conditions_and_exceptions": [
+    "Renew within the 30 days before expiry",
+    "Combined CR, permit and Chamber renewal can exceed QAR 1,000"
+   ],
+   "penalties_for_late_renewal": "No grace period; fees are charged from the expiry date for the full period; an unrenewed CR may be deleted after 90 days from notification (secondary).",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qatarliving.com/en/article/commercial-licences-permits-qatar-where-to-find-rules",
+     "type": "secondary",
+     "title": "Qatar Living: Commercial Licences and Permits in Qatar: The Rules",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 3,
+     "url": "https://www.qatarliving.com/en/article/commercial-registration-cr-renewal-amendments-qatar",
+     "type": "secondary",
+     "title": "Qatar Living: CR renewal and amendments 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://marhaba.qa/lower-fees-easier-procedures-and-more-categories-for-home-businesses/",
+     "type": "secondary",
+     "title": "Marhaba: lower fees for home businesses (MD 60 of 2024)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 5,
+     "url": "https://www.gulf-times.com/article/692854/qatar/qatar-chamber-implements-fees-reduction",
+     "type": "secondary",
+     "title": "Gulf Times: Qatar Chamber implements fees reduction (effective 20 Oct 2024)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Two secondary 2026 sources agree on 500 plus 500; official page not opened.",
+   "needs_human_verification": [
+    "Official renewal fee by activity",
+    "Late-renewal fine amount, if any",
+    "Whether Comprehensive Renewal also renews the establishment registration"
+   ],
+   "changes_vs_catalogue": "Catalogue fee 450 is our price scale. Documents: est is not normally re-uploaded; verify. Add the 90-day deletion warning."
+  },
+  {
+   "id": "cl-amend",
+   "official_name": {
+    "en": "Commercial licence / CR amendment (activity, address, partners)",
+    "ar": "تعديل الرخصة التجارية / السجل التجاري"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "Single Window (singlewindow.gov.qa) run by MOCI",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "CR amendment",
+     "amount_qar": 300,
+     "unit": "per request",
+     "conditions": "Secondary",
+     "source": 3
+    },
+    {
+     "label": "Additional business activity on CR",
+     "amount_qar": 300,
+     "unit": "per activity, annual",
+     "conditions": "Secondary",
+     "source": 3
+    },
+    {
+     "label": "Commercial permit amendment",
+     "amount_qar": 100,
+     "unit": "per request",
+     "conditions": "Secondary",
+     "source": 3
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": "Not stated",
+    "typical_days": [
+     1,
+     5
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration (CR)",
+     "name_ar": "السجل التجاري",
+     "notes": "Issued before the licence; same Single Window account",
+     "mandatory": true,
+     "source": 1
+    },
+    {
+     "key": "lease",
+     "name_en": "New lease (for address change)",
+     "name_ar": "عقد الإيجار",
+     "notes": "",
+     "mandatory": false,
+     "source": 1
+    },
+    {
+     "key": "act",
+     "name_en": "Activity details and approvals for new activity",
+     "name_ar": "",
+     "notes": "Regulated activities need external approval",
+     "mandatory": false,
+     "source": 1
+    }
+   ],
+   "steps": [
+    "Open the Single Window amendment service",
+    "Attach documents and pay",
+    "Receive updated certificate"
+   ],
+   "conditions_and_exceptions": [
+    "Changes to capital, partners or articles go through a separate MOCI company-amendment route"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 3,
+     "url": "https://www.qatarliving.com/en/article/commercial-registration-cr-renewal-amendments-qatar",
+     "type": "secondary",
+     "title": "Qatar Living: CR renewal and amendments 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 1,
+     "url": "https://www.qatarliving.com/en/article/commercial-licences-permits-qatar-where-to-find-rules",
+     "type": "secondary",
+     "title": "Qatar Living: Commercial Licences and Permits in Qatar: The Rules",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Fees come from one secondary source only.",
+   "needs_human_verification": [
+    "Official amendment fees and documents by amendment type"
+   ],
+   "changes_vs_catalogue": "Catalogue fee 600 is our price scale; government fee about QAR 300 plus QAR 100 permit."
+  },
+  {
+   "id": "est-new",
+   "official_name": {
+    "en": "Establishment registration / card issue",
+    "ar": "تسجيل المنشأة / بطاقة المنشأة"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Issued automatically with the new licence on Single Window (MOCI with Ministry of Interior); establishment services in the MOI Metrash app",
+    "ar": "وزارة التجارة والصناعة بالتعاون مع وزارة الداخلية"
+   },
+   "status": "merged",
+   "channel": "Single Window; MOI Metrash app (old Metrash2 app discontinued 1 Mar 2025)",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Establishment ID issue",
+     "amount_qar": 200,
+     "unit": "per establishment",
+     "conditions": "Issued automatically with the new commercial licence; paid on Single Window",
+     "source": 9
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Linked to the licence; automatic renewal announced by MOCI and MOI (seen in search result)",
+   "processing_time": {
+    "official": "Issued with licence",
+    "typical_days": [
+     1,
+     2
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration (CR)",
+     "name_ar": "السجل التجاري",
+     "notes": "Issued before the licence; same Single Window account",
+     "mandatory": true,
+     "source": 1
+    },
+    {
+     "key": "signatory",
+     "name_en": "Authorised signatory details",
+     "name_ar": "",
+     "notes": "Managed in Metrash",
+     "mandatory": false,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Apply for commercial licence; establishment registration is created automatically",
+    "Manage signatories and establishment services in Metrash"
+   ],
+   "conditions_and_exceptions": [
+    "In the normal case the establishment card is no longer a separate MOI counter application"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 9,
+     "url": "https://www.qatarliving.com/en/article/opening-restaurant-qatar-licenses-health-permits",
+     "type": "secondary",
+     "title": "Qatar Living: Opening a restaurant in Qatar, licences and health permits",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 15,
+     "url": "https://www.qatarliving.com/en/article/qatar-government-services-online-changes",
+     "type": "secondary",
+     "title": "Qatar Living: Qatar Government Services 2026, what changed (Metrash redesign)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Fee found only in secondary sources and search snippets; MOCI news page could not be opened.",
+   "needs_human_verification": [
+    "Whether a separate application is still possible or needed",
+    "Fee for adding signatories or changes",
+    "Current Metrash features"
+   ],
+   "changes_vs_catalogue": "Authority changed from standalone MOI service to MOCI Single Window automatic issue with the licence; government fee about QAR 200 (catalogue 450 is our price). Signatory handling is in Metrash."
+  },
+  {
+   "id": "est-renew",
+   "official_name": {
+    "en": "Establishment registration renewal",
+    "ar": "تجديد تسجيل المنشأة"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Automatic renewal via Single Window (MOCI with Ministry of Interior)",
+    "ar": "وزارة التجارة والصناعة بالتعاون مع وزارة الداخلية"
+   },
+   "status": "online_only",
+   "channel": "Single Window; Metrash",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Establishment registration renewal",
+     "amount_qar": null,
+     "unit": "n/a",
+     "conditions": "Fee not found; automatic renewal announced",
+     "source": 15
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     1,
+     1
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Valid commercial licence",
+     "name_ar": "",
+     "notes": "Renewal follows licence renewal",
+     "mandatory": true,
+     "source": 15
+    }
+   ],
+   "steps": [
+    "Renew commercial licence; establishment registration renews automatically"
+   ],
+   "conditions_and_exceptions": [
+    "Check establishment status in Metrash after renewal"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 9,
+     "url": "https://www.qatarliving.com/en/article/opening-restaurant-qatar-licenses-health-permits",
+     "type": "secondary",
+     "title": "Qatar Living: Opening a restaurant in Qatar, licences and health permits",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 15,
+     "url": "https://www.qatarliving.com/en/article/qatar-government-services-online-changes",
+     "type": "secondary",
+     "title": "Qatar Living: Qatar Government Services 2026, what changed (Metrash redesign)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "unverified",
+   "confidence_reason": "Renewal fee not found; only a report of automatic renewal.",
+   "needs_human_verification": [
+    "Renewal fee and validity",
+    "Whether renewal is still a separate service"
+   ],
+   "changes_vs_catalogue": "Likely merged into licence renewal; consider treating as a check-only item."
+  },
+  {
+   "id": "chamber-new",
+   "official_name": {
+    "en": "Qatar Chamber membership registration",
+    "ar": "عضوية غرفة قطر"
+   },
+   "authority": "QCC",
+   "authority_current_name": {
+    "en": "Qatar Chamber",
+    "ar": "غرفة قطر"
+   },
+   "status": "active",
+   "channel": "Qatar Chamber portal (qatarchamber.com); often bundled with CR on Single Window",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Annual membership, LLC / partnerships / joint ventures",
+     "amount_qar": 500,
+     "unit": "per year",
+     "conditions": "Flat regardless of capital or activity (from 20 Oct 2024, Cabinet Decision 19 of 2024)",
+     "source": 5
+    },
+    {
+     "label": "Annual membership, shareholding / holding / foreign contract companies",
+     "amount_qar": 5000,
+     "unit": "per year",
+     "conditions": "50 percent reduction from 20 Oct 2024",
+     "source": 5
+    },
+    {
+     "label": "Branch fee added on renewal",
+     "amount_qar": null,
+     "unit": "10 percent of the annual subscription",
+     "conditions": "Per branch",
+     "source": 5
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "1 year",
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     1,
+     3
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration (CR)",
+     "name_ar": "السجل التجاري",
+     "notes": "Issued before the licence; same Single Window account",
+     "mandatory": true,
+     "source": 1
+    },
+    {
+     "key": "sig",
+     "name_en": "Signatory ID",
+     "name_ar": "",
+     "notes": "Not confirmed in sources",
+     "mandatory": false,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Register via Single Window or Chamber portal",
+    "Pay annual fee"
+   ],
+   "conditions_and_exceptions": [
+    "Older capital-based tiers (500 to 2,000 and more) appear in one secondary source; Gulf Times/QNA report a flat QAR 500 for LLCs from Oct 2024"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 5,
+     "url": "https://www.gulf-times.com/article/692854/qatar/qatar-chamber-implements-fees-reduction",
+     "type": "secondary",
+     "title": "Gulf Times: Qatar Chamber implements fees reduction (effective 20 Oct 2024)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 6,
+     "url": "https://www.qna.org.qa/en/News-Area/News/2024-10/19/0011-qatar-chamber-implements-fees-reduction",
+     "type": "secondary",
+     "title": "QNA: Qatar Chamber implements fees reduction",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 3,
+     "url": "https://www.qatarliving.com/en/article/commercial-registration-cr-renewal-amendments-qatar",
+     "type": "secondary",
+     "title": "Qatar Living: CR renewal and amendments 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Gulf Times and QNA agree on the Oct 2024 fees; Chamber site not opened.",
+   "needs_human_verification": [
+    "Confirm fee on qatarchamber.com/new-membership",
+    "Required documents"
+   ],
+   "changes_vs_catalogue": "Government fee QAR 500 for LLC (catalogue 320 is our price). Add QAR 5,000 for shareholding companies."
+  },
+  {
+   "id": "chamber-renew",
+   "official_name": {
+    "en": "Qatar Chamber membership renewal",
+    "ar": "تجديد عضوية غرفة قطر"
+   },
+   "authority": "QCC",
+   "authority_current_name": {
+    "en": "Qatar Chamber",
+    "ar": "غرفة قطر"
+   },
+   "status": "active",
+   "channel": "Qatar Chamber portal; Single Window comprehensive renewal",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Annual membership, LLC and partnerships",
+     "amount_qar": 500,
+     "unit": "per year",
+     "conditions": "",
+     "source": 5
+    },
+    {
+     "label": "Annual membership, shareholding and foreign contract companies",
+     "amount_qar": 5000,
+     "unit": "per year",
+     "conditions": "",
+     "source": 5
+    },
+    {
+     "label": "Per branch",
+     "amount_qar": null,
+     "unit": "10 percent of subscription",
+     "conditions": "",
+     "source": 5
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "1 year",
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     1,
+     2
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Renewed CR",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 3
+    }
+   ],
+   "steps": [
+    "Renew with CR/licence or on the Chamber portal",
+    "Pay"
+   ],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 5,
+     "url": "https://www.gulf-times.com/article/692854/qatar/qatar-chamber-implements-fees-reduction",
+     "type": "secondary",
+     "title": "Gulf Times: Qatar Chamber implements fees reduction (effective 20 Oct 2024)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 6,
+     "url": "https://www.qna.org.qa/en/News-Area/News/2024-10/19/0011-qatar-chamber-implements-fees-reduction",
+     "type": "secondary",
+     "title": "QNA: Qatar Chamber implements fees reduction",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 3,
+     "url": "https://www.qatarliving.com/en/article/commercial-registration-cr-renewal-amendments-qatar",
+     "type": "secondary",
+     "title": "Qatar Living: CR renewal and amendments 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "As chamber-new.",
+   "needs_human_verification": [
+    "Late-renewal penalty",
+    "Documents"
+   ],
+   "changes_vs_catalogue": "As chamber-new."
+  },
+  {
+   "id": "municipal",
+   "official_name": {
+    "en": "Municipal licence for premises",
+    "ar": "ترخيص البلدية للموقع"
+   },
+   "authority": "MOM",
+   "authority_current_name": {
+    "en": "Ministry of Municipality",
+    "ar": "وزارة البلدية"
+   },
+   "status": "unclear",
+   "channel": "Single Window / Ministry of Municipality e-services (Building Permit System for drawings)",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Municipal licence fee",
+     "amount_qar": null,
+     "unit": "n/a",
+     "conditions": "Not found. For ordinary businesses the municipal element appears folded into the Commercial Permit (QAR 500)",
+     "source": 1
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     5,
+     14
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "lease",
+     "name_en": "Premises lease or title deed",
+     "name_ar": "عقد الإيجار / سند الملكية",
+     "notes": "Lease should be registered with the Ministry of Municipality (see property.json). One guide advises getting initial approval from the Commercial Licences Section before signing the lease",
+     "mandatory": true,
+     "source": 1
+    },
+    {
+     "key": "floor",
+     "name_en": "Floor plan of premises",
+     "name_ar": "مخطط الموقع",
+     "notes": "",
+     "mandatory": false,
+     "source": 1
+    },
+    {
+     "key": "act",
+     "name_en": "Activity details",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 1
+    }
+   ],
+   "steps": [
+    "Obtain commercial permit through Single Window; municipality inspects premises as required"
+   ],
+   "conditions_and_exceptions": [
+    "Unclear whether a separate municipal premises licence still exists for ordinary shops: current flow appears to be CR then Commercial Permit with municipal inspection"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qatarliving.com/en/article/commercial-licences-permits-qatar-where-to-find-rules",
+     "type": "secondary",
+     "title": "Qatar Living: Commercial Licences and Permits in Qatar: The Rules",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 9,
+     "url": "https://www.qatarliving.com/en/article/opening-restaurant-qatar-licenses-health-permits",
+     "type": "secondary",
+     "title": "Qatar Living: Opening a restaurant in Qatar, licences and health permits",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "unverified",
+   "confidence_reason": "No source describes a separate municipal premises licence fee.",
+   "needs_human_verification": [
+    "Whether a separate service still exists on Hukoomi/Ministry of Municipality",
+    "Fee schedule"
+   ],
+   "changes_vs_catalogue": "Possible merge into the commercial permit; catalogue fee 950 is not supported by any source."
+  },
+  {
+   "id": "civil-defence",
+   "official_name": {
+    "en": "Civil Defence approval / fire-safety certificate",
+    "ar": "موافقة الدفاع المدني"
+   },
+   "authority": "CD",
+   "authority_current_name": {
+    "en": "General Directorate of Civil Defence, Ministry of Interior",
+    "ar": "الإدارة العامة للدفاع المدني - وزارة الداخلية"
+   },
+   "status": "active",
+   "channel": "Single Window / Civil Defence",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Civil Defence certificate fee",
+     "amount_qar": null,
+     "unit": "n/a",
+     "conditions": "Not found in any source",
+     "source": 1
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     5,
+     14
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "est",
+     "name_en": "Establishment ID",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 9
+    },
+    {
+     "key": "plan",
+     "name_en": "Building plan",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 9
+    },
+    {
+     "key": "fire",
+     "name_en": "Fire-system maintenance contract",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": false,
+     "source": 9
+    }
+   ],
+   "steps": [
+    "Submit through Single Window or Civil Defence",
+    "Inspection",
+    "Certificate issued"
+   ],
+   "conditions_and_exceptions": [
+    "Required for 250 sqm or more or for activities that require it; smaller premises reportedly can get fire-safety certification within 30 days of the licence (secondary)"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qatarliving.com/en/article/commercial-licences-permits-qatar-where-to-find-rules",
+     "type": "secondary",
+     "title": "Qatar Living: Commercial Licences and Permits in Qatar: The Rules",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 9,
+     "url": "https://www.qatarliving.com/en/article/opening-restaurant-qatar-licenses-health-permits",
+     "type": "secondary",
+     "title": "Qatar Living: Opening a restaurant in Qatar, licences and health permits",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Requirement known; fee and validity not found.",
+   "needs_human_verification": [
+    "Fee",
+    "Validity",
+    "Channel"
+   ],
+   "changes_vs_catalogue": "Add: required from 250 sqm or per activity. Docs: establishment ID, plan, fire-system contract."
+  },
+  {
+   "id": "signboard",
+   "official_name": {
+    "en": "Advertisement / signboard permit",
+    "ar": "ترخيص الإعلانات واللوحات"
+   },
+   "authority": "MOM",
+   "authority_current_name": {
+    "en": "Ministry of Municipality (competent municipality); advertising licence service on Single Window; Law 5 of 2025 on advertisements",
+    "ar": "وزارة البلدية"
+   },
+   "status": "active",
+   "channel": "Single Window advertising licence service",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Shop identification sign",
+     "amount_qar": 0,
+     "unit": "per sign",
+     "conditions": "Identification signs naming shops are reported exempt from the fee",
+     "source": 12
+    },
+    {
+     "label": "Other advertisement, annual permit",
+     "amount_qar": 200,
+     "unit": "per year",
+     "conditions": "Temporary ads QAR 20/m in Doha, QAR 10/m elsewhere",
+     "source": 12
+    },
+    {
+     "label": "Guarantee (refundable)",
+     "amount_qar": null,
+     "unit": "50 percent of the advertising licence fee",
+     "conditions": "Under the 2023 decision",
+     "source": 12
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     4,
+     10
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration (CR)",
+     "name_ar": "السجل التجاري",
+     "notes": "Issued before the licence; same Single Window account",
+     "mandatory": true,
+     "source": 1
+    },
+    {
+     "key": "floor",
+     "name_en": "Floor plan of premises",
+     "name_ar": "مخطط الموقع",
+     "notes": "",
+     "mandatory": false,
+     "source": 1
+    }
+   ],
+   "steps": [
+    "Apply on the Single Window advertising service",
+    "Pay fee and guarantee",
+    "Install; guarantee refunded after compliance"
+   ],
+   "conditions_and_exceptions": [
+    "Arabic should be the main language (secondary)"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 12,
+     "url": "https://www.qatarliving.com/en/article/municipality-signage-permits-qatar-businesses",
+     "type": "secondary",
+     "title": "Qatar Living: Signage permits for Qatar businesses (seen in search result summary only)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "One secondary article only.",
+   "needs_human_verification": [
+    "Current fee table",
+    "Whether a shop name sign needs a permit"
+   ],
+   "changes_vs_catalogue": "Catalogue fee 600 not supported; identification signs reportedly exempt."
+  },
+  {
+   "id": "food-licence",
+   "official_name": {
+    "en": "Food activity licence and inspection",
+    "ar": "ترخيص الأنشطة الغذائية"
+   },
+   "authority": "MOPH",
+   "authority_current_name": {
+    "en": "Ministry of Public Health, Food Safety Department (with Ministry of Municipality inspections)",
+    "ar": "وزارة الصحة العامة"
+   },
+   "status": "active",
+   "channel": "Single Window; MOPH",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Commercial licence per kitchen/sub-kitchen",
+     "amount_qar": 500,
+     "unit": "per kitchen",
+     "conditions": "",
+     "source": 9
+    },
+    {
+     "label": "Food-safety approval fee",
+     "amount_qar": null,
+     "unit": "n/a",
+     "conditions": "Not found",
+     "source": 9
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     7,
+     21
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "eid",
+     "name_en": "Establishment ID",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 9
+    },
+    {
+     "key": "plan",
+     "name_en": "Kitchen/premises plan",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 9
+    },
+    {
+     "key": "hc",
+     "name_en": "Food handlers' health permits",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 9
+    }
+   ],
+   "steps": [
+    "Commercial permit",
+    "MOPH food safety approval and inspection",
+    "Civil Defence approval",
+    "Food handlers certified"
+   ],
+   "conditions_and_exceptions": [
+    "MOPH Food Safety Rating Programme requires at least three inspection visits per establishment (secondary)"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 9,
+     "url": "https://www.qatarliving.com/en/article/opening-restaurant-qatar-licenses-health-permits",
+     "type": "secondary",
+     "title": "Qatar Living: Opening a restaurant in Qatar, licences and health permits",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "One secondary article.",
+   "needs_human_verification": [
+    "MOPH fee and validity",
+    "Whether the Ministry of Municipality or MOPH leads inspection"
+   ],
+   "changes_vs_catalogue": "Both MOPH and Ministry of Municipality inspect; confirm which approves."
+  },
+  {
+   "id": "health-facility",
+   "official_name": {
+    "en": "Healthcare facility licence",
+    "ar": "ترخيص منشأة صحية"
+   },
+   "authority": "MOPH",
+   "authority_current_name": {
+    "en": "Ministry of Public Health, Health Facilities Department / Department of Healthcare Professions",
+    "ar": "وزارة الصحة العامة"
+   },
+   "status": "active",
+   "channel": "Building Permit System (drawing approval); MOPH",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Facility licence fee",
+     "amount_qar": null,
+     "unit": "n/a",
+     "conditions": "Not found",
+     "source": 10
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     14,
+     60
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration (CR)",
+     "name_ar": "السجل التجاري",
+     "notes": "Issued before the licence; same Single Window account",
+     "mandatory": true,
+     "source": 1
+    },
+    {
+     "key": "plan",
+     "name_en": "Engineering drawings",
+     "name_ar": "",
+     "notes": "Submitted electronically via the Building Permit System since Apr 2026",
+     "mandatory": true,
+     "source": 10
+    }
+   ],
+   "steps": [
+    "Facility registration",
+    "Preliminary evaluation (drawings approval)",
+    "Final evaluation and licence"
+   ],
+   "conditions_and_exceptions": [
+    "Since April 2026 drawings are submitted electronically through the Ministry of Municipality Building Permit System"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 10,
+     "url": "https://qna.org.qa/en/News-Area/News/2026-4/14/ministry-of-public-health-integrates-health-facility-licensing-with-ministry-of-municipality",
+     "type": "secondary",
+     "title": "QNA, 14 Apr 2026: MOPH integrates health facility licensing with Ministry of Municipality (Building Permit System)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Process change confirmed by QNA; fees not found.",
+   "needs_human_verification": [
+    "Fee schedule",
+    "Timeline"
+   ],
+   "changes_vs_catalogue": "Add the Apr 2026 Building Permit System route."
+  },
+  {
+   "id": "import-export",
+   "official_name": {
+    "en": "Importer / exporter customs registration (customs code)",
+    "ar": "تسجيل مستورد / مصدّر"
+   },
+   "authority": "GAC",
+   "authority_current_name": {
+    "en": "General Authority of Customs",
+    "ar": "الهيئة العامة للجمارك"
+   },
+   "status": "active",
+   "channel": "GAC Al Nadeeb electronic system",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Customs code registration",
+     "amount_qar": null,
+     "unit": "n/a",
+     "conditions": "No fee found",
+     "source": 8
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     3,
+     8
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration (CR)",
+     "name_ar": "السجل التجاري",
+     "notes": "Issued before the licence; same Single Window account",
+     "mandatory": true,
+     "source": 1
+    },
+    {
+     "key": "act",
+     "name_en": "CR with import/export activity",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 8
+    },
+    {
+     "key": "sig",
+     "name_en": "Signatory",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": false,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Add import/export activity on CR",
+    "Register with GAC and obtain or activate customs code",
+    "Qatar Chamber membership"
+   ],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 8,
+     "url": "https://www.qatarliving.com/en/article/import-export-licensing-qatar-customs-guide",
+     "type": "secondary",
+     "title": "Qatar Living: Import and export licensing, customs guide",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "One secondary source.",
+   "needs_human_verification": [
+    "Fee",
+    "Documents",
+    "Process in Al Nadeeb"
+   ],
+   "changes_vs_catalogue": "Fee unverified."
+  },
+  {
+   "id": "agency",
+   "official_name": {
+    "en": "Commercial agency registration",
+    "ar": "تسجيل وكالة تجارية"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI Commercial Agents Department",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Register commercial agent",
+     "amount_qar": 1000,
+     "unit": "per agent",
+     "conditions": "",
+     "source": 7
+    },
+    {
+     "label": "Register commercial agency",
+     "amount_qar": 1000,
+     "unit": "per agency",
+     "conditions": "",
+     "source": 7
+    },
+    {
+     "label": "Renewal for two years",
+     "amount_qar": 2000,
+     "unit": "per 2 years",
+     "conditions": "",
+     "source": 7
+    },
+    {
+     "label": "Amend details",
+     "amount_qar": 300,
+     "unit": "per request",
+     "conditions": "",
+     "source": 7
+    },
+    {
+     "label": "Enquiry",
+     "amount_qar": 500,
+     "unit": "per enquiry",
+     "conditions": "",
+     "source": 7
+    },
+    {
+     "label": "Registration extract",
+     "amount_qar": 50,
+     "unit": "per extract",
+     "conditions": "",
+     "source": 7
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "2 years",
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     7,
+     20
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "contract",
+     "name_en": "Agency contract in Arabic or with certified Arabic translation",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 7
+    },
+    {
+     "key": "auth",
+     "name_en": "If signed abroad: MOFA attestation, Qatar embassy attestation, certified translation",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 7
+    },
+    {
+     "key": "cr",
+     "name_en": "Commercial registration (CR)",
+     "name_ar": "السجل التجاري",
+     "notes": "Issued before the licence; same Single Window account",
+     "mandatory": true,
+     "source": 1
+    }
+   ],
+   "steps": [
+    "Submit to Commercial Agents Department",
+    "Pay",
+    "Registration issued"
+   ],
+   "conditions_and_exceptions": [
+    "Renewal: continuity letter or new certified contract"
+   ],
+   "penalties_for_late_renewal": "Renewal within two months of expiry (secondary reading)",
+   "sources": [
+    {
+     "n": 7,
+     "url": "https://www.qatarliving.com/en/article/commercial-agency-agreements-qatar-rules-registration",
+     "type": "secondary",
+     "title": "Qatar Living: Commercial agency agreements, rules and registration",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "One secondary source citing the MOCI schedule.",
+   "needs_human_verification": [
+    "Official fee table",
+    "Whether application is online"
+   ],
+   "changes_vs_catalogue": "Catalogue fee 1500 is our price; government fees are 1,000 for agent plus 1,000 for agency."
+  },
+  {
+   "id": "industrial",
+   "official_name": {
+    "en": "Industrial licence",
+    "ar": "ترخيص صناعي"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI Industrial Services Platform / Single Window",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Industrial licence",
+     "amount_qar": null,
+     "unit": "n/a",
+     "conditions": "Not found",
+     "source": 11
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "1 year (secondary, possibly outdated)",
+   "processing_time": {
+    "official": "3 to 5 days (outdated secondary)",
+    "typical_days": [
+     10,
+     30
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration (CR)",
+     "name_ar": "السجل التجاري",
+     "notes": "Issued before the licence; same Single Window account",
+     "mandatory": true,
+     "source": 1
+    },
+    {
+     "key": "auth",
+     "name_en": "Authorisation letter",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 11
+    },
+    {
+     "key": "id",
+     "name_en": "IDs of applicant and partners",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 11
+    },
+    {
+     "key": "moa",
+     "name_en": "Articles of association",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": false,
+     "source": 11
+    }
+   ],
+   "steps": [
+    "Apply via MOCI platform",
+    "Environmental permit through MECC",
+    "Collect licence"
+   ],
+   "conditions_and_exceptions": [
+    "MOCI and MECC simplified environmental permits for industrial facilities from Feb 2025"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 11,
+     "url": "https://wikiprocedure.com/index.php/Qatar_-_Apply_for_Industrial_License",
+     "type": "secondary",
+     "title": "WikiProcedure: Qatar apply for industrial licence",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 17,
+     "url": "https://www.thepeninsulaqatar.com/article/14/02/2025/moci-to-simplify-environmental-permit-issuance-for-industrial-facilities",
+     "type": "secondary",
+     "title": "The Peninsula, 14 Feb 2025: MOCI to simplify environmental permit issuance for industrial facilities (search result only)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Outdated secondary sources.",
+   "needs_human_verification": [
+    "Fee",
+    "Current process"
+   ],
+   "changes_vs_catalogue": "Fee unverified."
+  },
+  {
+   "id": "env-permit",
+   "official_name": {
+    "en": "Environmental permit",
+    "ar": "تصريح بيئي"
+   },
+   "authority": "MECC",
+   "authority_current_name": {
+    "en": "Ministry of Environment and Climate Change (still a separate ministry as of Nov 2026)",
+    "ar": "وزارة البيئة والتغير المناخي"
+   },
+   "status": "active",
+   "channel": "MECC e-services; Single Window for industrial facilities",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Environmental permit",
+     "amount_qar": null,
+     "unit": "n/a",
+     "conditions": "Not found",
+     "source": 13
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     10,
+     30
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration (CR)",
+     "name_ar": "السجل التجاري",
+     "notes": "Issued before the licence; same Single Window account",
+     "mandatory": true,
+     "source": 1
+    },
+    {
+     "key": "floor",
+     "name_en": "Floor plan of premises",
+     "name_ar": "مخطط الموقع",
+     "notes": "",
+     "mandatory": false,
+     "source": 1
+    }
+   ],
+   "steps": [
+    "Apply to MECC",
+    "Inspection"
+   ],
+   "conditions_and_exceptions": [
+    "Simplified permit for industrial facilities since Feb 2025"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 13,
+     "url": "https://qna.org.qa/en/News-Area/News/2026-11/2/mecc-completes-over-27000-environmental-procedures-in-q3-2026",
+     "type": "secondary",
+     "title": "QNA, 2 Nov 2026: MECC completes over 27,000 environmental procedures in Q3 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 17,
+     "url": "https://www.thepeninsulaqatar.com/article/14/02/2025/moci-to-simplify-environmental-permit-issuance-for-industrial-facilities",
+     "type": "secondary",
+     "title": "The Peninsula, 14 Feb 2025: MOCI to simplify environmental permit issuance for industrial facilities (search result only)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Authority confirmed; fees unknown.",
+   "needs_human_verification": [
+    "Fee",
+    "Documents"
+   ],
+   "changes_vs_catalogue": "Authority name confirmed (MECC); no merger found."
+  }
+ ],
+ "missing_services": [
+  {
+   "id": "cl-home-business",
+   "official_name": {
+    "en": "Home-based business licence",
+    "ar": "رخصة الأعمال المنزلية"
+   },
+   "authority": "MOCI",
+   "status": "active",
+   "government_fees": [
+    {
+     "label": "New CR and licence, single activity",
+     "amount_qar": 500,
+     "unit": "per year",
+     "conditions": "MD 60 of 2024 from 11 Jul 2024; renewal also 500",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "n": 2,
+     "url": "https://marhaba.qa/lower-fees-easier-procedures-and-more-categories-for-home-businesses/",
+     "type": "secondary",
+     "title": "Marhaba: lower fees for home businesses (MD 60 of 2024)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Secondary only, specific decision cited.",
+   "changes_vs_catalogue": "Not in catalogue"
+  },
+  {
+   "id": "ecommerce-licence",
+   "official_name": {
+    "en": "E-commerce licence",
+    "ar": "ترخيص التجارة الإلكترونية"
+   },
+   "authority": "MOCI",
+   "status": "unclear",
+   "government_fees": [],
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qatarliving.com/en/article/commercial-licences-permits-qatar-where-to-find-rules",
+     "type": "secondary",
+     "title": "Qatar Living: Commercial Licences and Permits in Qatar: The Rules",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Single secondary mention (Decision 25 of 2026).",
+   "changes_vs_catalogue": "Not in catalogue"
+  },
+  {
+   "id": "cloud-kitchen",
+   "official_name": {
+    "en": "Cloud kitchen licence",
+    "ar": "ترخيص المطبخ السحابي"
+   },
+   "authority": "MOCI",
+   "status": "active",
+   "government_fees": [],
+   "sources": [
+    {
+     "n": 9,
+     "url": "https://www.qatarliving.com/en/article/opening-restaurant-qatar-licenses-health-permits",
+     "type": "secondary",
+     "title": "Qatar Living: Opening a restaurant in Qatar, licences and health permits",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "MOCI guide exists (2025) but was not read.",
+   "changes_vs_catalogue": "Not in catalogue"
+  }
+ ],
+ "catalogue_corrections": [
+  "Catalogue fee field is our own price; client-facing government fees should come from this research.",
+  "est-new/est-renew: now automatic via Single Window with the licence; consider merging into cl-new/cl-renew.",
+  "Chamber fees: LLC flat QAR 500 since 20 Oct 2024.",
+  "env-permit authority MECC confirmed.",
+  "health-facility: Building Permit System route since Apr 2026."
+ ]
+}

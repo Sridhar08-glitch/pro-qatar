@@ -1,0 +1,585 @@
+{
+  "category": "health",
+  "retrieved_on": "2026-11-26",
+  "services": [
+    {
+      "id": "hc-new",
+      "official_name": {
+        "en": "Health card / health registration (new)",
+        "ar": "البطاقة الصحية (إصدار)"
+      },
+      "authority": "PHCC/HMC",
+      "authority_current_name": {
+        "en": "Ministry of Public Health / PHCC / HMC",
+        "ar": "وزارة الصحة العامة / مؤسسة الرعاية الصحية الأولية / مؤسسة حمد الطبية"
+      },
+      "status": "active",
+      "channel": "Nar'aakom app; PHCC health centre",
+      "applicant": "individual",
+      "government_fees": [
+        {
+          "label": "Qatari and GCC nationals",
+          "amount_qar": 50,
+          "unit": "per year (PHCC page)",
+          "conditions": "One secondary guide says Qataris pay nothing; official PHCC lists 50 for Qatari and GCC",
+          "source": 1
+        },
+        {
+          "label": "Other adult residents",
+          "amount_qar": 100,
+          "unit": "per year",
+          "conditions": "",
+          "source": 1
+        },
+        {
+          "label": "Child non-Qatari resident",
+          "amount_qar": 100,
+          "unit": "per year",
+          "conditions": "Secondary",
+          "source": 4
+        },
+        {
+          "label": "Manual workers / domestic staff",
+          "amount_qar": 50,
+          "unit": "per year",
+          "conditions": "HMC lists manual workers 50; domestic staff 50 per secondary",
+          "source": 2
+        }
+      ],
+      "third_party_fees": [],
+      "validity": "Linked to residence; official period not confirmed",
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [
+        {
+          "key": "qid",
+          "name_en": "Valid QID",
+          "name_ar": "بطاقة الهوية",
+          "notes": null,
+          "mandatory": true,
+          "source": 1
+        },
+        {
+          "key": "photo",
+          "name_en": "Photo 4cm x 3cm",
+          "name_ar": "صورة 4×3",
+          "notes": "May no longer be needed without a physical card",
+          "mandatory": true,
+          "source": 1
+        },
+        {
+          "key": "address",
+          "name_en": "Utility bill / proof of address",
+          "name_ar": "فاتورة كهرباء / إثبات سكن",
+          "notes": "For health centre assignment",
+          "mandatory": true,
+          "source": 1
+        },
+        {
+          "key": "birth",
+          "name_en": "Birth certificate and vaccination record (children)",
+          "name_ar": "شهادة ميلاد",
+          "notes": null,
+          "mandatory": false,
+          "source": 1
+        },
+        {
+          "key": "sponsor_qid",
+          "name_en": "Sponsor QID (domestic staff)",
+          "name_ar": "بطاقة الكفيل",
+          "notes": null,
+          "mandatory": false,
+          "source": 1
+        }
+      ],
+      "steps": [
+        "Register via Nar'aakom app (QID login) or visit your PHCC centre",
+        "Pay by card (no cash)",
+        "Assigned to a health centre"
+      ],
+      "conditions_and_exceptions": [
+        "Married residents register at PHCC only; single residents at PHCC or HMC",
+        "From 17 April 2026 residents use the QID at public facilities instead of a printed card (secondary)"
+      ],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 1,
+          "url": "https://www.phcc.gov.qa/patients-clients/health-card",
+          "type": "official",
+          "title": "PHCC Health Card",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "PHCC health card page: fees 50 (Qatari/GCC) and 100 (other adults); replacement 50-100 valid, 100-200 expired; documents QID, photo 4x3, utility bill; card payment only; Naraakom app"
+        },
+        {
+          "n": 2,
+          "url": "https://hamad.qa/EN/Patient-Information/How-To-Get-A-Health-Card",
+          "type": "official",
+          "title": "HMC How to get a health card",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "HMC: apply via Nar'aakom, new resident QR100, manual workers QR50; renewal via HMC or Hukoomi; replacement Qatari 50 / non-Qatari 100 / expired non-Qatari 200"
+        },
+        {
+          "n": 3,
+          "url": "https://www.qatarliving.com/en/article/qatar-qid-replaces-health-card",
+          "type": "secondary",
+          "title": "Qatar 2026: Your QID Replaces the Health Card (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "From 17 April 2026 the QID is used instead of a printed health card; fees unchanged"
+        },
+        {
+          "n": 4,
+          "url": "https://www.qatarliving.com/en/article/health-card-qatar-apply-renew-use",
+          "type": "secondary",
+          "title": "Health Card in Qatar (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "2026 guide to health registration fees and documents"
+        }
+      ],
+      "confidence": "high",
+      "confidence_reason": "Fees and documents from official PHCC and HMC pages fetched 26 Nov 2026 and consistent with 2026 secondary guides; the official pages carry no visible date, so recency of the pages themselves is not proven.",
+      "needs_human_verification": [
+        "Validity period of the registration and the QID-linked process (PHCC/Hukoomi)",
+        "Whether a physical card can still be issued"
+      ],
+      "changes_vs_catalogue": "Add government fee (50/100). Authority is PHCC/HMC under MOPH. After April 2026 the physical card is replaced by the QID, so the service is a registration."
+    },
+    {
+      "id": "hc-renew",
+      "official_name": {
+        "en": "Health card renewal",
+        "ar": "تجديد البطاقة الصحية"
+      },
+      "authority": "PHCC/HMC",
+      "authority_current_name": {
+        "en": "Ministry of Public Health / PHCC / HMC",
+        "ar": "وزارة الصحة العامة / مؤسسة الرعاية الصحية الأولية / مؤسسة حمد الطبية"
+      },
+      "status": "active",
+      "channel": "Hukoomi, PHCC or HMC",
+      "applicant": "individual",
+      "government_fees": [
+        {
+          "label": "Qatari and GCC",
+          "amount_qar": 50,
+          "unit": "per renewal",
+          "conditions": "",
+          "source": 1
+        },
+        {
+          "label": "Non-Qatari adult or child",
+          "amount_qar": 100,
+          "unit": "per renewal",
+          "conditions": "Child per secondary",
+          "source": 4
+        },
+        {
+          "label": "Domestic staff",
+          "amount_qar": 50,
+          "unit": "per renewal",
+          "conditions": "Secondary",
+          "source": 7
+        }
+      ],
+      "third_party_fees": [],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [
+        {
+          "key": "qid",
+          "name_en": "Valid QID",
+          "name_ar": "بطاقة الهوية",
+          "notes": null,
+          "mandatory": true,
+          "source": 1
+        }
+      ],
+      "steps": [
+        "Renew on Hukoomi or at PHCC/HMC",
+        "Pay by card"
+      ],
+      "conditions_and_exceptions": [],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 1,
+          "url": "https://www.phcc.gov.qa/patients-clients/health-card",
+          "type": "official",
+          "title": "PHCC Health Card",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "PHCC health card page: fees 50 (Qatari/GCC) and 100 (other adults); replacement 50-100 valid, 100-200 expired; documents QID, photo 4x3, utility bill; card payment only; Naraakom app"
+        },
+        {
+          "n": 2,
+          "url": "https://hamad.qa/EN/Patient-Information/How-To-Get-A-Health-Card",
+          "type": "official",
+          "title": "HMC How to get a health card",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "HMC: apply via Nar'aakom, new resident QR100, manual workers QR50; renewal via HMC or Hukoomi; replacement Qatari 50 / non-Qatari 100 / expired non-Qatari 200"
+        },
+        {
+          "n": 4,
+          "url": "https://www.qatarliving.com/en/article/health-card-qatar-apply-renew-use",
+          "type": "secondary",
+          "title": "Health Card in Qatar (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "2026 guide to health registration fees and documents"
+        },
+        {
+          "n": 7,
+          "url": "https://www.qatarliving.com/en/article/qatar-government-services-online-changes",
+          "type": "secondary",
+          "title": "Qatar Government Services 2026 (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Health card renewals via Hukoomi; fees 50/100"
+        }
+      ],
+      "confidence": "high",
+      "confidence_reason": "Official PHCC/HMC pages plus 2026 secondary sources.",
+      "needs_human_verification": [
+        "Validity period of the registration and the QID-linked process (PHCC/Hukoomi)",
+        "Whether a physical card can still be issued"
+      ],
+      "changes_vs_catalogue": "Add fees; Hukoomi is the online channel (not Metrash2)."
+    },
+    {
+      "id": "hc-replace",
+      "official_name": {
+        "en": "Health card replacement",
+        "ar": "بدل فاقد للبطاقة الصحية"
+      },
+      "authority": "PHCC/HMC",
+      "authority_current_name": {
+        "en": "Ministry of Public Health / PHCC / HMC",
+        "ar": "وزارة الصحة العامة / مؤسسة الرعاية الصحية الأولية / مؤسسة حمد الطبية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "individual",
+      "government_fees": [
+        {
+          "label": "Valid card, Qatari",
+          "amount_qar": 50,
+          "unit": "per replacement",
+          "conditions": "HMC",
+          "source": 2
+        },
+        {
+          "label": "Valid card, non-Qatari",
+          "amount_qar": 100,
+          "unit": "per replacement",
+          "conditions": "HMC",
+          "source": 2
+        },
+        {
+          "label": "Expired card, non-Qatari",
+          "amount_qar": 200,
+          "unit": "per replacement",
+          "conditions": "HMC",
+          "source": 2
+        },
+        {
+          "label": "Expired card, Qatari",
+          "amount_qar": 100,
+          "unit": "per replacement",
+          "conditions": "Inferred from PHCC range 100-200; unconfirmed",
+          "source": 1
+        }
+      ],
+      "third_party_fees": [],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [
+        {
+          "key": "qid",
+          "name_en": "QID",
+          "name_ar": "بطاقة الهوية",
+          "notes": null,
+          "mandatory": true,
+          "source": 1
+        }
+      ],
+      "steps": [],
+      "conditions_and_exceptions": [
+        "Since 17 April 2026 printed cards are replaced by the QID, so replacements may no longer apply"
+      ],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 1,
+          "url": "https://www.phcc.gov.qa/patients-clients/health-card",
+          "type": "official",
+          "title": "PHCC Health Card",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "PHCC health card page: fees 50 (Qatari/GCC) and 100 (other adults); replacement 50-100 valid, 100-200 expired; documents QID, photo 4x3, utility bill; card payment only; Naraakom app"
+        },
+        {
+          "n": 2,
+          "url": "https://hamad.qa/EN/Patient-Information/How-To-Get-A-Health-Card",
+          "type": "official",
+          "title": "HMC How to get a health card",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "HMC: apply via Nar'aakom, new resident QR100, manual workers QR50; renewal via HMC or Hukoomi; replacement Qatari 50 / non-Qatari 100 / expired non-Qatari 200"
+        },
+        {
+          "n": 3,
+          "url": "https://www.qatarliving.com/en/article/qatar-qid-replaces-health-card",
+          "type": "secondary",
+          "title": "Qatar 2026: Your QID Replaces the Health Card (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "From 17 April 2026 the QID is used instead of a printed health card; fees unchanged"
+        }
+      ],
+      "confidence": "medium",
+      "confidence_reason": "Official fees, but the process may be obsolete after April 2026.",
+      "needs_human_verification": [
+        "Is replacement still offered after the QID switch"
+      ],
+      "changes_vs_catalogue": "Possibly obsolete."
+    },
+    {
+      "id": "medical-fit",
+      "official_name": {
+        "en": "Medical fitness examination for residence (Medical Commission)",
+        "ar": "الفحص الطبي للإقامة (اللجنة الطبية)"
+      },
+      "authority": "MOPH",
+      "authority_current_name": {
+        "en": "Ministry of Public Health - Medical Commission",
+        "ar": "وزارة الصحة العامة - اللجنة الطبية"
+      },
+      "status": "active",
+      "channel": "MOPH online booking; Medical Commission, Mesaimeer",
+      "applicant": "employer, sponsor or individual",
+      "government_fees": [
+        {
+          "label": "Medical fitness exam",
+          "amount_qar": 100,
+          "unit": "per applicant",
+          "conditions": "Card payment only; secondary",
+          "source": 5
+        }
+      ],
+      "third_party_fees": [
+        {
+          "label": "Express services",
+          "amount_qar": null,
+          "notes": "150-300 reported by a secondary guide as unverified",
+          "source": 5
+        }
+      ],
+      "validity": "Result sent electronically to MOI",
+      "processing_time": {
+        "official": null,
+        "typical_days": [
+          1,
+          3
+        ]
+      },
+      "required_documents": [
+        {
+          "key": "passport",
+          "name_en": "Original passport",
+          "name_ar": "جواز السفر",
+          "notes": null,
+          "mandatory": true,
+          "source": 5
+        },
+        {
+          "key": "visa",
+          "name_en": "Copy of entry visa with mobile number",
+          "name_ar": "نسخة التأشيرة",
+          "notes": null,
+          "mandatory": true,
+          "source": 5
+        }
+      ],
+      "steps": [
+        "Book an appointment on the MOPH system",
+        "Attend within 30 days of arrival",
+        "Results posted within about 72 hours and passed to MOI"
+      ],
+      "conditions_and_exceptions": [
+        "Filipinos need a post-arrival confirmatory medical since 20 Aug 2025",
+        "Authorised alternative centres exist depending on sponsorship category"
+      ],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 5,
+          "url": "https://www.qatarliving.com/en/article/medical-commission-fingerprints-new-qatar-residents",
+          "type": "secondary",
+          "title": "Medical Commission and Fingerprints (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Medical Commission fee QAR 100, documents, Mesaimeer, 72 hours results"
+        },
+        {
+          "n": 6,
+          "url": "https://globaltaxnews.ey.com/news/2025-1767",
+          "type": "secondary",
+          "title": "EY alert 2025-1767",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "MOPH announcement 20 Aug 2025: Filipinos need a medical on arrival"
+        }
+      ],
+      "confidence": "medium",
+      "confidence_reason": "Fee and process from secondary guides and an MOPH announcement reported by EY; the MOPH page was not read.",
+      "needs_human_verification": [
+        "MOPH booking page: fee, centres, express options"
+      ],
+      "changes_vs_catalogue": "Catalogue docs (passport, entry visa) fine; government fee 100."
+    },
+    {
+      "id": "vaccine",
+      "official_name": {
+        "en": "Vaccination certificate",
+        "ar": "شهادة التطعيم"
+      },
+      "authority": "PHCC",
+      "authority_current_name": {
+        "en": "Ministry of Public Health / PHCC / HMC",
+        "ar": "وزارة الصحة العامة / مؤسسة الرعاية الصحية الأولية / مؤسسة حمد الطبية"
+      },
+      "status": "unclear",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": null,
+      "government_fees": [
+        {
+          "label": "Certificate",
+          "amount_qar": null,
+          "unit": null,
+          "conditions": "Not found",
+          "source": null
+        }
+      ],
+      "third_party_fees": [],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [],
+      "steps": [],
+      "conditions_and_exceptions": [],
+      "penalties_for_late_renewal": null,
+      "sources": [],
+      "confidence": "unverified",
+      "confidence_reason": "No source retrieved.",
+      "needs_human_verification": [
+        "Service name, fee, process"
+      ],
+      "changes_vs_catalogue": "Unconfirmed."
+    },
+    {
+      "id": "practitioner",
+      "official_name": {
+        "en": "Healthcare practitioner licence (Department of Healthcare Professions, formerly QCHP)",
+        "ar": "ترخيص مزاولة المهن الصحية"
+      },
+      "authority": "MOPH-DHP",
+      "authority_current_name": {
+        "en": "Ministry of Public Health - Department of Healthcare Professions",
+        "ar": "وزارة الصحة العامة - إدارة المهن الصحية"
+      },
+      "status": "active",
+      "channel": "DHP portal",
+      "applicant": "practitioner or employer",
+      "government_fees": [
+        {
+          "label": "Licensing/evaluation fees",
+          "amount_qar": null,
+          "unit": null,
+          "conditions": "Not found for 2026",
+          "source": null
+        }
+      ],
+      "third_party_fees": [
+        {
+          "label": "DataFlow primary source verification",
+          "amount_qar": null,
+          "notes": "Mandatory for all applicants from Jan 2026 per a DHP circular summary; fee not retrieved",
+          "source": 8
+        }
+      ],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [
+        {
+          "key": "cert",
+          "name_en": "Qualifications and experience",
+          "name_ar": "الشهادات",
+          "notes": null,
+          "mandatory": true,
+          "source": 8
+        },
+        {
+          "key": "passport",
+          "name_en": "Passport",
+          "name_ar": "جواز السفر",
+          "notes": null,
+          "mandatory": true,
+          "source": 8
+        },
+        {
+          "key": "photo",
+          "name_en": "Photo",
+          "name_ar": "صورة",
+          "notes": null,
+          "mandatory": true,
+          "source": 8
+        }
+      ],
+      "steps": [],
+      "conditions_and_exceptions": [],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 8,
+          "url": "https://dhp.moph.gov.qa/en/Pages/PrimarysourceVerification.aspx",
+          "type": "official",
+          "title": "DHP Primary Source Verification",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Department of Healthcare Professions (formerly QCHP) PSV page; seen in search results only; DataFlow PSV mandatory from Jan 2026 per a search summary"
+        }
+      ],
+      "confidence": "low",
+      "confidence_reason": "Only a PSV mention; fees and process unverified.",
+      "needs_human_verification": [
+        "Current DHP fee schedule, exam requirements"
+      ],
+      "changes_vs_catalogue": "Authority is DHP within MOPH; PSV via DataFlow now mandatory."
+    }
+  ],
+  "missing_services": [],
+  "catalogue_corrections": [
+    "Since 17 April 2026 the QID replaces the printed health card; reword 'issue' as registration",
+    "Authority is PHCC/HMC under MOPH",
+    "Health card fees: 50 for Qatari/GCC, 100 for other residents, 50 for domestic staff"
+  ],
+  "research_limits": "Hukoomi blocked automated access; PHCC and HMC pages were fetched successfully."
+}

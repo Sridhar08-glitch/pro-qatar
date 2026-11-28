@@ -1,0 +1,968 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ProQatar\n"
+"Language: ar\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+#: signatures\services.py:281
+msgid "A Qatar ID number has 11 digits."
+msgstr "رقم الهوية القطرية مكوّن من 11 رقماً."
+
+#: accounts\views.py:376 accounts\views.py:366
+msgid "A company needs at least one owner."
+msgstr "يجب أن يكون للشركة مالك واحد على الأقل."
+
+#: clients\staff_views.py:88
+msgid "A company with this commercial registration number already exists."
+msgstr "توجد شركة بنفس رقم السجل التجاري."
+
+#: billing\services.py:217
+msgid "A payment for this invoice is already waiting for confirmation."
+msgstr "توجد دفعة لهذه الفاتورة بانتظار التأكيد."
+
+#: documents\services.py:153
+msgid "A reason is required to reject a document."
+msgstr "يجب ذكر سبب لرفض المستند."
+
+#: documents\services.py:228
+msgid "A reason is required to waive a document."
+msgstr "يجب ذكر سبب للإعفاء من المستند."
+
+#: updates\services.py:236
+msgid "A reason is required."
+msgstr "السبب مطلوب."
+
+#: billing\services.py:375
+msgid "A receipt is needed before reconciling."
+msgstr "يلزم رفع الإيصال قبل المطابقة."
+
+#: billing\views.py:240
+msgid "Add at least one line."
+msgstr "أضف بنداً واحداً على الأقل."
+
+#: requests_app\services.py:202
+msgid "All required documents must be approved first."
+msgstr "يجب اعتماد جميع المستندات المطلوبة أولاً."
+
+#: clients\staff_views.py:88
+msgid "Already registered."
+msgstr "مسجّل مسبقاً."
+
+#: billing\views.py:109
+msgid "Amount (QAR)"
+msgstr "المبلغ (ريال قطري)"
+
+#: catalogue\views.py:468
+msgid "Amount cannot be negative."
+msgstr "لا يمكن أن يكون المبلغ سالباً."
+
+#: billing\services.py:35 billing\services.py:81
+msgid "Amount must be greater than zero."
+msgstr "يجب أن يكون المبلغ أكبر من صفر."
+
+#: accounts\services.py:136 clients\staff_views.py:240
+msgid "An account with these details already exists."
+msgstr "يوجد حساب بهذه البيانات."
+
+#: accounts\services.py:132
+msgid "An account with this e-mail already exists."
+msgstr "يوجد حساب بهذا البريد الإلكتروني."
+
+#: accounts\services.py:134
+msgid "An account with this phone number already exists."
+msgstr "يوجد حساب بهذا رقم الهاتف."
+
+#: clients\services.py:187
+msgid "An employee with this QID already exists."
+msgstr "يوجد موظف بهذا الرقم الشخصي."
+
+#: partners\views.py:187
+msgid "An invitation was already sent in the last hour."
+msgstr "أُرسلت دعوة خلال الساعة الأخيرة."
+
+#: requests_app\services.py:378
+msgid "Approval rejected"
+msgstr "تم رفض الاعتماد"
+
+#: proqatar\settings.py:133
+msgid "Arabic"
+msgstr "العربية"
+
+#: core\errors.py:79 core\errors.py:81
+msgid "Authentication credentials were not provided or are invalid."
+msgstr "بيانات الدخول غير مقدمة أو غير صحيحة."
+
+#: billing\views.py:108
+msgid "Bill to"
+msgstr "الفاتورة إلى"
+
+#: updates\services.py:251
+msgid "Both updates must be published and different."
+msgstr "يجب أن يكون التحديثان منشورين ومختلفين."
+
+#: clients\models.py:10
+msgid "Business Care"
+msgstr "رعاية الأعمال"
+
+#: billing\views.py:98 signatures\views.py:245
+msgid "Business details not configured"
+msgstr "بيانات المنشأة غير مضبوطة"
+
+#: billing\views.py:236 requests_app\views.py:131
+msgid "Choose a company or an individual."
+msgstr "اختر شركة أو فرداً."
+
+#: reports\views.py:169
+msgid "Choose a company."
+msgstr "اختر شركة."
+
+#: requests_app\services.py:83
+msgid "Choose a service or a bundle."
+msgstr "اختر خدمة أو باقة."
+
+#: clients\staff_views.py:159
+msgid "Choose an officer and at least one company."
+msgstr "اختر معقّباً وشركة واحدة على الأقل."
+
+#: accounts\privacy.py:56
+msgid "Choose at least one document."
+msgstr "اختر مستنداً واحداً على الأقل."
+
+#: documents\services.py:106 documents\views.py:106
+msgid "Choose at least one file."
+msgstr "اختر ملفاً واحداً على الأقل."
+
+#: requests_app\views.py:354
+msgid "Choose at least one request."
+msgstr "اختر طلباً واحداً على الأقل."
+
+#: catalogue\views.py:162
+msgid "Choose at least one service or bundle."
+msgstr "اختر خدمة أو باقة واحدة على الأقل."
+
+#: accounts\models.py:52
+msgid "Client"
+msgstr "العميل"
+
+#: core\views.py:215
+msgid "Demo data is already loaded."
+msgstr "البيانات التجريبية محمّلة بالفعل."
+
+#: core\demo.py:27
+msgid "Demo data is disabled on this installation (ALLOW_DEMO_DATA is off)."
+msgstr "البيانات التجريبية معطّلة في هذا التثبيت."
+
+#: billing\views.py:109
+msgid "Description"
+msgstr "الوصف"
+
+#: signatures\views.py:257
+msgid "Device"
+msgstr "الجهاز"
+
+#: signatures\views.py:257
+msgid "Document SHA-256"
+msgstr "بصمة المستند SHA-256"
+
+#: signatures\services.py:225
+msgid "Draw your signature."
+msgstr "ارسم توقيعك."
+
+#: billing\views.py:107
+msgid "Due"
+msgstr "الاستحقاق"
+
+#: signatures\views.py:267
+msgid ""
+"Electronic signature recorded in the ProQatar platform. The receiving "
+"authority decides whether it accepts an electronic signature."
+msgstr ""
+"توقيع إلكتروني مسجّل في منصة برو قطر. تقرر الجهة المستلمة ما إذا كانت تقبل "
+"التوقيع الإلكتروني."
+
+#: proqatar\settings.py:133
+msgid "English"
+msgstr "الإنجليزية"
+
+#: clients\staff_views.py:72
+msgid "Enter a company name (up to 200 characters)."
+msgstr "أدخل اسم الشركة (حتى 200 حرف)."
+
+#: catalogue\views.py:235
+msgid "Enter a non-negative whole number of dirhams."
+msgstr "أدخل عدداً صحيحاً غير سالب بالدرهم."
+
+#: clients\views.py:140
+msgid "Enter a number."
+msgstr "أدخل رقماً."
+
+#: staffops\views.py:50 staffops\views.py:220
+msgid "Enter a title (up to 200 characters)."
+msgstr "أدخل عنواناً (حتى 200 حرف)."
+
+#: clients\staff_views.py:78
+msgid "Enter a valid commercial registration number."
+msgstr "أدخل رقم سجل تجاري صحيحاً."
+
+#: signatures\services.py:283
+msgid "Enter a valid passport number."
+msgstr "أدخل رقم جواز سفر صحيحاً."
+
+#: catalogue\views.py:166
+msgid "Enter a whole number."
+msgstr "أدخل عدداً صحيحاً."
+
+#: staffops\views.py:222
+msgid "Enter the message (up to 500 characters)."
+msgstr "أدخل الرسالة (حتى 500 حرف)."
+
+#: integrations\adapters.py:312
+msgid "Enter the number or address to send the test message to."
+msgstr "أدخل الرقم أو العنوان الذي ستُرسل إليه رسالة الاختبار."
+
+#: billing\services.py:232
+msgid "Enter the transfer reference."
+msgstr "أدخل مرجع التحويل."
+
+#: signatures\services.py:275
+msgid "Enter your full legal name."
+msgstr "أدخل اسمك القانوني الكامل."
+
+#: clients\models.py:10
+msgid "Enterprise"
+msgstr "المؤسسات"
+
+#: core\errors.py:94
+msgid "Error."
+msgstr "خطأ."
+
+#: catalogue\views.py:461
+msgid "Give a source link or a note explaining the correction."
+msgstr "أضف رابط المصدر أو ملاحظة توضح التصحيح."
+
+#: billing\views.py:111
+msgid "Government fees are charged at cost, with receipts."
+msgstr "تُسدَّد الرسوم الحكومية بالتكلفة الفعلية مع الإيصالات."
+
+#: signatures\views.py:256
+msgid "IP address"
+msgstr "عنوان IP"
+
+#: signatures\views.py:255
+msgid "Identity"
+msgstr "الهوية"
+
+#: accounts\services.py:191
+msgid "Incorrect password."
+msgstr "كلمة المرور غير صحيحة."
+
+#: billing\views.py:107
+msgid "Invoice"
+msgstr "فاتورة"
+
+#: billing\views.py:107
+msgid "Issued"
+msgstr "تاريخ الإصدار"
+
+#: integrations\services.py:127
+msgid "Live mode needs every item of the go-live checklist to be done."
+msgstr "يتطلب الوضع الفعلي إكمال جميع بنود قائمة التشغيل."
+
+#: core\errors.py:91
+msgid "Malformed request."
+msgstr "طلب غير صالح."
+
+#: signatures\views.py:256
+msgid "Method"
+msgstr "الطريقة"
+
+#: core\errors.py:89
+msgid "Method not allowed."
+msgstr "الطريقة غير مسموحة."
+
+#: notifications\views.py:218
+msgid "Must be true or false."
+msgstr "يجب أن تكون القيمة نعم أو لا."
+
+#: clients\services.py:183
+msgid "Name is required."
+msgstr "الاسم مطلوب."
+
+#: billing\views.py:59 clients\views.py:145
+msgid "No company or individual account is active."
+msgstr "لا يوجد حساب شركة أو فرد نشط."
+
+#: accounts\views.py:233 accounts\views.py:284
+msgid "Not found."
+msgstr "غير موجود."
+
+#: accounts\views.py:288
+msgid "Nothing to verify."
+msgstr "لا يوجد ما يُتحقق منه."
+
+#: documents\uploads.py:70
+msgid "Only PDF, JPG and PNG files are accepted."
+msgstr "تُقبل ملفات PDF وJPG وPNG فقط."
+
+#: updates\services.py:234
+msgid "Only a published update can be withdrawn."
+msgstr "لا يمكن سحب إلا التحديث المنشور."
+
+#: signatures\services.py:360
+msgid "Only an open request can be cancelled."
+msgstr "يمكن إلغاء الطلب المفتوح فقط."
+
+#: signatures\services.py:372
+msgid "Only an open request can be reminded."
+msgstr "يمكن تذكير الطلب المفتوح فقط."
+
+#: accounts\views.py:363
+msgid "Only an owner can assign the owner role."
+msgstr "المالك وحده يستطيع منح دور المالك."
+
+#: accounts\views.py:361
+msgid "Only an owner can change an owner."
+msgstr "المالك وحده يستطيع تغيير مالك."
+
+#: signatures\services.py:209
+msgid "Only an owner or admin of the company may sign this document."
+msgstr "يحق لمالك الشركة أو مديرها فقط توقيع هذا المستند."
+
+#: updates\views.py:267
+msgid "Only drafts can be deleted."
+msgstr "لا يمكن حذف إلا المسودات."
+
+#: updates\views.py:252
+msgid "Only drafts can be edited. Withdraw or supersede a published update."
+msgstr "لا يمكن تعديل إلا المسودات. اسحب التحديث المنشور أو استبدله."
+
+#: billing\services.py:354
+msgid "Only government fee lines take a receipt."
+msgstr "بنود الرسوم الحكومية فقط تأخذ إيصالاً."
+
+#: billing\services.py:309
+msgid "Only paid card payments can be refunded here."
+msgstr "يمكن هنا استرجاع مدفوعات البطاقة المسدّدة فقط."
+
+#: billing\services.py:385
+msgid "Only paid invoices can be credited."
+msgstr "لا يمكن إصدار إشعار دائن إلا للفواتير المسدّدة."
+
+#: requests_app\services.py:241
+msgid "Only requests in the last stage can be completed."
+msgstr "لا يمكن إكمال إلا الطلبات في المرحلة الأخيرة."
+
+#: billing\services.py:152
+msgid "Only unpaid invoices can be voided; use a credit note for paid ones."
+msgstr ""
+"لا يمكن إلغاء إلا الفواتير غير المسدّدة؛ استخدم إشعاراً دائناً للمسدّدة."
+
+#: clients\models.py:10
+msgid "Pay as you go"
+msgstr "الدفع عند الطلب"
+
+#: requests_app\views.py:60
+msgid "ProQatar"
+msgstr "برو قطر"
+
+#: partners\views.py:68
+msgid "Provide an e-mail or a phone number."
+msgstr "أدخل بريداً إلكترونياً أو رقم هاتف."
+
+#: signatures\services.py:166
+msgid "Provide the title and the text to be signed."
+msgstr "أدخل العنوان والنص المطلوب توقيعه."
+
+#: billing\views.py:109
+msgid "Qty"
+msgstr "الكمية"
+
+#: signatures\views.py:257
+msgid "Record SHA-256"
+msgstr "بصمة السجل SHA-256"
+
+#: signatures\views.py:255
+msgid "Reference"
+msgstr "المرجع"
+
+#: integrations\services.py:183
+msgid "Run the sandbox test in test mode."
+msgstr "شغّل اختبار البيئة التجريبية في الوضع التجريبي."
+
+#: integrations\views.py:32
+msgid "Save the credentials first."
+msgstr "احفظ بيانات الاعتماد أولاً."
+
+#: accounts\views.py:331 clients\views.py:90
+msgid "Send the X-Company-Id header to act as a company."
+msgstr "أرسل ترويسة X-Company-Id للعمل باسم شركة."
+
+#: signatures\views.py:256
+msgid "Signed at"
+msgstr "وقت التوقيع"
+
+#: signatures\views.py:255
+msgid "Signed by"
+msgstr "وقّعه"
+
+#: accounts\privacy.py:56 billing\services.py:35
+msgid "Some fields are not valid."
+msgstr "بعض الحقول غير صحيحة."
+
+#: accounts\models.py:52
+msgid "Staff"
+msgstr "الموظفون"
+
+#: signatures\services.py:206
+msgid "Staff cannot sign on behalf of a client."
+msgstr "لا يمكن لموظفينا التوقيع نيابةً عن العميل."
+
+#: requests_app\services.py:235
+msgid "Stage must be between 1 and 6."
+msgstr "يجب أن تكون المرحلة بين 1 و6."
+
+#: billing\views.py:107
+msgid "Status"
+msgstr "الحالة"
+
+#: integrations\adapters.py:506
+msgid "Tesseract is not installed on the server."
+msgstr "برنامج Tesseract غير مثبّت على الخادم."
+
+#: clients\services.py:177
+msgid "The CSV needs a header row with a 'name' column."
+msgstr "يحتاج ملف CSV إلى صف عناوين يتضمن عمود «name»."
+
+#: documents\uploads.py:80
+msgid "The PDF file looks damaged."
+msgstr "يبدو أن ملف PDF تالف."
+
+#: billing\services.py:357
+msgid "The client has not paid this invoice yet."
+msgstr "لم يسدّد العميل هذه الفاتورة بعد."
+
+#: accounts\services.py:105 accounts\services.py:224
+msgid "The code is not correct or has expired."
+msgstr "الرمز غير صحيح أو انتهت صلاحيته."
+
+#: billing\services.py:388
+msgid "The credit cannot exceed what was paid."
+msgstr "لا يمكن أن يتجاوز الدائن المبلغ المسدّد."
+
+#: accounts\services.py:191 accounts\services.py:232
+msgid "The current password is not correct."
+msgstr "كلمة المرور الحالية غير صحيحة."
+
+#: signatures\services.py:303
+msgid "The document changed after you opened it. Reload and read it again."
+msgstr "تغيّر المستند بعد أن فتحته. أعد التحميل واقرأه من جديد."
+
+#: signatures\services.py:237 signatures\services.py:229
+msgid "The drawn signature must be a PNG image."
+msgstr "يجب أن يكون التوقيع المرسوم صورة PNG."
+
+#: accounts\services.py:58 accounts\services.py:268
+msgid "The e-mail/phone or password is not correct."
+msgstr "البريد الإلكتروني أو الهاتف أو كلمة المرور غير صحيحة."
+
+#: documents\uploads.py:82
+msgid "The file contains active content and was rejected."
+msgstr "يحتوي الملف على محتوى نشط وتم رفضه."
+
+#: documents\uploads.py:67
+msgid "The file is empty."
+msgstr "الملف فارغ."
+
+#: documents\uploads.py:62 documents\uploads.py:65
+msgid "The file is larger than %(mb)s MB."
+msgstr "حجم الملف أكبر من %(mb)s ميغابايت."
+
+#: documents\uploads.py:102
+msgid "The file was rejected by the virus scan."
+msgstr "رفض فحص الفيروسات هذا الملف."
+
+#: documents\uploads.py:98
+msgid "The image could not be read."
+msgstr "تعذّرت قراءة الصورة."
+
+#: requests_app\services.py:207
+msgid "The invoice must be paid first."
+msgstr "يجب سداد الفاتورة أولاً."
+
+#: integrations\adapters.py:432 integrations\http.py:73
+msgid ""
+"The provider could not be reached. Please try again or use another method."
+msgstr "تعذّر الوصول إلى مزود الخدمة. حاول مرة أخرى أو استخدم وسيلة أخرى."
+
+#: integrations\adapters.py:49 integrations\adapters.py:209
+msgid "The provider credentials are not saved yet."
+msgstr "لم تُحفظ بيانات اعتماد المزود بعد."
+
+#: integrations\adapters.py:447 integrations\http.py:76
+msgid ""
+"The provider is having problems. Please try again or use another method."
+msgstr "يواجه مزود الخدمة مشكلة. حاول مرة أخرى أو استخدم وسيلة أخرى."
+
+#: integrations\http.py:78
+msgid "The provider rejected the credentials."
+msgstr "رفض المزود بيانات الاعتماد."
+
+#: integrations\adapters.py:132 integrations\http.py:80
+msgid "The provider rejected the request."
+msgstr "رفض المزود الطلب."
+
+#: integrations\adapters.py:146 integrations\adapters.py:221
+msgid "The provider returned an unreadable response."
+msgstr "أعاد المزود استجابة غير مقروءة."
+
+#: billing\services.py:311
+msgid "The refund cannot exceed what was paid."
+msgstr "لا يمكن أن يتجاوز الاسترجاع المبلغ المسدّد."
+
+#: accounts\views.py:170 accounts\views.py:166
+msgid "The session has expired. Please sign in again."
+msgstr "انتهت الجلسة. يرجى تسجيل الدخول مجدداً."
+
+#: signatures\services.py:233 signatures\services.py:245
+msgid "The signature image could not be read."
+msgstr "تعذّرت قراءة صورة التوقيع."
+
+#: signatures\services.py:235
+msgid "The signature image is too large."
+msgstr "صورة التوقيع كبيرة جداً."
+
+#: signatures\services.py:250
+msgid "The signature is empty. Draw it again."
+msgstr "التوقيع فارغ. ارسمه من جديد."
+
+#: integrations\adapters.py:462
+msgid "The storage returned different data than was written."
+msgstr "أعاد التخزين بيانات مختلفة عن المكتوبة."
+
+#: billing\services.py:39
+msgid "The wallet balance is not enough."
+msgstr "رصيد المحفظة غير كافٍ."
+
+#: requests_app\services.py:369
+msgid "There is no pending approval for this request."
+msgstr "لا يوجد اعتماد معلّق لهذا الطلب."
+
+#: documents\services.py:148
+msgid "There is no uploaded file to review."
+msgstr "لا يوجد ملف مرفوع للمراجعة."
+
+#: staffops\services.py:81
+msgid "This campaign was already sent."
+msgstr "تم إرسال هذه الحملة مسبقاً."
+
+#: notifications\expiry.py:199
+msgid "This document cannot be renewed online."
+msgstr "لا يمكن تجديد هذا المستند عبر الإنترنت."
+
+#: signatures\views.py:205
+msgid "This document has not been signed."
+msgstr "لم يتم توقيع هذا المستند."
+
+#: documents\services.py:104
+msgid "This document is already approved."
+msgstr "تم اعتماد هذا المستند بالفعل."
+
+#: signatures\services.py:296
+msgid "This document is already signed."
+msgstr "تم توقيع هذا المستند مسبقاً."
+
+#: signatures\services.py:211
+msgid "This document must be signed by the person it was addressed to."
+msgstr "يجب أن يوقّع هذا المستند الشخص الموجّه إليه."
+
+#: documents\views.py:187
+msgid "This download link has expired."
+msgstr "انتهت صلاحية رابط التنزيل."
+
+#: billing\services.py:200 billing\services.py:229
+msgid "This field is required."
+msgstr "هذا الحقل مطلوب."
+
+#: documents\uploads.py:74
+msgid "This file type is not accepted for this document."
+msgstr "نوع الملف غير مقبول لهذا المستند."
+
+#: billing\services.py:78
+msgid "This idempotency key was used for another account."
+msgstr "استُخدم مفتاح التكرار هذا لحساب آخر."
+
+#: billing\services.py:204
+msgid "This idempotency key was used for another invoice."
+msgstr "استُخدم مفتاح التكرار هذا لفاتورة أخرى."
+
+#: catalogue\views.py:250 partners\views.py:132
+msgid "This identifier already exists."
+msgstr "هذا المعرّف موجود بالفعل."
+
+#: integrations\adapters.py:300 integrations\services.py:123
+msgid ""
+"This integration is documented as an extension point and is not implemented "
+"yet."
+msgstr "هذا التكامل نقطة توسعة موثّقة ولم يُنفَّذ بعد."
+
+#: accounts\services.py:261 accounts\views.py:437
+msgid "This invitation is invalid or has expired."
+msgstr "هذه الدعوة غير صالحة أو منتهية."
+
+#: billing\services.py:141
+msgid "This invoice can no longer be changed."
+msgstr "لم يعد بالإمكان تعديل هذه الفاتورة."
+
+#: billing\services.py:213
+msgid "This invoice cannot be paid."
+msgstr "لا يمكن سداد هذه الفاتورة."
+
+#: billing\services.py:215
+msgid "This invoice has nothing to pay."
+msgstr "لا يوجد مبلغ مستحق في هذه الفاتورة."
+
+#: clients\services.py:150
+msgid "This link is invalid or has expired."
+msgstr "هذا الرابط غير صالح أو منتهٍ."
+
+#: partners\views.py:182
+msgid "This partner has no contact details for that channel."
+msgstr "لا توجد بيانات اتصال لهذا الشريك عبر هذه القناة."
+
+#: partners\views.py:184
+msgid "This partner is paused."
+msgstr "هذا الشريك موقوف."
+
+#: accounts\services.py:126
+msgid "This password is too weak."
+msgstr "كلمة المرور ضعيفة."
+
+#: integrations\services.py:341 integrations\services.py:350
+msgid "This payment method is not available yet."
+msgstr "وسيلة الدفع هذه غير متاحة بعد."
+
+#: billing\services.py:209
+msgid "This payment method is not available."
+msgstr "وسيلة الدفع هذه غير متاحة."
+
+#: billing\services.py:330 billing\services.py:342
+msgid "This payment was already decided."
+msgstr "تم البتّ في هذه الدفعة بالفعل."
+
+#: accounts\services.py:247
+msgid "This person is already a member of the company."
+msgstr "هذا الشخص عضو في الشركة بالفعل."
+
+#: signatures\services.py:176
+msgid ""
+"This person may not sign for this account (owner or admin of the company "
+"only)."
+msgstr "لا يحق لهذا الشخص التوقيع عن هذا الحساب (مالك الشركة أو مديرها فقط)."
+
+#: integrations\adapters.py:102
+msgid ""
+"This provider does not support refunds through the API; refund manually."
+msgstr "لا يدعم هذا المزود الاسترجاع عبر الواجهة؛ نفّذ الاسترجاع يدوياً."
+
+#: requests_app\services.py:228 requests_app\services.py:351
+msgid "This request is closed."
+msgstr "هذا الطلب مغلق."
+
+#: requests_app\services.py:196
+msgid "This request is waiting for approval and cannot start yet."
+msgstr "هذا الطلب بانتظار الاعتماد ولا يمكن أن يبدأ بعد."
+
+#: requests_app\services.py:418
+msgid "This request was already rated."
+msgstr "تم تقييم هذا الطلب بالفعل."
+
+#: requests_app\services.py:92
+msgid "This service has no fixed fee yet. Please request a quote."
+msgstr "لا توجد أتعاب ثابتة لهذه الخدمة بعد. يرجى طلب عرض سعر."
+
+#: catalogue\services.py:36
+msgid "This service has no requirement version."
+msgstr "لا يوجد إصدار متطلبات لهذه الخدمة."
+
+#: requests_app\services.py:87
+msgid "This service is not available."
+msgstr "هذه الخدمة غير متاحة."
+
+#: requests_app\services.py:89
+msgid "This service is not offered to your account type."
+msgstr "هذه الخدمة غير متاحة لنوع حسابك."
+
+#: signatures\services.py:298 signatures\services.py:347
+msgid "This signature request is no longer open."
+msgstr "طلب التوقيع هذا لم يعد مفتوحاً."
+
+#: billing\services.py:93 billing\services.py:105
+msgid "This top-up was already decided."
+msgstr "تم البتّ في طلب الشحن هذا بالفعل."
+
+#: updates\services.py:86
+msgid "This update was withdrawn or superseded."
+msgstr "تم سحب هذا التحديث أو استبداله."
+
+#: requests_app\services.py:353
+msgid "This version belongs to another service."
+msgstr "هذا الإصدار يخص خدمة أخرى."
+
+#: clients\staff_views.py:75
+msgid "Too long."
+msgstr "النص طويل جداً."
+
+#: accounts\services.py:62
+msgid "Too many failed attempts. Try again later."
+msgstr "محاولات فاشلة كثيرة. حاول لاحقاً."
+
+#: core\errors.py:87
+msgid "Too many requests. Please try again later."
+msgstr "طلبات كثيرة. يرجى المحاولة لاحقاً."
+
+#: billing\views.py:110
+msgid "Total"
+msgstr "الإجمالي"
+
+#: signatures\services.py:256
+msgid "Type your full name (2 to 80 characters)."
+msgstr "اكتب اسمك الكامل (من 2 إلى 80 حرفاً)."
+
+#: billing\views.py:109
+msgid "Unit (QAR)"
+msgstr "سعر الوحدة (ريال قطري)"
+
+#: signatures\views.py:121
+msgid "Unknown account."
+msgstr "حساب غير معروف."
+
+#: updates\views.py:192
+msgid "Unknown authority."
+msgstr "جهة غير معروفة."
+
+#: catalogue\services.py:280
+msgid "Unknown bundle."
+msgstr "باقة غير معروفة."
+
+#: requests_app\views.py:135 staffops\views.py:77
+msgid "Unknown company."
+msgstr "شركة غير معروفة."
+
+#: requests_app\services.py:446
+msgid "Unknown delivery status."
+msgstr "حالة توصيل غير معروفة."
+
+#: signatures\services.py:162 signatures\services.py:171
+msgid "Unknown document kind."
+msgstr "نوع مستند غير معروف."
+
+#: documents\views.py:103 requests_app\views.py:400
+msgid "Unknown document type."
+msgstr "نوع مستند غير معروف."
+
+#: catalogue\services.py:192
+msgid "Unknown document type: %(code)s"
+msgstr "نوع مستند غير معروف: %(code)s"
+
+#: requests_app\views.py:155
+msgid "Unknown employee."
+msgstr "موظف غير معروف."
+
+#: requests_app\views.py:160
+msgid "Unknown family member."
+msgstr "فرد عائلة غير معروف."
+
+#: requests_app\views.py:140 staffops\views.py:82
+msgid "Unknown individual."
+msgstr "فرد غير معروف."
+
+#: integrations\adapters.py:521
+msgid "Unknown integration."
+msgstr "تكامل غير معروف."
+
+#: staffops\services.py:69 staffops\views.py:217
+msgid "Unknown lifecycle stage."
+msgstr "مرحلة دورة حياة غير معروفة."
+
+#: requests_app\views.py:309 requests_app\views.py:362
+msgid "Unknown officer."
+msgstr "معقّب غير معروف."
+
+#: integrations\views.py:193
+msgid "Unknown payment method."
+msgstr "وسيلة دفع غير معروفة."
+
+#: signatures\views.py:128
+msgid "Unknown person."
+msgstr "شخص غير معروف."
+
+#: clients\staff_views.py:81
+msgid "Unknown plan."
+msgstr "باقة غير معروفة."
+
+#: requests_app\services.py:333
+msgid "Unknown priority."
+msgstr "أولوية غير معروفة."
+
+#: staffops\views.py:72
+msgid "Unknown request."
+msgstr "طلب غير معروف."
+
+#: clients\staff_views.py:238
+msgid "Unknown role."
+msgstr "دور غير معروف."
+
+#: catalogue\services.py:286 requests_app\views.py:150
+msgid "Unknown service."
+msgstr "خدمة غير معروفة."
+
+#: clients\staff_views.py:86 staffops\views.py:63
+msgid "Unknown staff member."
+msgstr "موظف غير معروف."
+
+#: requests_app\services.py:230
+msgid "Unknown status."
+msgstr "حالة غير معروفة."
+
+#: integrations\views.py:96
+msgid "Unknown step."
+msgstr "خطوة غير معروفة."
+
+#: updates\views.py:296
+msgid "Unknown update."
+msgstr "تحديث غير معروف."
+
+#: catalogue\views.py:193 core\views.py:160
+msgid "Unknown value."
+msgstr "قيمة غير معروفة."
+
+#: requests_app\views.py:415
+msgid "Unknown version."
+msgstr "إصدار غير معروف."
+
+#: core\errors.py:93
+msgid "Unsupported media type."
+msgstr "نوع الوسائط غير مدعوم."
+
+#: billing\services.py:229 billing\views.py:206
+msgid "Upload the bank transfer proof."
+msgstr "ارفع إثبات التحويل البنكي."
+
+#: requests_app\services.py:213
+msgid "Upload the government fee receipts before closing."
+msgstr "ارفع إيصالات الرسوم الحكومية قبل الإغلاق."
+
+#: staffops\views.py:268
+msgid "Use 1 to 365 days."
+msgstr "استخدم من 1 إلى 365 يوماً."
+
+#: signatures\views.py:105
+msgid "Use 1 to 60 months."
+msgstr "استخدم من 1 إلى 60 شهراً."
+
+#: signatures\services.py:179
+msgid "Use 1 to 90 days."
+msgstr "استخدم من 1 إلى 90 يوماً."
+
+#: notifications\views.py:176 notifications\views.py:76
+msgid "Use 90, 60, 30 or 7."
+msgstr "استخدم 90 أو 60 أو 30 أو 7."
+
+#: notifications\views.py:170
+msgid "Use a list of 90, 60, 30 or 7."
+msgstr "استخدم قائمة من 90 أو 60 أو 30 أو 7."
+
+#: requests_app\services.py:420
+msgid "Use a rating from 1 to 5."
+msgstr "استخدم تقييماً من 1 إلى 5."
+
+#: documents\services.py:146
+msgid "Use approved or rejected."
+msgstr "استخدم «معتمد» أو «مرفوض»."
+
+#: signatures\services.py:306
+msgid "Use drawn or typed."
+msgstr "استخدم الرسم أو الكتابة."
+
+#: partners\views.py:179
+msgid "Use email or whatsapp."
+msgstr "استخدم البريد الإلكتروني أو واتساب."
+
+#: catalogue\views.py:406
+msgid "Use fee, document or service."
+msgstr "استخدم «fee» أو «document» أو «service»."
+
+#: partners\views.py:211
+msgid "Use link or text."
+msgstr "استخدم الرابط أو النص."
+
+#: signatures\views.py:138
+msgid "Use poa or authorisation."
+msgstr "استخدم وكالة أو تفويض."
+
+#: signatures\services.py:279
+msgid "Use qid or passport."
+msgstr "استخدم الهوية القطرية أو جواز السفر."
+
+#: integrations\services.py:120
+msgid "Use test or live."
+msgstr "استخدم «test» أو «live»."
+
+#: core\views.py:34 documents\services.py:255
+msgid "Use the format YYYY-MM-DD."
+msgstr "استخدم الصيغة YYYY-MM-DD."
+
+#: reports\views.py:31
+msgid "Use the format YYYY-MM."
+msgstr "استخدم الصيغة YYYY-MM."
+
+#: signatures\views.py:256
+msgid "Valid until"
+msgstr "صالح حتى"
+
+#: signatures\views.py:259
+msgid "Verified: the record is unchanged."
+msgstr "تم التحقق: السجل لم يتغيّر."
+
+#: signatures\views.py:259
+msgid "WARNING: the record does not match its seal."
+msgstr "تحذير: السجل لا يطابق ختمه."
+
+#: requests_app\services.py:111
+msgid "Waiting for approval"
+msgstr "بانتظار الاعتماد"
+
+#: partners\views.py:37
+msgid "We could not find a request with these details."
+msgstr "لم نعثر على طلب بهذه البيانات."
+
+#: requests_app\services.py:397
+msgid "Write a message or attach a file."
+msgstr "اكتب رسالة أو أرفق ملفاً."
+
+#: core\tenancy.py:73 core\tenancy.py:70
+msgid "You are not a member of this company."
+msgstr "لست عضواً في هذه الشركة."
+
+#: signatures\services.py:204
+msgid "You are not allowed to sign this document."
+msgstr "لا يحق لك توقيع هذا المستند."
+
+#: requests_app\services.py:416
+msgid "You can rate a request after it is completed."
+msgstr "يمكنك تقييم الطلب بعد اكتماله."
+
+#: requests_app\services.py:371
+msgid "You cannot approve your own request."
+msgstr "لا يمكنك اعتماد طلبك بنفسك."
+
+#: core\errors.py:63 core\errors.py:83
+msgid "You do not have permission to do this."
+msgstr "ليست لديك صلاحية للقيام بذلك."
+
+#: signatures\services.py:285
+msgid "You must confirm that you have read and accept this document."
+msgstr "يجب أن تؤكد أنك قرأت هذا المستند وتوافق عليه."

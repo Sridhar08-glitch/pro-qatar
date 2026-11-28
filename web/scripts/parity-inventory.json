@@ -1,0 +1,6105 @@
+{
+ "generated": "2026-11-26T09:57:34.334Z",
+ "rows": [
+  {
+   "app": "website",
+   "kind": "component/behaviour",
+   "name": "toast",
+   "desc": "demo function toast()",
+   "status": "done",
+   "file": "src/components/ui/Toast.tsx",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "dialog",
+   "name": "openDialog",
+   "desc": "demo function openDialog()",
+   "status": "done",
+   "file": "src/components/ui/Dialog.tsx (Dialog, Drawer, focus trap)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "dialog",
+   "name": "closeDialog",
+   "desc": "demo function closeDialog()",
+   "status": "done",
+   "file": "src/components/ui/Dialog.tsx (Dialog, Drawer, focus trap)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "component/behaviour",
+   "name": "trap",
+   "desc": "demo function trap()",
+   "status": "done",
+   "file": "src/components/ui/Dialog.tsx (Dialog, Drawer, focus trap)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "component/behaviour",
+   "name": "initTheme",
+   "desc": "demo function initTheme()",
+   "status": "done",
+   "file": "src/components/providers/ThemeProvider.tsx + ui/Toggles.tsx",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "component/behaviour",
+   "name": "toggleTheme",
+   "desc": "demo function toggleTheme()",
+   "status": "done",
+   "file": "src/components/providers/ThemeProvider.tsx + ui/Toggles.tsx",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderHeader",
+   "desc": "demo function renderHeader()",
+   "status": "in progress",
+   "file": "src/components/shell/* (DashboardShell, PersonalShell, SiteShell, Footer, NotificationsPanel, UserMenu)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "drawer",
+   "name": "openDrawer",
+   "desc": "demo function openDrawer()",
+   "status": "done",
+   "file": "src/components/ui/Dialog.tsx (Dialog, Drawer, focus trap)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "list/table",
+   "name": "radarRows",
+   "desc": "demo function radarRows()",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "chart",
+   "name": "ring",
+   "desc": "demo function ring()",
+   "status": "done",
+   "file": "src/components/ui/Progress.tsx (ProgressRing)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "component/behaviour",
+   "name": "stepsHtml",
+   "desc": "demo function stepsHtml()",
+   "status": "done",
+   "file": "src/components/ui/Stepper.tsx (Tracker)",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderHero",
+   "desc": "demo function renderHero()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderTrack",
+   "desc": "demo function renderTrack()",
+   "status": "todo",
+   "file": "",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "component/behaviour",
+   "name": "hayOf",
+   "desc": "demo function hayOf()",
+   "status": "in progress",
+   "file": "src/features/apply/ServicePicker.tsx + src/lib/catalogue/filter.ts (website variant todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "component/behaviour",
+   "name": "matches",
+   "desc": "demo function matches()",
+   "status": "in progress",
+   "file": "src/features/apply/ServicePicker.tsx + src/lib/catalogue/filter.ts (website variant todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "component/behaviour",
+   "name": "results",
+   "desc": "demo function results()",
+   "status": "in progress",
+   "file": "src/features/apply/ServicePicker.tsx + src/lib/catalogue/filter.ts (website variant todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderServicesShell",
+   "desc": "demo function renderServicesShell()",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "component/behaviour",
+   "name": "svcCard",
+   "desc": "demo function svcCard()",
+   "status": "in progress",
+   "file": "src/features/apply/ServicePicker.tsx + src/lib/catalogue/filter.ts (website variant todo)",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "component/behaviour",
+   "name": "svcRow",
+   "desc": "demo function svcRow()",
+   "status": "in progress",
+   "file": "src/features/apply/ServicePicker.tsx + src/lib/catalogue/filter.ts (website variant todo)",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderQuotePill",
+   "desc": "demo function renderQuotePill()",
+   "status": "todo",
+   "file": "",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderBundles",
+   "desc": "demo function renderBundles()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderBundleDetail",
+   "desc": "demo function renderBundleDetail()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderJourneys",
+   "desc": "demo function renderJourneys()",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderEstimator",
+   "desc": "demo function renderEstimator()",
+   "status": "todo",
+   "file": "",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderPlatform",
+   "desc": "demo function renderPlatform()",
+   "status": "todo",
+   "file": "",
+   "source": "/reports/upsell, /system/*",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderRadar",
+   "desc": "demo function renderRadar()",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderTour",
+   "desc": "demo function renderTour()",
+   "status": "todo",
+   "file": "",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderHow",
+   "desc": "demo function renderHow()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderPlans",
+   "desc": "demo function renderPlans()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderTrust",
+   "desc": "demo function renderTrust()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderPartners",
+   "desc": "demo function renderPartners()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderFaq",
+   "desc": "demo function renderFaq()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderContact",
+   "desc": "demo function renderContact()",
+   "status": "todo",
+   "file": "",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "component/behaviour",
+   "name": "formFields",
+   "desc": "demo function formFields()",
+   "status": "done",
+   "file": "src/components/ui/forms/* + src/lib/validation.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "component/behaviour",
+   "name": "validate",
+   "desc": "demo function validate()",
+   "status": "done",
+   "file": "src/components/ui/forms/* + src/lib/validation.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderSignin",
+   "desc": "demo function renderSignin()",
+   "status": "done",
+   "file": "src/features/auth/*",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderFooter",
+   "desc": "demo function renderFooter()",
+   "status": "in progress",
+   "file": "src/components/shell/* (DashboardShell, PersonalShell, SiteShell, Footer, NotificationsPanel, UserMenu)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "overlay",
+   "name": "openQuote",
+   "desc": "demo function openQuote()",
+   "status": "todo",
+   "file": "",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "component/behaviour",
+   "name": "closeMenus",
+   "desc": "demo function closeMenus()",
+   "status": "in progress",
+   "file": "src/components/shell/* (DashboardShell, PersonalShell, SiteShell, Footer, NotificationsPanel, UserMenu)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderUpdates",
+   "desc": "demo function renderUpdates()",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "overlay",
+   "name": "openUpdate",
+   "desc": "demo function openUpdate()",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "view",
+   "name": "renderAll",
+   "desc": "demo function renderAll()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "theme",
+   "desc": "data-act=\"theme\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "lang",
+   "desc": "data-act=\"lang\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "signin",
+   "desc": "data-act=\"signin\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "quote",
+   "desc": "data-act=\"quote\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "drawer",
+   "desc": "data-act=\"drawer\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "closedlg",
+   "desc": "data-act=\"closedlg\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "aud",
+   "desc": "data-act=\"aud\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/audit/",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "toast",
+   "desc": "data-act=\"toast\" handler",
+   "status": "done",
+   "file": "src/components/ui/Toast.tsx",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "trackref",
+   "desc": "data-act=\"trackref\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "poptoggle",
+   "desc": "data-act=\"poptoggle\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "favtoggle",
+   "desc": "data-act=\"favtoggle\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "view",
+   "desc": "data-act=\"view\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "fav",
+   "desc": "data-act=\"fav\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "addsvc",
+   "desc": "data-act=\"addsvc\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "detail",
+   "desc": "data-act=\"detail\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "cat",
+   "desc": "data-act=\"cat\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "clearfilters",
+   "desc": "data-act=\"clearfilters\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "azjump",
+   "desc": "data-act=\"azjump\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "more",
+   "desc": "data-act=\"more\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "bunsel",
+   "desc": "data-act=\"bunsel\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "jump",
+   "desc": "data-act=\"jump\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "addbun",
+   "desc": "data-act=\"addbun\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "jkind",
+   "desc": "data-act=\"jkind\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "jstep",
+   "desc": "data-act=\"jstep\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "jprev",
+   "desc": "data-act=\"jprev\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "jnext",
+   "desc": "data-act=\"jnext\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "step",
+   "desc": "data-act=\"step\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "clearcart",
+   "desc": "data-act=\"clearcart\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "tourSvc",
+   "desc": "data-act=\"tourSvc\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "tour",
+   "desc": "data-act=\"tour\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "billing",
+   "desc": "data-act=\"billing\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "partner",
+   "desc": "data-act=\"partner\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/partners/",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "copy",
+   "desc": "data-act=\"copy\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/companies/ (staff 360)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "updauth",
+   "desc": "data-act=\"updauth\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "updnew",
+   "desc": "data-act=\"updnew\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "updcheck",
+   "desc": "data-act=\"updcheck\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "upd",
+   "desc": "data-act=\"upd\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "action",
+   "name": "updreset",
+   "desc": "data-act=\"updreset\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "shortcut",
+   "name": "key Escape",
+   "desc": "keyboard handler for \"Escape\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "shortcut",
+   "name": "key /",
+   "desc": "keyboard handler for \"/\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "strings",
+   "name": "bilingual strings",
+   "desc": "431 L(en, ar) pairs inline in JS (move to messages/*.json)",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "css",
+   "name": "stylesheet",
+   "desc": "69692 bytes, 859 rules, 16 media queries, 10 RTL rules, 158 class families: port faithfully into CSS modules",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "persist",
+   "desc": "demo function persist()",
+   "status": "done",
+   "file": "Next.js App Router + src/config/routes.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "restore",
+   "desc": "demo function restore()",
+   "status": "done",
+   "file": "Next.js App Router + src/config/routes.ts",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "toast",
+   "desc": "demo function toast()",
+   "status": "done",
+   "file": "src/components/ui/Toast.tsx",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "overlay",
+   "name": "openLayer",
+   "desc": "demo function openLayer()",
+   "status": "done",
+   "file": "src/components/ui/Dialog.tsx (Dialog, Drawer, focus trap)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "closeLayer",
+   "desc": "demo function closeLayer()",
+   "status": "done",
+   "file": "src/components/ui/Dialog.tsx (Dialog, Drawer, focus trap)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "dialog",
+   "name": "modal",
+   "desc": "demo function modal()",
+   "status": "done",
+   "file": "src/components/ui/Dialog.tsx (Dialog, Drawer, focus trap)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "overlay",
+   "name": "showTip",
+   "desc": "demo function showTip()",
+   "status": "done",
+   "file": "src/components/ui/Tooltip.tsx",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "fieldErr",
+   "desc": "demo function fieldErr()",
+   "status": "done",
+   "file": "src/components/ui/forms/* + src/lib/validation.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "checkForm",
+   "desc": "demo function checkForm()",
+   "status": "done",
+   "file": "src/components/ui/forms/* + src/lib/validation.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "loadViews",
+   "desc": "demo function loadViews()",
+   "status": "done",
+   "file": "Next.js App Router + src/config/routes.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "view",
+   "name": "renderShell",
+   "desc": "demo function renderShell()",
+   "status": "in progress",
+   "file": "src/components/shell/* (DashboardShell, PersonalShell, SiteShell, Footer, NotificationsPanel, UserMenu)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "view",
+   "name": "renderBell",
+   "desc": "demo function renderBell()",
+   "status": "in progress",
+   "file": "src/components/shell/* (DashboardShell, PersonalShell, SiteShell, Footer, NotificationsPanel, UserMenu)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "closeMenus",
+   "desc": "demo function closeMenus()",
+   "status": "in progress",
+   "file": "src/components/shell/* (DashboardShell, PersonalShell, SiteShell, Footer, NotificationsPanel, UserMenu)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "searchResults",
+   "desc": "demo function searchResults()",
+   "status": "in progress",
+   "file": "src/components/ui/CommandPalette.tsx (shell wiring done; shortcuts dialog todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "paintSearch",
+   "desc": "demo function paintSearch()",
+   "status": "in progress",
+   "file": "src/components/ui/CommandPalette.tsx (shell wiring done; shortcuts dialog todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "parseHash",
+   "desc": "demo function parseHash()",
+   "status": "done",
+   "file": "Next.js App Router + src/config/routes.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "route",
+   "desc": "demo function route()",
+   "status": "done",
+   "file": "Next.js App Router + src/config/routes.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "syncOverlays",
+   "desc": "demo function syncOverlays()",
+   "status": "done",
+   "file": "src/components/ui/Dialog.tsx (Dialog, Drawer, focus trap)",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "drawerClosed",
+   "desc": "demo function drawerClosed()",
+   "status": "done",
+   "file": "src/components/ui/Dialog.tsx (Dialog, Drawer, focus trap)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "chart",
+   "name": "ringSvg",
+   "desc": "demo function ringSvg()",
+   "status": "done",
+   "file": "src/components/ui/Progress.tsx (ProgressRing)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "chart",
+   "name": "trendSvg",
+   "desc": "demo function trendSvg()",
+   "status": "done",
+   "file": "src/components/ui/charts/Charts.tsx",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "list/table",
+   "name": "nextRows",
+   "desc": "demo function nextRows()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "miniCal",
+   "desc": "demo function miniCal()",
+   "status": "done",
+   "file": "src/components/ui/Calendar.tsx",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "list/table",
+   "name": "reqRows",
+   "desc": "demo function reqRows()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "list/table",
+   "name": "reqTable",
+   "desc": "demo function reqTable()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "drawer",
+   "name": "openReqDrawer",
+   "desc": "demo function openReqDrawer()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "trackerHtml",
+   "desc": "demo function trackerHtml()",
+   "status": "done",
+   "file": "src/components/ui/Stepper.tsx (Tracker)",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "list/table",
+   "name": "missingList",
+   "desc": "demo function missingList()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "drawer",
+   "name": "repaintDrawer",
+   "desc": "demo function repaintDrawer()",
+   "status": "todo",
+   "file": "",
+   "source": "/reports/* (computed server side; show only what the API can compute)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "wizard step",
+   "name": "wizardView",
+   "desc": "demo function wizardView()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "wizard step",
+   "name": "wzFoot",
+   "desc": "demo function wzFoot()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "recentIds",
+   "desc": "demo function recentIds()",
+   "status": "in progress",
+   "file": "src/features/apply/ServicePicker.tsx + src/lib/catalogue/filter.ts (website variant todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "list/table",
+   "name": "catList",
+   "desc": "demo function catList()",
+   "status": "in progress",
+   "file": "src/features/apply/ServicePicker.tsx + src/lib/catalogue/filter.ts (website variant todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "svcRow",
+   "desc": "demo function svcRow()",
+   "status": "in progress",
+   "file": "src/features/apply/ServicePicker.tsx + src/lib/catalogue/filter.ts (website variant todo)",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "svcListHtml",
+   "desc": "demo function svcListHtml()",
+   "status": "in progress",
+   "file": "src/features/apply/ServicePicker.tsx + src/lib/catalogue/filter.ts (website variant todo)",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "company",
+   "kind": "wizard step",
+   "name": "wzService",
+   "desc": "demo function wzService()",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "wizard step",
+   "name": "wzWho",
+   "desc": "demo function wzWho()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "wizard step",
+   "name": "wzDocs",
+   "desc": "demo function wzDocs()",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "wizard step",
+   "name": "wzSummary",
+   "desc": "demo function wzSummary()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "company",
+   "kind": "wizard step",
+   "name": "wzReview",
+   "desc": "demo function wzReview()",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "wizard step",
+   "name": "wzPay",
+   "desc": "demo function wzPay()",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "wizard step",
+   "name": "wzReviewInner",
+   "desc": "demo function wzReviewInner()",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "wizard step",
+   "name": "wzPayInner",
+   "desc": "demo function wzPayInner()",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "wizard step",
+   "name": "wzDone",
+   "desc": "demo function wzDone()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "wizard step",
+   "name": "wizNext",
+   "desc": "demo function wizNext()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "view",
+   "name": "renderApps",
+   "desc": "demo function renderApps()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "boot",
+   "desc": "demo function boot()",
+   "status": "done",
+   "file": "Next.js App Router + src/config/routes.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "bulk/bar",
+   "name": "phaseBar",
+   "desc": "demo function phaseBar()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "list/table",
+   "name": "empRows",
+   "desc": "demo function empRows()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "list/table",
+   "name": "empTable",
+   "desc": "demo function empTable()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "bulk/bar",
+   "name": "bulkBar",
+   "desc": "demo function bulkBar()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "drawer",
+   "name": "openEmpDrawer",
+   "desc": "demo function openEmpDrawer()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "dialog",
+   "name": "selfLinkDialog",
+   "desc": "demo function selfLinkDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "dialog",
+   "name": "addEmpDialog",
+   "desc": "demo function addEmpDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "runOcr",
+   "desc": "demo function runOcr()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "dialog",
+   "name": "importDialog",
+   "desc": "demo function importDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "dialog",
+   "name": "signDialog",
+   "desc": "demo function signDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "dialog",
+   "name": "docUpDialog",
+   "desc": "demo function docUpDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "monthEvents",
+   "desc": "demo function monthEvents()",
+   "status": "done",
+   "file": "src/components/ui/Calendar.tsx",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "dialog",
+   "name": "payDialog",
+   "desc": "demo function payDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "company",
+   "kind": "dialog",
+   "name": "topupDialog",
+   "desc": "demo function topupDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "company",
+   "kind": "dialog",
+   "name": "invDialog",
+   "desc": "demo function invDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "company",
+   "kind": "component/behaviour",
+   "name": "monthsLabels",
+   "desc": "demo function monthsLabels()",
+   "status": "done",
+   "file": "src/components/ui/Calendar.tsx",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "chart",
+   "name": "barChart",
+   "desc": "demo function barChart()",
+   "status": "done",
+   "file": "src/components/ui/charts/Charts.tsx",
+   "source": "/reports/* (computed server side; show only what the API can compute)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "dialog",
+   "name": "inviteDialog",
+   "desc": "demo function inviteDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "dialog",
+   "name": "rejectDialog",
+   "desc": "demo function rejectDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "drawer",
+   "name": "openUpdateDrawer",
+   "desc": "demo function openUpdateDrawer()",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "dialog",
+   "name": "uploadDialog",
+   "desc": "demo function uploadDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "route",
+   "name": "/requested",
+   "desc": "hash route #/requested",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "route",
+   "name": "/updates",
+   "desc": "hash route #/updates",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "route",
+   "name": "/requests",
+   "desc": "hash route #/requests",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "route",
+   "name": "/messages",
+   "desc": "hash route #/messages",
+   "status": "todo",
+   "file": "",
+   "source": "/requests/{ref}/messages/, /messages/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "route",
+   "name": "/settings",
+   "desc": "hash route #/settings",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "route",
+   "name": "/team",
+   "desc": "hash route #/team",
+   "status": "todo",
+   "file": "",
+   "source": "/team/, /invitations/, /approvals/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "route",
+   "name": "/employees",
+   "desc": "hash route #/employees",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "route",
+   "name": "/renewals",
+   "desc": "hash route #/renewals",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "route",
+   "name": "/documents",
+   "desc": "hash route #/documents",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "route",
+   "name": "/new",
+   "desc": "hash route #/new",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "route",
+   "name": "/billing",
+   "desc": "hash route #/billing",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "route",
+   "name": "/overview",
+   "desc": "hash route #/overview",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "close",
+   "desc": "data-act=\"close\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "co-pick",
+   "desc": "data-act=\"co-pick\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "co-add",
+   "desc": "data-act=\"co-add\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "help",
+   "desc": "data-act=\"help\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "signout",
+   "desc": "data-act=\"signout\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "reset-demo",
+   "desc": "data-act=\"reset-demo\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "read-all",
+   "desc": "data-act=\"read-all\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "read-one",
+   "desc": "data-act=\"read-one\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "menu",
+   "desc": "data-act=\"menu\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "rd-pop",
+   "desc": "data-act=\"rd-pop\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "remind",
+   "desc": "data-act=\"remind\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "cal-go",
+   "desc": "data-act=\"cal-go\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "add-emp",
+   "desc": "data-act=\"add-emp\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "bulk-renew",
+   "desc": "data-act=\"bulk-renew\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "new",
+   "desc": "data-act=\"new\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "import",
+   "desc": "data-act=\"import\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "open-req",
+   "desc": "data-act=\"open-req\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "req-f",
+   "desc": "data-act=\"req-f\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "receipt",
+   "desc": "data-act=\"receipt\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "pay-req",
+   "desc": "data-act=\"pay-req\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "rate",
+   "desc": "data-act=\"rate\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "wiz-go",
+   "desc": "data-act=\"wiz-go\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "wiz-back",
+   "desc": "data-act=\"wiz-back\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "wiz-next",
+   "desc": "data-act=\"wiz-next\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "fav",
+   "desc": "data-act=\"fav\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "wiz-svc",
+   "desc": "data-act=\"wiz-svc\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "wiz-bundle",
+   "desc": "data-act=\"wiz-bundle\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "wiz-clear",
+   "desc": "data-act=\"wiz-clear\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "wiz-cat",
+   "desc": "data-act=\"wiz-cat\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "wiz-pop",
+   "desc": "data-act=\"wiz-pop\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "wiz-az",
+   "desc": "data-act=\"wiz-az\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "wiz-all",
+   "desc": "data-act=\"wiz-all\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "wiz-exp",
+   "desc": "data-act=\"wiz-exp\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "topup",
+   "desc": "data-act=\"topup\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "wiz-again",
+   "desc": "data-act=\"wiz-again\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "tup-set",
+   "desc": "data-act=\"tup-set\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "sel",
+   "desc": "data-act=\"sel\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "sel-all",
+   "desc": "data-act=\"sel-all\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "notif",
+   "desc": "data-act=\"notif\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "toast-sw",
+   "desc": "data-act=\"toast-sw\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "jr-phase",
+   "desc": "data-act=\"jr-phase\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "jr-tab",
+   "desc": "data-act=\"jr-tab\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "emp-sort",
+   "desc": "data-act=\"emp-sort\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "open-emp",
+   "desc": "data-act=\"open-emp\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "bulk-qid",
+   "desc": "data-act=\"bulk-qid\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "bulk-hc",
+   "desc": "data-act=\"bulk-hc\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "bulk-pack",
+   "desc": "data-act=\"bulk-pack\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "sel-clear",
+   "desc": "data-act=\"sel-clear\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "emp-f",
+   "desc": "data-act=\"emp-f\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "selflink",
+   "desc": "data-act=\"selflink\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "copy",
+   "desc": "data-act=\"copy\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/companies/ (staff 360)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "toast",
+   "desc": "data-act=\"toast\" handler",
+   "status": "done",
+   "file": "src/components/ui/Toast.tsx",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "ocr-sample",
+   "desc": "data-act=\"ocr-sample\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Contains 'Sample' labelled data: replace by real data or an empty state"
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "csv-sample",
+   "desc": "data-act=\"csv-sample\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Contains 'Sample' labelled data: replace by real data or an empty state"
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "csv-template",
+   "desc": "data-act=\"csv-template\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "csv-go",
+   "desc": "data-act=\"csv-go\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "doc-view",
+   "desc": "data-act=\"doc-view\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "doc-dl",
+   "desc": "data-act=\"doc-dl\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "doc-up",
+   "desc": "data-act=\"doc-up\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "sign",
+   "desc": "data-act=\"sign\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "cal-day",
+   "desc": "data-act=\"cal-day\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "ics",
+   "desc": "data-act=\"ics\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "cal-prev",
+   "desc": "data-act=\"cal-prev\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "cal-today",
+   "desc": "data-act=\"cal-today\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "cal-next",
+   "desc": "data-act=\"cal-next\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "cal-all",
+   "desc": "data-act=\"cal-all\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "pay-inv",
+   "desc": "data-act=\"pay-inv\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "inv-csv",
+   "desc": "data-act=\"inv-csv\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "inv-open",
+   "desc": "data-act=\"inv-open\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "pay-go",
+   "desc": "data-act=\"pay-go\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "thread",
+   "desc": "data-act=\"thread\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "qr",
+   "desc": "data-act=\"qr\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "chat-att",
+   "desc": "data-act=\"chat-att\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/requests/{ref}/messages/, /messages/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "rep-csv",
+   "desc": "data-act=\"rep-csv\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "print",
+   "desc": "data-act=\"print\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "invite",
+   "desc": "data-act=\"invite\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "ap-no",
+   "desc": "data-act=\"ap-no\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "ap-ok",
+   "desc": "data-act=\"ap-ok\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "lang",
+   "desc": "data-act=\"lang\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "set-tab",
+   "desc": "data-act=\"set-tab\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "rd-up",
+   "desc": "data-act=\"rd-up\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "rd-f",
+   "desc": "data-act=\"rd-f\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "rd-group",
+   "desc": "data-act=\"rd-group\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "upd-read-all",
+   "desc": "data-act=\"upd-read-all\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "upd-f",
+   "desc": "data-act=\"upd-f\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "action",
+   "name": "upd-open",
+   "desc": "data-act=\"upd-open\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "shortcut",
+   "name": "key Enter",
+   "desc": "keyboard handler for \"Enter\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "shortcut",
+   "name": "key Escape",
+   "desc": "keyboard handler for \"Escape\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "shortcut",
+   "name": "key Tab",
+   "desc": "keyboard handler for \"Tab\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "shortcut",
+   "name": "key /",
+   "desc": "keyboard handler for \"/\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "shortcut",
+   "name": "key k",
+   "desc": "keyboard handler for \"k\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "shortcut",
+   "name": "key  ",
+   "desc": "keyboard handler for \" \"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "strings",
+   "name": "bilingual strings",
+   "desc": "773 L(en, ar) pairs inline in JS (move to messages/*.json)",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "css",
+   "name": "stylesheet",
+   "desc": "67334 bytes, 792 rules, 17 media queries, 9 RTL rules, 242 class families: port faithfully into CSS modules",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "drawer",
+   "name": "openSheet",
+   "desc": "demo function openSheet()",
+   "status": "done",
+   "file": "src/components/ui/Dialog.tsx (Dialog, Drawer, focus trap)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "drawer",
+   "name": "closeSheet",
+   "desc": "demo function closeSheet()",
+   "status": "done",
+   "file": "src/components/ui/Dialog.tsx (Dialog, Drawer, focus trap)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "toast",
+   "desc": "demo function toast()",
+   "status": "done",
+   "file": "src/components/ui/Toast.tsx",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "buildShell",
+   "desc": "demo function buildShell()",
+   "status": "in progress",
+   "file": "src/components/shell/* (DashboardShell, PersonalShell, SiteShell, Footer, NotificationsPanel, UserMenu)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "view",
+   "name": "renderTop",
+   "desc": "demo function renderTop()",
+   "status": "in progress",
+   "file": "src/components/shell/* (DashboardShell, PersonalShell, SiteShell, Footer, NotificationsPanel, UserMenu)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "setActive",
+   "desc": "demo function setActive()",
+   "status": "in progress",
+   "file": "src/components/shell/* (DashboardShell, PersonalShell, SiteShell, Footer, NotificationsPanel, UserMenu)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "parse",
+   "desc": "demo function parse()",
+   "status": "done",
+   "file": "Next.js App Router + src/config/routes.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "chart",
+   "name": "ring",
+   "desc": "demo function ring()",
+   "status": "done",
+   "file": "src/components/ui/Progress.tsx (ProgressRing)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "view",
+   "name": "vHome",
+   "desc": "demo function vHome()",
+   "status": "todo",
+   "file": "",
+   "source": "/reports/* (computed server side; show only what the API can compute)",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "view",
+   "name": "vApps",
+   "desc": "demo function vApps()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "view",
+   "name": "vAppDetail",
+   "desc": "demo function vAppDetail()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "newWizard",
+   "desc": "demo function newWizard()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "view",
+   "name": "vApply",
+   "desc": "demo function vApply()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "wizard step",
+   "name": "wizHTML",
+   "desc": "demo function wizHTML()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "svcResults",
+   "desc": "demo function svcResults()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "suggest",
+   "desc": "demo function suggest()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "wizard step",
+   "name": "wizService",
+   "desc": "demo function wizService()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "wizard step",
+   "name": "wizDetails",
+   "desc": "demo function wizDetails()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "wizard step",
+   "name": "wizDocs",
+   "desc": "demo function wizDocs()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "wizard step",
+   "name": "wizReview",
+   "desc": "demo function wizReview()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "wizard step",
+   "name": "wizPay",
+   "desc": "demo function wizPay()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "wizard step",
+   "name": "wizDone",
+   "desc": "demo function wizDone()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "wizard step",
+   "name": "wizRefresh",
+   "desc": "demo function wizRefresh()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "validateDetails",
+   "desc": "demo function validateDetails()",
+   "status": "done",
+   "file": "src/components/ui/forms/* + src/lib/validation.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "validateCard",
+   "desc": "demo function validateCard()",
+   "status": "done",
+   "file": "src/components/ui/forms/* + src/lib/validation.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "runOcr",
+   "desc": "demo function runOcr()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "runUpload",
+   "desc": "demo function runUpload()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "refreshDocs",
+   "desc": "demo function refreshDocs()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "finishPay",
+   "desc": "demo function finishPay()",
+   "status": "done",
+   "file": "src/features/apply/* (reference slice; OCR simulated flag todo)",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "view",
+   "name": "vRequests",
+   "desc": "demo function vRequests()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "view",
+   "name": "vUpdates",
+   "desc": "demo function vUpdates()",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "drawer",
+   "name": "openUploadSheet",
+   "desc": "demo function openUploadSheet()",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "overlay",
+   "name": "openSign",
+   "desc": "demo function openSign()",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "view",
+   "name": "vDocs",
+   "desc": "demo function vDocs()",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "view",
+   "name": "vFamily",
+   "desc": "demo function vFamily()",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "view",
+   "name": "vPay",
+   "desc": "demo function vPay()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "personal",
+   "kind": "overlay",
+   "name": "openReceipt",
+   "desc": "demo function openReceipt()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "personal",
+   "kind": "view",
+   "name": "vChat",
+   "desc": "demo function vChat()",
+   "status": "todo",
+   "file": "",
+   "source": "/requests/{ref}/messages/, /messages/",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "view",
+   "name": "vProfile",
+   "desc": "demo function vProfile()",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "view",
+   "name": "renderStart",
+   "desc": "demo function renderStart()",
+   "status": "done",
+   "file": "src/features/auth/*",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "overlay",
+   "name": "openDoc",
+   "desc": "demo function openDoc()",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "component/behaviour",
+   "name": "boot",
+   "desc": "demo function boot()",
+   "status": "done",
+   "file": "Next.js App Router + src/config/routes.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "route",
+   "name": "/applications",
+   "desc": "hash route #/applications",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "route",
+   "name": "/apply",
+   "desc": "hash route #/apply",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "route",
+   "name": "/requests",
+   "desc": "hash route #/requests",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "route",
+   "name": "/updates",
+   "desc": "hash route #/updates",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "route",
+   "name": "/documents",
+   "desc": "hash route #/documents",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "route",
+   "name": "/family",
+   "desc": "hash route #/family",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "route",
+   "name": "/payments",
+   "desc": "hash route #/payments",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "route",
+   "name": "/messages",
+   "desc": "hash route #/messages",
+   "status": "todo",
+   "file": "",
+   "source": "/requests/{ref}/messages/, /messages/",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "route",
+   "name": "/profile",
+   "desc": "hash route #/profile",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "route",
+   "name": "/start",
+   "desc": "hash route #/start",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "close",
+   "desc": "data-act=\"close\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "more",
+   "desc": "data-act=\"more\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "wa",
+   "desc": "data-act=\"wa\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "back",
+   "desc": "data-act=\"back\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "lang",
+   "desc": "data-act=\"lang\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "switch",
+   "desc": "data-act=\"switch\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "theme",
+   "desc": "data-act=\"theme\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "bell",
+   "desc": "data-act=\"bell\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "rdot",
+   "desc": "data-act=\"rdot\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "doc",
+   "desc": "data-act=\"doc\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "goto",
+   "desc": "data-act=\"goto\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "renew",
+   "desc": "data-act=\"renew\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "remind",
+   "desc": "data-act=\"remind\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "rwho",
+   "desc": "data-act=\"rwho\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "afilter",
+   "desc": "data-act=\"afilter\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "call",
+   "desc": "data-act=\"call\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "upmiss",
+   "desc": "data-act=\"upmiss\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "receipt",
+   "desc": "data-act=\"receipt\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "rate",
+   "desc": "data-act=\"rate\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "wback",
+   "desc": "data-act=\"wback\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "wnext",
+   "desc": "data-act=\"wnext\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "pick",
+   "desc": "data-act=\"pick\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "fav",
+   "desc": "data-act=\"fav\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "pickpack",
+   "desc": "data-act=\"pickpack\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "wcat",
+   "desc": "data-act=\"wcat\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "wall",
+   "desc": "data-act=\"wall\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "wview",
+   "desc": "data-act=\"wview\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "wclear",
+   "desc": "data-act=\"wclear\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "phase",
+   "desc": "data-act=\"phase\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "wfilter",
+   "desc": "data-act=\"wfilter\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "ocr",
+   "desc": "data-act=\"ocr\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "rmfile",
+   "desc": "data-act=\"rmfile\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "upfile",
+   "desc": "data-act=\"upfile\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "goto-step",
+   "desc": "data-act=\"goto-step\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "sign",
+   "desc": "data-act=\"sign\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "deliv",
+   "desc": "data-act=\"deliv\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "paym",
+   "desc": "data-act=\"paym\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "pickfile",
+   "desc": "data-act=\"pickfile\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "cam",
+   "desc": "data-act=\"cam\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "rqf",
+   "desc": "data-act=\"rqf\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "upnow",
+   "desc": "data-act=\"upnow\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "uread",
+   "desc": "data-act=\"uread\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "uf",
+   "desc": "data-act=\"uf\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "sampleup",
+   "desc": "data-act=\"sampleup\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Contains 'Sample' labelled data: replace by real data or an empty state"
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "lead",
+   "desc": "data-act=\"lead\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "askpro",
+   "desc": "data-act=\"askpro\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "updoc",
+   "desc": "data-act=\"updoc\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "dwho",
+   "desc": "data-act=\"dwho\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "ics",
+   "desc": "data-act=\"ics\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "addfam",
+   "desc": "data-act=\"addfam\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "famocr",
+   "desc": "data-act=\"famocr\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "dl",
+   "desc": "data-act=\"dl\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "qr",
+   "desc": "data-act=\"qr\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "attach",
+   "desc": "data-act=\"attach\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "chan",
+   "desc": "data-act=\"chan\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "editprof",
+   "desc": "data-act=\"editprof\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "glead",
+   "desc": "data-act=\"glead\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "setlang",
+   "desc": "data-act=\"setlang\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "settheme",
+   "desc": "data-act=\"settheme\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "dlmydata",
+   "desc": "data-act=\"dlmydata\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "signout",
+   "desc": "data-act=\"signout\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "action",
+   "name": "fillotp",
+   "desc": "data-act=\"fillotp\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "shortcut",
+   "name": "key Escape",
+   "desc": "keyboard handler for \"Escape\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "shortcut",
+   "name": "key Tab",
+   "desc": "keyboard handler for \"Tab\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "shortcut",
+   "name": "key Backspace",
+   "desc": "keyboard handler for \"Backspace\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "shortcut",
+   "name": "key Enter",
+   "desc": "keyboard handler for \"Enter\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "shortcut",
+   "name": "key  ",
+   "desc": "keyboard handler for \" \"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "strings",
+   "name": "bilingual strings",
+   "desc": "480 L(en, ar) pairs inline in JS (move to messages/*.json)",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "css",
+   "name": "stylesheet",
+   "desc": "53156 bytes, 601 rules, 13 media queries, 4 RTL rules, 181 class families: port faithfully into CSS modules",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "modal",
+   "desc": "demo function modal()",
+   "status": "done",
+   "file": "src/components/ui/Dialog.tsx (Dialog, Drawer, focus trap)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "component/behaviour",
+   "name": "closeMenu",
+   "desc": "demo function closeMenu()",
+   "status": "in progress",
+   "file": "src/components/shell/* (DashboardShell, PersonalShell, SiteShell, Footer, NotificationsPanel, UserMenu)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "component/behaviour",
+   "name": "popMenu",
+   "desc": "demo function popMenu()",
+   "status": "in progress",
+   "file": "src/components/shell/* (DashboardShell, PersonalShell, SiteShell, Footer, NotificationsPanel, UserMenu)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "component/behaviour",
+   "name": "toast",
+   "desc": "demo function toast()",
+   "status": "done",
+   "file": "src/components/ui/Toast.tsx",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "component/behaviour",
+   "name": "trackerOf",
+   "desc": "demo function trackerOf()",
+   "status": "done",
+   "file": "src/components/ui/Stepper.tsx (Tracker)",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "msgDialog",
+   "desc": "demo function msgDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/requests/{ref}/messages/, /messages/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "noteDialog",
+   "desc": "demo function noteDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/requests/{ref}/messages/, /messages/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "reminderDialog",
+   "desc": "demo function reminderDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/requests/{ref}/messages/, /messages/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "newReqDialog",
+   "desc": "demo function newReqDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vOverview",
+   "desc": "demo function vOverview()",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "coTable",
+   "desc": "demo function coTable()",
+   "status": "todo",
+   "file": "",
+   "source": "/companies/ (staff 360)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vCompanies",
+   "desc": "demo function vCompanies()",
+   "status": "todo",
+   "file": "",
+   "source": "/companies/ (staff 360)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "empTable",
+   "desc": "demo function empTable()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vCompany",
+   "desc": "demo function vCompany()",
+   "status": "todo",
+   "file": "",
+   "source": "/companies/ (staff 360)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "chart",
+   "name": "docSvg",
+   "desc": "demo function docSvg()",
+   "status": "done",
+   "file": "src/components/ui/charts/Charts.tsx",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "reqTable",
+   "desc": "demo function reqTable()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "card",
+   "desc": "demo function card()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vQueue",
+   "desc": "demo function vQueue()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "drawer",
+   "name": "quickDrawer",
+   "desc": "demo function quickDrawer()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vRequest",
+   "desc": "demo function vRequest()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "rejectDialog",
+   "desc": "demo function rejectDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "component/behaviour",
+   "name": "loadLazy",
+   "desc": "demo function loadLazy()",
+   "status": "done",
+   "file": "Next.js App Router + src/config/routes.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "component/behaviour",
+   "name": "route",
+   "desc": "demo function route()",
+   "status": "done",
+   "file": "Next.js App Router + src/config/routes.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "component/behaviour",
+   "name": "shell",
+   "desc": "demo function shell()",
+   "status": "in progress",
+   "file": "src/components/shell/* (DashboardShell, PersonalShell, SiteShell, Footer, NotificationsPanel, UserMenu)",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "staff",
+   "kind": "drawer",
+   "name": "notifDrawer",
+   "desc": "demo function notifDrawer()",
+   "status": "in progress",
+   "file": "src/components/shell/* (DashboardShell, PersonalShell, SiteShell, Footer, NotificationsPanel, UserMenu)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "escalateDialog",
+   "desc": "demo function escalateDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "addCoDialog",
+   "desc": "demo function addCoDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/companies/ (staff 360)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "saveViewDialog",
+   "desc": "demo function saveViewDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "component/behaviour",
+   "name": "start",
+   "desc": "demo function start()",
+   "status": "done",
+   "file": "Next.js App Router + src/config/routes.ts",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "rxList",
+   "desc": "demo function rxList()",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vRadar",
+   "desc": "demo function vRadar()",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "lgTable",
+   "desc": "demo function lgTable()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vLedger",
+   "desc": "demo function vLedger()",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "receiptDialog",
+   "desc": "demo function receiptDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "refundDialog",
+   "desc": "demo function refundDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "svTable",
+   "desc": "demo function svTable()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vServices",
+   "desc": "demo function vServices()",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "drawer",
+   "name": "svDrawer",
+   "desc": "demo function svDrawer()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "bundleDialog",
+   "desc": "demo function bundleDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "lcTable",
+   "desc": "demo function lcTable()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vLifecycle",
+   "desc": "demo function vLifecycle()",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vModules",
+   "desc": "demo function vModules()",
+   "status": "todo",
+   "file": "",
+   "source": "/reports/upsell, /system/*",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vTeam",
+   "desc": "demo function vTeam()",
+   "status": "todo",
+   "file": "",
+   "source": "/team/, /invitations/, /approvals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "rebalanceDialog",
+   "desc": "demo function rebalanceDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/team/, /invitations/, /approvals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vUpsell",
+   "desc": "demo function vUpsell()",
+   "status": "todo",
+   "file": "",
+   "source": "/reports/upsell, /system/*",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vPartners",
+   "desc": "demo function vPartners()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "auList",
+   "desc": "demo function auList()",
+   "status": "todo",
+   "file": "",
+   "source": "/audit/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vAudit",
+   "desc": "demo function vAudit()",
+   "status": "todo",
+   "file": "",
+   "source": "/audit/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "component/behaviour",
+   "name": "palette",
+   "desc": "demo function palette()",
+   "status": "in progress",
+   "file": "src/components/ui/CommandPalette.tsx (shell wiring done; shortcuts dialog todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "shortcutsDialog",
+   "desc": "demo function shortcutsDialog()",
+   "status": "in progress",
+   "file": "src/components/ui/CommandPalette.tsx (shell wiring done; shortcuts dialog todo)",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "offerDialog",
+   "desc": "demo function offerDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "NO REAL SOURCE",
+   "note": "Shows sample/indicative amounts: use PriceTag with real status"
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "inviteDialog",
+   "desc": "demo function inviteDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "guTable",
+   "desc": "demo function guTable()",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "guList",
+   "desc": "demo function guList()",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "chgTable",
+   "desc": "demo function chgTable()",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "trackerTable",
+   "desc": "demo function trackerTable()",
+   "status": "done",
+   "file": "src/components/ui/Stepper.tsx (Tracker)",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "waiveDialog",
+   "desc": "demo function waiveDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "dialog",
+   "name": "withdrawDialog",
+   "desc": "demo function withdrawDialog()",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "component/behaviour",
+   "name": "guErrors",
+   "desc": "demo function guErrors()",
+   "status": "done",
+   "file": "src/components/ui/forms/* + src/lib/validation.ts",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "view",
+   "name": "vGovUpdates",
+   "desc": "demo function vGovUpdates()",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "list/table",
+   "name": "verTable",
+   "desc": "demo function verTable()",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "route",
+   "name": "/govupdates",
+   "desc": "hash route #/govupdates",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "route",
+   "name": "/queue",
+   "desc": "hash route #/queue",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "route",
+   "name": "/request",
+   "desc": "hash route #/request",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "route",
+   "name": "/company",
+   "desc": "hash route #/company",
+   "status": "todo",
+   "file": "",
+   "source": "/companies/ (staff 360)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "route",
+   "name": "/radar",
+   "desc": "hash route #/radar",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "route",
+   "name": "/team",
+   "desc": "hash route #/team",
+   "status": "todo",
+   "file": "",
+   "source": "/team/, /invitations/, /approvals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "route",
+   "name": "/ledger",
+   "desc": "hash route #/ledger",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "route",
+   "name": "/edit",
+   "desc": "hash route #/edit",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "route",
+   "name": "/employees",
+   "desc": "hash route #/employees",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "seg",
+   "desc": "data-act=\"seg\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "sort",
+   "desc": "data-act=\"sort\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "mclose",
+   "desc": "data-act=\"mclose\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "task",
+   "desc": "data-act=\"task\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "palette",
+   "desc": "data-act=\"palette\" handler",
+   "status": "in progress",
+   "file": "src/components/ui/CommandPalette.tsx (shell wiring done; shortcuts dialog todo)",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "selall",
+   "desc": "data-act=\"selall\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "rowsel",
+   "desc": "data-act=\"rowsel\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "rowmenu",
+   "desc": "data-act=\"rowmenu\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "bulkassign",
+   "desc": "data-act=\"bulkassign\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "bulkremind",
+   "desc": "data-act=\"bulkremind\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "bulkexport",
+   "desc": "data-act=\"bulkexport\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "bulkclear",
+   "desc": "data-act=\"bulkclear\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "coview",
+   "desc": "data-act=\"coview\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/companies/ (staff 360)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "saveview",
+   "desc": "data-act=\"saveview\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "addco",
+   "desc": "data-act=\"addco\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/companies/ (staff 360)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "renewemp",
+   "desc": "data-act=\"renewemp\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "renewexp",
+   "desc": "data-act=\"renewexp\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "addnote",
+   "desc": "data-act=\"addnote\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/requests/{ref}/messages/, /messages/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "msg",
+   "desc": "data-act=\"msg\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/requests/{ref}/messages/, /messages/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "call",
+   "desc": "data-act=\"call\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "newreq",
+   "desc": "data-act=\"newreq\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "remind",
+   "desc": "data-act=\"remind\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "mv",
+   "desc": "data-act=\"mv\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "qtoggle",
+   "desc": "data-act=\"qtoggle\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "viewdoc",
+   "desc": "data-act=\"viewdoc\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "docok",
+   "desc": "data-act=\"docok\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "docno",
+   "desc": "data-act=\"docno\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "docask",
+   "desc": "data-act=\"docask\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "escalate",
+   "desc": "data-act=\"escalate\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "approveall",
+   "desc": "data-act=\"approveall\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/team/, /invitations/, /approvals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "suapply",
+   "desc": "data-act=\"suapply\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "timer",
+   "desc": "data-act=\"timer\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "canned",
+   "desc": "data-act=\"canned\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "rxwa",
+   "desc": "data-act=\"rxwa\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "rxcall",
+   "desc": "data-act=\"rxcall\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "rxrenew",
+   "desc": "data-act=\"rxrenew\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "rxbulk",
+   "desc": "data-act=\"rxbulk\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "rxmore",
+   "desc": "data-act=\"rxmore\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "rxics",
+   "desc": "data-act=\"rxics\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "rxbk",
+   "desc": "data-act=\"rxbk\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "lgall",
+   "desc": "data-act=\"lgall\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "lgrow",
+   "desc": "data-act=\"lgrow\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "lgreceipt",
+   "desc": "data-act=\"lgreceipt\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "lgmenu",
+   "desc": "data-act=\"lgmenu\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "lgautomatch",
+   "desc": "data-act=\"lgautomatch\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/audit/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "lgexport",
+   "desc": "data-act=\"lgexport\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "lgrecon",
+   "desc": "data-act=\"lgrecon\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/companies/ (staff 360)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "lgchase",
+   "desc": "data-act=\"lgchase\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "lgclear",
+   "desc": "data-act=\"lgclear\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "svtoggle",
+   "desc": "data-act=\"svtoggle\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "svedit",
+   "desc": "data-act=\"svedit\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "svsave",
+   "desc": "data-act=\"svsave\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "svdiscard",
+   "desc": "data-act=\"svdiscard\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "bunedit",
+   "desc": "data-act=\"bunedit\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "svcat",
+   "desc": "data-act=\"svcat\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "svflag",
+   "desc": "data-act=\"svflag\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "lccamp",
+   "desc": "data-act=\"lccamp\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "lcstage",
+   "desc": "data-act=\"lcstage\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "rebalance",
+   "desc": "data-act=\"rebalance\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/team/, /invitations/, /approvals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "updismiss",
+   "desc": "data-act=\"updismiss\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "upsnooze",
+   "desc": "data-act=\"upsnooze\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "upoffer",
+   "desc": "data-act=\"upoffer\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/partners/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "ptinvite",
+   "desc": "data-act=\"ptinvite\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "ptpay",
+   "desc": "data-act=\"ptpay\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "ptremind",
+   "desc": "data-act=\"ptremind\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "ptcopy",
+   "desc": "data-act=\"ptcopy\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/companies/ (staff 360)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "auexport",
+   "desc": "data-act=\"auexport\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/audit/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "gunew",
+   "desc": "data-act=\"gunew\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "guselall",
+   "desc": "data-act=\"guselall\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "gusel",
+   "desc": "data-act=\"gusel\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "guexp",
+   "desc": "data-act=\"guexp\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "gurem",
+   "desc": "data-act=\"gurem\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "guwaive",
+   "desc": "data-act=\"guwaive\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "guremall",
+   "desc": "data-act=\"guremall\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "guwithdraw",
+   "desc": "data-act=\"guwithdraw\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "guremsel",
+   "desc": "data-act=\"guremsel\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "guclear",
+   "desc": "data-act=\"guclear\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "guattach",
+   "desc": "data-act=\"guattach\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "guaddsvc",
+   "desc": "data-act=\"guaddsvc\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "guopen",
+   "desc": "data-act=\"guopen\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "gurmsvc",
+   "desc": "data-act=\"gurmsvc\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "gudoc",
+   "desc": "data-act=\"gudoc\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "gutmpl",
+   "desc": "data-act=\"gutmpl\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "gustep",
+   "desc": "data-act=\"gustep\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "guback",
+   "desc": "data-act=\"guback\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "gusave",
+   "desc": "data-act=\"gusave\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "gunext",
+   "desc": "data-act=\"gunext\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "gupublish",
+   "desc": "data-act=\"gupublish\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "vercf",
+   "desc": "data-act=\"vercf\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "verfx",
+   "desc": "data-act=\"verfx\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "action",
+   "name": "vermore",
+   "desc": "data-act=\"vermore\" handler",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "shortcut",
+   "name": "key ArrowDown",
+   "desc": "keyboard handler for \"ArrowDown\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "shortcut",
+   "name": "key ArrowUp",
+   "desc": "keyboard handler for \"ArrowUp\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "shortcut",
+   "name": "key k",
+   "desc": "keyboard handler for \"k\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "shortcut",
+   "name": "key Escape",
+   "desc": "keyboard handler for \"Escape\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "shortcut",
+   "name": "key Enter",
+   "desc": "keyboard handler for \"Enter\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "shortcut",
+   "name": "key ArrowRight",
+   "desc": "keyboard handler for \"ArrowRight\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "shortcut",
+   "name": "key ArrowLeft",
+   "desc": "keyboard handler for \"ArrowLeft\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "shortcut",
+   "name": "key /",
+   "desc": "keyboard handler for \"/\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "shortcut",
+   "name": "key ?",
+   "desc": "keyboard handler for \"?\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "shortcut",
+   "name": "key n",
+   "desc": "keyboard handler for \"n\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "shortcut",
+   "name": "key N",
+   "desc": "keyboard handler for \"N\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "shortcut",
+   "name": "key g",
+   "desc": "keyboard handler for \"g\"",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "strings",
+   "name": "bilingual strings",
+   "desc": "979 L(en, ar) pairs inline in JS (move to messages/*.json)",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "css",
+   "name": "stylesheet",
+   "desc": "69632 bytes, 885 rules, 27 media queries, 15 RTL rules, 288 class families: port faithfully into CSS modules",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Compliance score ring + fix list",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/companies/ (staff 360)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Expiry Radar timeline",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Bulk renewals sticky bar",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "New request wizard with fee breakdown",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Approval step above QAR 2,000",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/team/, /invitations/, /approvals/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Bundles with sub-steps",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Lifecycle journey",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Employee drawer + self-service link",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "OCR add-employee",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "CSV import",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Documents vault + e-signature",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Renewals calendar + ICS export",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Billing + wallet top-up",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Messages (officer chat)",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/requests/{ref}/messages/, /messages/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Reports (compliance, cost per employee)",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Team and approvals",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/team/, /invitations/, /approvals/",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Settings",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Government updates feed",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "company",
+   "kind": "feature",
+   "name": "Requested documents inbox",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "feature",
+   "name": "Apply flow with OCR",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "feature",
+   "name": "Packs",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "to be mapped when API_CONTRACT.md covers it",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "feature",
+   "name": "Journey",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "feature",
+   "name": "Delivery tracking",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "feature",
+   "name": "Family members",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "feature",
+   "name": "Documents + e-signature",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "feature",
+   "name": "Payments and receipts",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "feature",
+   "name": "Messages",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/requests/{ref}/messages/, /messages/",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "feature",
+   "name": "Profile and notifications",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "personal",
+   "kind": "feature",
+   "name": "Signed-out start screen + phone OTP",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/documents/, /requests/{ref}/documents/, review endpoints",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Queue board with drag and drop",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Request detail: document review + notification preview",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Expiry radar",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/expiry-radar/, /renewals/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Fee ledger",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/invoices/, /wallet/, /billing/*, fee ledger",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Services and pricing + bundle builder",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Verification queue",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Lifecycle view",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Modules map",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/reports/upsell, /system/*",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Upsell",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/reports/upsell, /system/*",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Partners",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/partners/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Audit log",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/audit/",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Command palette and shortcuts",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/companies/ (staff 360)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Updates console (impact, publish, compliance)",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Integrations (payments, WhatsApp, SMS, e-mail, storage, OCR)",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/POST /employees/ (+ OCR hook, CSV import)",
+   "note": ""
+  },
+  {
+   "app": "staff",
+   "kind": "feature",
+   "name": "Business profile + setup checklist",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "feature",
+   "name": "Services showcase with filters, A to Z, favourites",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "feature",
+   "name": "Bundles",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "feature",
+   "name": "Journeys",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/catalogue/ (services, bundles, lifecycles)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "feature",
+   "name": "Price estimator",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "feature",
+   "name": "Track a request",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "GET/PATCH /requests/, /requests/{ref}/stage",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "feature",
+   "name": "Plans",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "feature",
+   "name": "FAQ",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "feature",
+   "name": "Contact form",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "feature",
+   "name": "Product tour",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/family/, /auth/me/",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "feature",
+   "name": "Government updates",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/updates/* (government updates, impact, fan-out, compliance)",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "feature",
+   "name": "Trust and security",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "public endpoints: /public/track/, /public/estimate/, /public/contact/; static factual copy",
+   "note": ""
+  },
+  {
+   "app": "website",
+   "kind": "feature",
+   "name": "Partner programme",
+   "desc": "feature from the demo report",
+   "status": "todo",
+   "file": "",
+   "source": "/partners/",
+   "note": ""
+  }
+ ]
+}

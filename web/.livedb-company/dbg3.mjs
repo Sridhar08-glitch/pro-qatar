@@ -1,0 +1,18 @@
+import { chromium } from "@playwright/test";
+const b = await chromium.launch({ executablePath: process.env.PW_CHROMIUM });
+const ctx = await b.newContext({ baseURL: "http://127.0.0.1:3312" });
+const p = await ctx.newPage(); p.setDefaultTimeout(60000);
+p.on("requestfailed", (r) => console.log("FAILED", r.url(), r.failure()?.errorText));
+p.on("console", (m) => { if (m.type()==="error") console.log("CONSOLE", m.text(), m.location().url); });
+await ctx.request.post("/api/auth/login", { data: { identifier: "hamad.demo@example.com", password: "Demo-Pass-2026!" } });
+await p.goto("/company/documents", { waitUntil: "networkidle" });
+await p.getByRole("button", { name: "Upload document" }).first().click();
+const d = p.getByRole("dialog");
+await d.getByLabel("Document type").selectOption({ index: 1 });
+await d.getByTestId("doc-file").setInputFiles({ name: "insurance.pdf", mimeType: "application/pdf", buffer: Buffer.from("%PDF-1.4\n" + "x".repeat(3000) + "\n%%EOF") });
+await d.getByLabel("Expiry date").fill("2027-09-30");
+await d.getByRole("button", { name: "Save to vault" }).click();
+await d.getByText("Saved to your vault").first().waitFor();
+await d.getByRole("button", { name: "Done" }).click();
+await p.waitForTimeout(1500);
+await b.close();

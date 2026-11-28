@@ -1,0 +1,422 @@
+{
+ "category": "support",
+ "retrieved_on": "2026-11-26",
+ "services": [
+  {
+   "id": "annual-pro",
+   "official_name": {
+    "en": "Annual PRO contract",
+    "ar": "عقد معقب سنوي"
+   },
+   "authority": "PRO",
+   "authority_current_name": {
+    "en": "Private service (no government fee)",
+    "ar": "خدمة خاصة (بلا رسوم حكومية)"
+   },
+   "status": "active",
+   "channel": "other",
+   "applicant": "company",
+   "government_fees": [],
+   "third_party_fees": [
+    {
+     "label": "Monthly retainer, small business",
+     "amount_qar": null,
+     "notes": "QAR 1,500-4,000 per month quoted",
+     "source": 1
+    }
+   ],
+   "validity": null,
+   "processing_time": {
+    "official": "Not applicable",
+    "typical_days": null
+   },
+   "required_documents": [],
+   "steps": [],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qatarliving.com/en/article/pro-services-qatar-what-they-do-cost",
+     "type": "secondary",
+     "title": "Qatar Living - PRO services in Qatar: what they do and cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://udst.edu.qa/sites/default/files/2024-07/alamal_services_-_english.pdf",
+     "type": "secondary",
+     "title": "UDST campus Al Amal typing/translation price list (Jul 2024; figures from a search excerpt only)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 3,
+     "url": "https://www.lingoqatar.com/an-in-depth-analysis-of-the-cost-to-translate-a-certificate-in-qatar/",
+     "type": "secondary",
+     "title": "Lingo Qatar translation cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Market benchmark only, secondary.",
+   "needs_human_verification": [
+    "Compare with several Doha PRO firms' current price lists"
+   ],
+   "changes_vs_catalogue": "No government fee."
+  },
+  {
+   "id": "doc-control",
+   "official_name": {
+    "en": "Document control",
+    "ar": "إدارة المستندات"
+   },
+   "authority": "PRO",
+   "authority_current_name": {
+    "en": "Private service (no government fee)",
+    "ar": "خدمة خاصة (بلا رسوم حكومية)"
+   },
+   "status": "active",
+   "channel": "other",
+   "applicant": "company",
+   "government_fees": [],
+   "third_party_fees": [
+    {
+     "label": "No benchmark found",
+     "amount_qar": null,
+     "notes": "",
+     "source": null
+    }
+   ],
+   "validity": null,
+   "processing_time": {
+    "official": "Not applicable",
+    "typical_days": null
+   },
+   "required_documents": [],
+   "steps": [],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qatarliving.com/en/article/pro-services-qatar-what-they-do-cost",
+     "type": "secondary",
+     "title": "Qatar Living - PRO services in Qatar: what they do and cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://udst.edu.qa/sites/default/files/2024-07/alamal_services_-_english.pdf",
+     "type": "secondary",
+     "title": "UDST campus Al Amal typing/translation price list (Jul 2024; figures from a search excerpt only)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 3,
+     "url": "https://www.lingoqatar.com/an-in-depth-analysis-of-the-cost-to-translate-a-certificate-in-qatar/",
+     "type": "secondary",
+     "title": "Lingo Qatar translation cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "unverified",
+   "confidence_reason": "Market benchmark only, secondary.",
+   "needs_human_verification": [
+    "Compare with several Doha PRO firms' current price lists"
+   ],
+   "changes_vs_catalogue": "No government fee."
+  },
+  {
+   "id": "audit-compliance",
+   "official_name": {
+    "en": "Compliance health check",
+    "ar": "فحص الامتثال"
+   },
+   "authority": "PRO",
+   "authority_current_name": {
+    "en": "Private service (no government fee)",
+    "ar": "خدمة خاصة (بلا رسوم حكومية)"
+   },
+   "status": "active",
+   "channel": "other",
+   "applicant": "company",
+   "government_fees": [],
+   "third_party_fees": [
+    {
+     "label": "PRO setup packages",
+     "amount_qar": null,
+     "notes": "Starting around QAR 5,000 excluding government fees (company set-up, not an audit)",
+     "source": 1
+    }
+   ],
+   "validity": null,
+   "processing_time": {
+    "official": "Not applicable",
+    "typical_days": null
+   },
+   "required_documents": [],
+   "steps": [],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qatarliving.com/en/article/pro-services-qatar-what-they-do-cost",
+     "type": "secondary",
+     "title": "Qatar Living - PRO services in Qatar: what they do and cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://udst.edu.qa/sites/default/files/2024-07/alamal_services_-_english.pdf",
+     "type": "secondary",
+     "title": "UDST campus Al Amal typing/translation price list (Jul 2024; figures from a search excerpt only)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 3,
+     "url": "https://www.lingoqatar.com/an-in-depth-analysis-of-the-cost-to-translate-a-certificate-in-qatar/",
+     "type": "secondary",
+     "title": "Lingo Qatar translation cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "unverified",
+   "confidence_reason": "Market benchmark only, secondary.",
+   "needs_human_verification": [
+    "Compare with several Doha PRO firms' current price lists"
+   ],
+   "changes_vs_catalogue": "No government fee."
+  },
+  {
+   "id": "courier",
+   "official_name": {
+    "en": "Courier",
+    "ar": "توصيل"
+   },
+   "authority": "PRO",
+   "authority_current_name": {
+    "en": "Private service (no government fee)",
+    "ar": "خدمة خاصة (بلا رسوم حكومية)"
+   },
+   "status": "active",
+   "channel": "other",
+   "applicant": "company",
+   "government_fees": [],
+   "third_party_fees": [
+    {
+     "label": "Qatar Post delivery (government-side reference)",
+     "amount_qar": 40,
+     "notes": "MOFA attestation delivery; Metrash delivery is 20",
+     "source": null
+    }
+   ],
+   "validity": null,
+   "processing_time": {
+    "official": "Not applicable",
+    "typical_days": null
+   },
+   "required_documents": [],
+   "steps": [],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qatarliving.com/en/article/pro-services-qatar-what-they-do-cost",
+     "type": "secondary",
+     "title": "Qatar Living - PRO services in Qatar: what they do and cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://udst.edu.qa/sites/default/files/2024-07/alamal_services_-_english.pdf",
+     "type": "secondary",
+     "title": "UDST campus Al Amal typing/translation price list (Jul 2024; figures from a search excerpt only)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 3,
+     "url": "https://www.lingoqatar.com/an-in-depth-analysis-of-the-cost-to-translate-a-certificate-in-qatar/",
+     "type": "secondary",
+     "title": "Lingo Qatar translation cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Market benchmark only, secondary.",
+   "needs_human_verification": [
+    "Compare with several Doha PRO firms' current price lists"
+   ],
+   "changes_vs_catalogue": "No government fee."
+  },
+  {
+   "id": "typing",
+   "official_name": {
+    "en": "Typing and forms preparation",
+    "ar": "طباعة النماذج"
+   },
+   "authority": "PRO",
+   "authority_current_name": {
+    "en": "Private service (no government fee)",
+    "ar": "خدمة خاصة (بلا رسوم حكومية)"
+   },
+   "status": "active",
+   "channel": "other",
+   "applicant": "company",
+   "government_fees": [],
+   "third_party_fees": [
+    {
+     "label": "Arabic page typing, A4",
+     "amount_qar": 10,
+     "notes": "Al Amal list, 2024",
+     "source": 2
+    },
+    {
+     "label": "English page typing, A4",
+     "amount_qar": 12,
+     "notes": "",
+     "source": 2
+    },
+    {
+     "label": "Excel typing per 200 words",
+     "amount_qar": 15,
+     "notes": "",
+     "source": 2
+    },
+    {
+     "label": "Job-change notification request",
+     "amount_qar": 50,
+     "notes": "One typing centre, 2017 press",
+     "source": null
+    },
+    {
+     "label": "Per-transaction PRO fee",
+     "amount_qar": null,
+     "notes": "QAR 250-750 per task on top of government fee",
+     "source": 1
+    }
+   ],
+   "validity": null,
+   "processing_time": {
+    "official": "Not applicable",
+    "typical_days": null
+   },
+   "required_documents": [],
+   "steps": [],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qatarliving.com/en/article/pro-services-qatar-what-they-do-cost",
+     "type": "secondary",
+     "title": "Qatar Living - PRO services in Qatar: what they do and cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://udst.edu.qa/sites/default/files/2024-07/alamal_services_-_english.pdf",
+     "type": "secondary",
+     "title": "UDST campus Al Amal typing/translation price list (Jul 2024; figures from a search excerpt only)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 3,
+     "url": "https://www.lingoqatar.com/an-in-depth-analysis-of-the-cost-to-translate-a-certificate-in-qatar/",
+     "type": "secondary",
+     "title": "Lingo Qatar translation cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Market benchmark only, secondary.",
+   "needs_human_verification": [
+    "Compare with several Doha PRO firms' current price lists"
+   ],
+   "changes_vs_catalogue": "No government fee."
+  },
+  {
+   "id": "on-site",
+   "official_name": {
+    "en": "On-site PRO desk",
+    "ar": "مكتب معقب"
+   },
+   "authority": "PRO",
+   "authority_current_name": {
+    "en": "Private service (no government fee)",
+    "ar": "خدمة خاصة (بلا رسوم حكومية)"
+   },
+   "status": "active",
+   "channel": "other",
+   "applicant": "company",
+   "government_fees": [],
+   "third_party_fees": [
+    {
+     "label": "No published benchmark",
+     "amount_qar": null,
+     "notes": "Retainers of 1,500-5,000 per month cited for part-time/remote scope; full on-site cost not found",
+     "source": 1
+    }
+   ],
+   "validity": null,
+   "processing_time": {
+    "official": "Not applicable",
+    "typical_days": null
+   },
+   "required_documents": [],
+   "steps": [],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qatarliving.com/en/article/pro-services-qatar-what-they-do-cost",
+     "type": "secondary",
+     "title": "Qatar Living - PRO services in Qatar: what they do and cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://udst.edu.qa/sites/default/files/2024-07/alamal_services_-_english.pdf",
+     "type": "secondary",
+     "title": "UDST campus Al Amal typing/translation price list (Jul 2024; figures from a search excerpt only)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 3,
+     "url": "https://www.lingoqatar.com/an-in-depth-analysis-of-the-cost-to-translate-a-certificate-in-qatar/",
+     "type": "secondary",
+     "title": "Lingo Qatar translation cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "unverified",
+   "confidence_reason": "Market benchmark only, secondary.",
+   "needs_human_verification": [
+    "Compare with several Doha PRO firms' current price lists"
+   ],
+   "changes_vs_catalogue": "No government fee."
+  }
+ ],
+ "missing_services": [],
+ "catalogue_corrections": []
+}

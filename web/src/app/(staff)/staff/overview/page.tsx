@@ -1,0 +1,10 @@
+import type { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
+import { Overview } from "@/features/staff/Overview";
+
+export async function generateMetadata(): Promise<Metadata> {
+  return { title: (await getTranslations("routes.staff"))("overview") };
+}
+export default function Page() {
+  return <Overview />;
+}

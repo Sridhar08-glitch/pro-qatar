@@ -1,0 +1,94 @@
+/* Generated from pro-qatar-design/assets/theme.css (component part), every selector scoped under .cd, plus the root tokens of the polish pass. */
+.cd { --brand-bg: #8a1538; --brand-bg-h: #a31c45; }
+:root[data-theme="dark"] .cd { --brand-bg: #b83a58; --brand-bg-h: #a62f4c; --maroon-700: #e8708a; --maroon-600: #ee8199; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .cd { --brand-bg: #b83a58; --brand-bg-h: #a62f4c; --maroon-700: #e8708a; --maroon-600: #ee8199; } }
+.cd [hidden] { display: none !important; }
+.cd .mir { display: inline-flex; } html[dir="rtl"] .cd .mir { transform: scaleX(-1); }
+.cd .ico { display: inline-flex; vertical-align: middle; flex: none; }
+/* buttons */
+.cd .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 0 18px; border-radius: var(--r-pill); border: 1px solid transparent; font-weight: 650; font-size: 14px; cursor: pointer; white-space: nowrap; transition: background .15s, box-shadow .15s, transform .08s, border-color .15s; }
+.cd .btn:active { transform: translateY(1px); }
+.cd .btn.primary { background: var(--maroon-700); color: #fff; box-shadow: var(--shadow-1); }
+.cd .btn.primary:hover { background: var(--maroon-600); text-decoration: none; }
+.cd .btn.gold { background: var(--gold-500); color: #2a1d02; }
+.cd .btn.gold:hover { background: var(--gold-300); text-decoration: none; }
+.cd .btn.ghost { background: transparent; color: var(--ink); border-color: var(--line-strong); }
+.cd .btn.ghost:hover { background: var(--surface-2); text-decoration: none; }
+.cd .btn.soft { background: var(--maroon-50); color: var(--maroon-700); }
+.cd .btn.soft:hover { background: var(--maroon-100); text-decoration: none; }
+.cd .btn.sm { min-height: 32px; padding: 0 12px; font-size: 13px; }
+.cd .btn.lg { min-height: 52px; padding: 0 28px; font-size: 16px; }
+.cd .btn.icon { width: 40px; padding: 0; }
+.cd .btn.whatsapp { background: #1fa855; color: #fff; }
+.cd .btn.whatsapp:hover { background: #178f47; text-decoration: none; }
+/* surfaces */
+.cd .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); box-shadow: var(--shadow-1); }
+.cd .card.pad { padding: 20px; }
+.cd .card.raised { box-shadow: var(--shadow-2); }
+.cd .card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 20px 0; }
+.cd .card-head h3 { font-size: 16px; letter-spacing: -.01em; }
+.cd .divider { height: 1px; background: var(--line); border: 0; margin: 16px 0; }
+/* chips and badges */
+.cd .chip { display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 10px; border-radius: var(--r-pill); font-size: 12px; font-weight: 650; white-space: nowrap; background: var(--bg-2); color: var(--ink-2); }
+.cd .chip::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .85; }
+.cd .chip.ok { background: var(--ok-bg); color: var(--ok); }
+.cd .chip.warn { background: var(--warn-bg); color: var(--warn); }
+.cd .chip.bad { background: var(--bad-bg); color: var(--bad); }
+.cd .chip.info { background: var(--info-bg); color: var(--info); }
+.cd .chip.gold { background: var(--gold-100); color: var(--gold-600); }
+.cd .chip.plain::before { display: none; }
+.cd .avatar { --h: 340; display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; font-size: 13px; font-weight: 700; color: hsl(var(--h) 55% 28%); background: hsl(var(--h) 70% 90%); flex: none; }
+.cd .avatar.lg { width: 56px; height: 56px; font-size: 18px; }
+/* forms */
+.cd .field { display: grid; gap: 6px; }
+.cd .field > span { font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.cd .input, .cd select.input, .cd textarea.input { width: 100%; min-height: 44px; padding: 10px 14px; border-radius: var(--r-sm); border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); font: inherit; }
+.cd .input::placeholder { color: var(--ink-3); }
+.cd .input:focus { outline: none; border-color: var(--maroon-700); box-shadow: var(--ring); }
+.cd .search { position: relative; }
+.cd .search svg { position: absolute; inset-inline-start: 12px; top: 50%; translate: 0 -50%; color: var(--ink-3); width: 18px; height: 18px; }
+.cd .search .input { padding-inline-start: 40px; }
+/* tables */
+.cd .table-wrap { overflow-x: auto; }
+.cd table.table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.cd .table th { text-align: start; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); padding: 12px 16px; border-bottom: 1px solid var(--line); white-space: nowrap; background: var(--surface-2); }
+html[lang="ar"] .cd .table th { letter-spacing: 0; text-transform: none; font-size: 13px; }
+.cd .table td { padding: 14px 16px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.cd .table tbody tr:hover { background: var(--surface-2); }
+.cd .table tbody tr:last-child td { border-bottom: 0; }
+/* tabs, progress, stepper */
+.cd .tabs { display: inline-flex; gap: 4px; padding: 4px; background: var(--bg-2); border-radius: var(--r-pill); }
+.cd .tabs button { border: 0; background: transparent; padding: 7px 16px; border-radius: var(--r-pill); font-weight: 650; font-size: 13px; color: var(--ink-2); cursor: pointer; }
+.cd .tabs button[aria-selected="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-1); }
+.cd .bar { height: 8px; border-radius: var(--r-pill); background: var(--bg-2); overflow: hidden; }
+.cd .bar > i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--maroon-700), var(--maroon-500)); }
+.cd .bar.ok > i { background: linear-gradient(90deg, #1d7a4e, #34a874); }
+.cd .bar.warn > i { background: linear-gradient(90deg, #c98a00, #e5b13f); }
+.cd .bar.bad > i { background: linear-gradient(90deg, #b3261e, #e0554c); }
+.cd .stepper { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 0; counter-reset: s; }
+.cd .stepper > li { list-style: none; position: relative; text-align: center; font-size: 12px; color: var(--ink-3); padding-top: 38px; }
+.cd .stepper > li::before { counter-increment: s; content: counter(s); position: absolute; top: 0; inset-inline-start: 50%; translate: -50% 0; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: var(--bg-2); color: var(--ink-3); border: 2px solid var(--line); z-index: 1; }
+html[dir="rtl"] .cd .stepper > li::before { translate: 50% 0; }
+.cd .stepper > li::after { content: ""; position: absolute; top: 13px; inset-inline-start: -50%; width: 100%; height: 2px; background: var(--line); }
+.cd .stepper > li:first-child::after { display: none; }
+.cd .stepper > li.done { color: var(--ink-2); }
+.cd .stepper > li.done::before { content: "\2713"; background: var(--ok); border-color: var(--ok); color: #fff; }
+.cd .stepper > li.done::after { background: var(--ok); }
+.cd .stepper > li.now { color: var(--ink); font-weight: 700; }
+.cd .stepper > li.now::before { background: var(--maroon-700); border-color: var(--maroon-700); color: #fff; box-shadow: 0 0 0 5px var(--maroon-100); }
+.cd .stepper > li.now::after { background: var(--ok); }
+/* KPI and layout helpers */
+.cd .kpi { padding: 18px 20px; }
+.cd .kpi .label { font-size: 13px; color: var(--ink-3); font-weight: 600; }
+.cd .kpi .value { font-size: 30px; font-weight: 750; letter-spacing: -.03em; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.cd .kpi .delta { font-size: 12px; font-weight: 650; }
+.cd .pattern { background-image: radial-gradient(circle at 1px 1px, rgba(138, 21, 56, .10) 1px, transparent 0); background-size: 22px 22px; }
+/* a subtle geometric motif inspired by Gulf lattice work; use as a background with low opacity */
+.cd .lattice { background-image: linear-gradient(45deg, rgba(201, 162, 75, .10) 25%, transparent 25%, transparent 75%, rgba(201, 162, 75, .10) 75%), linear-gradient(45deg, rgba(201, 162, 75, .10) 25%, transparent 25%, transparent 75%, rgba(201, 162, 75, .10) 75%); background-size: 40px 40px; background-position: 0 0, 20px 20px; }
+.cd .skip { position: absolute; inset-inline-start: -999px; }
+.cd .skip:focus { inset-inline-start: 12px; top: 12px; z-index: 100; background: var(--surface); padding: 8px 12px; border-radius: var(--r-sm); }
+@media (prefers-reduced-motion: reduce) {
+}
+@media print {
+.cd .no-print { display: none !important; }
+}

@@ -1,0 +1,58 @@
+/* Additions to the demo stylesheet: the pieces the real product needs that the demo did not have (service page, pricing examples, policies). Scoped like site.css. */
+.pqsite .quote-tx { color: var(--ink-2); font-weight: 650; }
+.pqsite .demo-fee { margin-inline-start: 6px; height: 20px; font-size: 11px; }
+.pqsite .ct-form form, .pqsite .part-grid .card form { display: grid; gap: 14px; }
+.pqsite .ft-contact { list-style: none; padding: 0; display: grid; gap: 4px; margin-top: 10px; font-size: 14px; }
+.pqsite .ft-grid nav a { display: block; }
+.pqsite .done { display: grid; gap: 12px; justify-items: center; text-align: center; padding: 12px 0; }
+.pqsite .done-ic { color: var(--ok); }
+.pqsite .site-header .hdr-actions { display: flex; align-items: center; gap: 8px; }
+
+/* service page */
+.pqsite .sd-wrap { padding-block: 24px clamp(40px, 6vw, 80px); display: grid; gap: 24px; }
+.pqsite .sd-head { display: grid; gap: 12px; }
+.pqsite .sd-title { font-size: clamp(28px, 4vw, 42px); }
+.pqsite .sd-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 24px; align-items: start; }
+.pqsite .sd-main, .pqsite .sd-side { display: grid; gap: 20px; }
+.pqsite .sd-main section.card h2, .pqsite .sd-side section.card h2 { font-size: 20px; margin-bottom: 8px; }
+.pqsite .sd-main section.card h3 { font-size: 15px; margin: 16px 0 8px; }
+.pqsite .sd-fee-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 14px 0; padding: 14px; background: var(--bg-2); border-radius: var(--r-md); }
+.pqsite .sd-fee-row small { color: var(--ink-3); display: block; }
+.pqsite .sd-cond { display: block; max-width: 60ch; }
+.pqsite .sd-src { font-size: 12.5px; white-space: nowrap; }
+.pqsite .sd-docs { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 10px; }
+.pqsite .sd-docs li { display: flex; gap: 12px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--r-sm); }
+.pqsite .sd-docs li > div { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.pqsite .sd-docs svg { color: var(--ink-3); flex: none; margin-top: 3px; }
+.pqsite .sd-sources { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; font-size: 14px; }
+.pqsite .sd-sources li { display: grid; gap: 2px; }
+.pqsite .sd-sources a { overflow-wrap: anywhere; }
+.pqsite .sd-facts { grid-template-columns: 1fr; }
+.pqsite .sd-related h2 { font-size: 20px; margin-bottom: 10px; }
+.pqsite .sd-rel-list { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.pqsite .sd-rel-list a { display: inline-flex; padding: 8px 14px; border: 1px solid var(--line-strong); border-radius: var(--r-pill); color: var(--ink); background: var(--surface); }
+.pqsite .sd-table td, .pqsite .sd-table th { vertical-align: top; }
+@media (max-width: 960px) { .pqsite .sd-grid { grid-template-columns: 1fr; } }
+
+/* pricing, policies */
+.pqsite .pr-examples { margin-top: 36px; display: grid; gap: 12px; }
+.pqsite .pr-examples h3 { font-size: 20px; }
+.pqsite .plan-price small { display: block; max-width: 28ch; }
+.pqsite .tr-policies { margin-top: 40px; display: grid; gap: 14px; }
+.pqsite .tr-policies .h3 { font-size: 22px; }
+.pqsite .tr-body { white-space: pre-line; }
+.pqsite .svc-name a { color: inherit; }
+.pqsite .svc-name a:hover { color: var(--maroon-700); }
+.pqsite .ft-grid h4 { margin-bottom: 8px; }
+.pqsite .track-form .t-contact { text-transform: none; font-family: var(--font-ui); letter-spacing: 0; }
+.pqsite .enq-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.pqsite .enq-foot small { flex: 1 1 240px; }
+.pqsite .enq-foot > div { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-inline-start: auto; }
+.pqsite .bd-sum dd .demo-fee, .pqsite .est-lines dt .demo-fee { margin-inline: 0 8px; }
+.pqsite .alerts li small { color: var(--ink); opacity: 1; }
+.pqsite .sd-fee-row a, .pqsite .det-fees a, .pqsite .upd-card a, .pqsite .dlg dd a { text-decoration: underline; text-underline-offset: 2px; }
+/* mobile: filter bars never clip; segmented controls scroll sideways inside their own box */
+.pqsite .upd-bar { flex-wrap: wrap; min-width: 0; }
+.pqsite .upd-bar .seg, .pqsite .svc-bar .seg { max-width: 100%; overflow-x: auto; scrollbar-width: thin; }
+.pqsite .upd-bar .search { flex: 1 1 240px; min-width: 0; }
+.pqsite .svc-filters { flex-wrap: wrap; }

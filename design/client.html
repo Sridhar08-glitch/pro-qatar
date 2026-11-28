@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProQatar - Company dashboard</title>
+<meta name="description" content="ProQatar company dashboard: expiry radar, compliance score, requests, employees and billing in one place.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%236a0f2c'/%3E%3Cpath d='M16 6l3 7 7 3-7 3-3 7-3-7-7-3 7-3z' fill='%23c9a24b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="assets/theme.css">
+<link rel="stylesheet" href="assets/client.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="c.skip">Skip to content</a>
+<div class="app" id="app">
+  <aside class="side" id="side" aria-label="Main">
+    <a class="brand" href="#/overview">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#6a0f2c"/><rect x=".5" y=".5" width="35" height="35" rx="9.5" fill="none" stroke="#c9a24b" stroke-opacity=".5"/><path d="M18 6.5l3.2 8.3 8.3 3.2-8.3 3.2-3.2 8.3-3.2-8.3-8.3-3.2 8.3-3.2z" fill="#c9a24b"/><path d="M18 11.5l1.7 4.8 4.8 1.7-4.8 1.7-1.7 4.8-1.7-4.8-4.8-1.7 4.8-1.7z" fill="#6a0f2c"/></svg>
+      <span>ProQatar<small data-i18n="c.portal">Company portal</small></span>
+    </a>
+    <div id="cosw"></div>
+    <nav class="nav" id="nav" aria-label="Sections"></nav>
+    <div class="side-foot" id="sidefoot"></div>
+  </aside>
+  <div class="scrim" id="scrim" data-act="menu"></div>
+  <div class="main-col">
+    <header class="top" id="top">
+      <button class="tbtn burger" data-act="menu" aria-label="Menu" id="burger"></button>
+      <div class="gs search" id="gs" role="search">
+        <i data-icon="search" data-size="18"></i>
+        <input class="input" id="gsq" type="search" autocomplete="off" data-i18n-attr="placeholder:c.search.ph;aria-label:common.search" placeholder="Search employees, requests, documents" aria-label="Search">
+        <kbd>/</kbd>
+        <div class="pop-menu start" id="gsres" hidden style="width:min(520px,calc(100vw - 24px))"></div>
+      </div>
+      <div class="tools">
+        <button class="btn primary sm hide-sm" data-act="new" id="newbtn"></button>
+        <div style="position:relative" class="hide-sm">
+          <button class="tbtn" id="appbtn" data-menu="appspop" aria-haspopup="true" aria-expanded="false" aria-label="Switch view"><i data-icon="building" data-size="18"></i><span class="lbl" id="appl">Company</span><i data-icon="chevron-down" data-size="14"></i></button>
+          <div class="pop-menu" id="appspop" hidden></div>
+        </div>
+        <div style="position:relative">
+          <button class="tbtn" id="bellbtn" data-menu="bellpop" aria-haspopup="true" aria-expanded="false" aria-label="Notifications"><span id="belli"></span><span class="dot" id="belldot"></span></button>
+          <div class="pop-menu" id="bellpop" hidden></div>
+        </div>
+        <button class="tbtn" data-lang-toggle aria-label="Language"><span class="ico"><i data-icon="globe" data-size="18"></i></span><span class="lbl" data-lang-label>العربية</span></button>
+        <button class="tbtn" data-theme-toggle data-i18n-attr="aria-label:theme.toggle" aria-label="Theme"><i data-icon="moon" data-size="18"></i></button>
+        <div style="position:relative">
+          <button class="tbtn userbtn" id="userbtn" data-menu="userpop" aria-haspopup="true" aria-expanded="false"></button>
+          <div class="pop-menu usermenu" id="userpop" hidden></div>
+        </div>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <div class="sr-only" id="sr" aria-live="polite"></div>
+    <footer class="foot" id="foot"></footer>
+  </div>
+</div>
+<div id="layer"></div>
+<div id="toasts" aria-live="polite" role="status"></div>
+<div class="tip" id="tip" hidden></div>
+<script src="assets/data.js"></script>
+<script src="assets/catalog.js"></script>
+<script src="assets/icons.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/client.js"></script>
+</body>
+</html>

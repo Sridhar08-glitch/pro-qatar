@@ -1,0 +1,5 @@
+.empty { display: grid; justify-items: center; gap: 8px; text-align: center; padding: 40px 20px; color: var(--ink-3); border: 1px dashed var(--line-strong); border-radius: var(--r-lg); background: var(--surface-2); }
+.ic { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent-text); margin-bottom: 4px; }
+.empty h3 { color: var(--ink); font-size: 16px; }
+.empty p { max-width: 38ch; font-size: 14px; }
+.act { margin-top: 8px; }

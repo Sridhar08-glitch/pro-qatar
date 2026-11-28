@@ -1,0 +1,4 @@
+.wrap { position: relative; display: inline-flex; }
+.tip { position: absolute; z-index: var(--z-tooltip); bottom: calc(100% + 8px); inset-inline-start: 50%; translate: -50% 0; background: var(--ink); color: var(--bg); padding: 6px 10px; border-radius: var(--r-xs); font-size: 12px; font-weight: 600; white-space: nowrap; pointer-events: none; box-shadow: var(--shadow-2); }
+[dir="rtl"] .tip { translate: 50% 0; }
+.below { bottom: auto; top: calc(100% + 8px); }

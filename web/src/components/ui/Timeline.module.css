@@ -1,0 +1,10 @@
+.list { display: grid; gap: 0; }
+.item { position: relative; display: grid; grid-template-columns: 32px 1fr; gap: 0 12px; padding-bottom: 18px; }
+.item:last-child { padding-bottom: 0; }
+.item::before { content: ""; position: absolute; inset-inline-start: 15px; top: 30px; bottom: 0; width: 2px; background: var(--line); }
+.item:last-child::before { display: none; }
+.dot { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; background: var(--bg-2); color: var(--ink-2); }
+.ok .dot { background: var(--ok-bg); color: var(--ok); } .warn .dot { background: var(--warn-bg); color: var(--warn); } .bad .dot { background: var(--bad-bg); color: var(--bad); } .info .dot { background: var(--info-bg); color: var(--info); }
+.title { font-weight: 650; font-size: 14px; }
+.text { color: var(--ink-2); font-size: 13px; margin-top: 2px; }
+.when { color: var(--ink-3); font-size: 12px; margin-top: 2px; }

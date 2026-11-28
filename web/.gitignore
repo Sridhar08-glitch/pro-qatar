@@ -1,0 +1,13 @@
+node_modules
+.next
+.next-live
+.livedb
+out
+coverage
+test-results
+playwright-report
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+parity-report

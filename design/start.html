@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProQatar designs</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238a1538'/%3E%3Cpath d='M16 7l7 9-7 9-7-9z' fill='none' stroke='%23e5cf93' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fraunces:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/theme.css">
+<style>
+  .wrap { max-width: 1180px; margin-inline: auto; padding: 28px 20px 72px; }
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 44px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-weight: 700; font-size: 22px; }
+  .mark { width: 34px; height: 34px; border-radius: 10px; background: var(--maroon-700); display: grid; place-items: center; color: var(--gold-300); }
+  .hero h1 { font-size: clamp(34px, 5.4vw, 60px); max-width: 16ch; }
+  .hero p { margin-top: 16px; max-width: 62ch; font-size: 18px; color: var(--ink-2); }
+  .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .grid4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 44px; }
+  .app { display: flex; flex-direction: column; overflow: hidden; transition: transform .18s, box-shadow .18s; }
+  .app:hover { transform: translateY(-4px); box-shadow: var(--shadow-3); }
+  .shot { aspect-ratio: 4 / 3; overflow: hidden; background: var(--bg-2); border-bottom: 1px solid var(--line); }
+  .shot img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; }
+  .shot.phone { display: grid; place-items: center; background: linear-gradient(160deg, var(--maroon-50), var(--gold-100)); }
+  .shot.phone img { width: auto; height: 94%; border-radius: 18px; box-shadow: var(--shadow-3); object-fit: contain; }
+  .app .body { padding: 18px 20px 20px; display: grid; gap: 10px; flex: 1; align-content: start; }
+  .app h2 { font-size: 20px; } .app ul { margin: 0; padding-inline-start: 18px; color: var(--ink-2); font-size: 14px; display: grid; gap: 4px; }
+  .app .row { margin-top: auto; padding-top: 6px; }
+  .flow { margin-top: 56px; display: grid; gap: 16px; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+  .steps .card { padding: 16px 18px; } .steps b { display: block; margin-bottom: 4px; }
+  .note { margin-top: 40px; padding: 16px 20px; border: 1px dashed var(--line-strong); border-radius: var(--r-md); color: var(--ink-2); font-size: 14px; }
+  @media (max-width: 560px) { header.top { flex-wrap: wrap; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#apps" data-i18n="s.skip">Skip to the apps</a>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><span class="mark"><i data-icon="shield" data-size="20"></i></span><span>ProQatar</span></div>
+    <div class="row">
+      <button class="btn ghost sm" data-lang-toggle><i data-icon="globe" data-size="16"></i><span data-lang-label>العربية</span></button>
+      <button class="btn ghost sm icon" data-theme-toggle aria-label="Theme"><i data-icon="moon" data-size="16"></i></button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow" data-i18n="s.eyebrow">Design preview</div>
+    <h1 class="display" data-i18n="s.title">One platform for every government service.</h1>
+    <p data-i18n="s.lead">A website, a company dashboard, an individual app and a staff console, built as one product for PRO services in Qatar. Every service is in one catalogue, from company registration to a QID renewal.</p>
+    <div class="stats">
+      <span class="chip gold plain"><b id="n-services">102</b>&nbsp;<span data-i18n="s.services">services</span></span>
+      <span class="chip gold plain"><b id="n-cats">10</b>&nbsp;<span data-i18n="s.cats">categories</span></span>
+      <span class="chip gold plain"><b id="n-bundles">7</b>&nbsp;<span data-i18n="s.bundles">ready-made packs</span></span>
+      <span class="chip gold plain"><span data-i18n="s.langs">English and Arabic, light and dark</span></span>
+    </div>
+  </section>
+
+  <section class="grid4" id="apps" aria-label="The four apps">
+    <article class="card app">
+      <div class="shot"><img src="shots/website-top-en-light-1440.png" alt="Website preview" loading="lazy"></div>
+      <div class="body">
+        <h2 data-i18n="s.web">Public website</h2>
+        <ul><li data-i18n="s.web1">All 102 services, searchable</li><li data-i18n="s.web2">Price estimator and packs</li><li data-i18n="s.web3">Track a request</li><li data-i18n="s.web4">Plans, FAQ, WhatsApp</li></ul>
+        <div class="row"><a class="btn primary" href="index.html" data-i18n="s.open">Open</a></div>
+      </div>
+    </article>
+    <article class="card app">
+      <div class="shot"><img src="shots/client-overview-en-1440.png" alt="Company dashboard preview" loading="lazy"></div>
+      <div class="body">
+        <h2 data-i18n="s.co">Company dashboard</h2>
+        <ul><li data-i18n="s.co1">Compliance score and Expiry Radar</li><li data-i18n="s.co2">Employees, documents, renewals</li><li data-i18n="s.co3">New request wizard with fee breakdown</li><li data-i18n="s.co4">Approvals, wallet, reports</li></ul>
+        <div class="row"><a class="btn primary" href="client.html#/overview" data-i18n="s.open">Open</a></div>
+      </div>
+    </article>
+    <article class="card app">
+      <div class="shot phone"><img src="shots/personal-home-en-390.png" alt="Individual app preview" loading="lazy"></div>
+      <div class="body">
+        <h2 data-i18n="s.pe">Individual app</h2>
+        <ul><li data-i18n="s.pe1">Apply and pay directly</li><li data-i18n="s.pe2">Status of every application</li><li data-i18n="s.pe3">Family members and reminders</li><li data-i18n="s.pe4">Delivery tracking</li></ul>
+        <div class="row"><a class="btn primary" href="personal.html#/home" data-i18n="s.open">Open</a></div>
+      </div>
+    </article>
+    <article class="card app">
+      <div class="shot"><img src="shots/admin-overview-en-1440-light.png" alt="Staff console preview" loading="lazy"></div>
+      <div class="body">
+        <h2 data-i18n="s.ad">Staff console</h2>
+        <ul><li data-i18n="s.ad1">Every company, employee and document</li><li data-i18n="s.ad2">Work queue board and SLA</li><li data-i18n="s.ad3">Fee ledger and pricing manager</li><li data-i18n="s.ad4">Ctrl+K quick search</li></ul>
+        <div class="row"><a class="btn primary" href="admin.html#/overview" data-i18n="s.open">Open</a></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="flow" aria-labelledby="flow-h">
+    <h2 id="flow-h" class="display" style="font-size:28px" data-i18n="s.flow">How the pieces fit</h2>
+    <div class="steps">
+      <div class="card"><b data-i18n="s.f1t">1. A client finds a service</b><span class="muted small" data-i18n="s.f1">On the website, with price and documents shown up front.</span></div>
+      <div class="card"><b data-i18n="s.f2t">2. They request and pay</b><span class="muted small" data-i18n="s.f2">Company or individual. Our fee and the government fee are shown separately.</span></div>
+      <div class="card"><b data-i18n="s.f3t">3. Staff run the work</b><span class="muted small" data-i18n="s.f3">The request moves through six stages on the work queue, with documents checked.</span></div>
+      <div class="card"><b data-i18n="s.f4t">4. The client follows every step</b><span class="muted small" data-i18n="s.f4">Live tracking, WhatsApp updates, and an Expiry Radar for every renewal.</span></div>
+    </div>
+  </section>
+
+  <p class="note" data-i18n="s.note">Everything here is a design demo with sample data. Names, fees and timings are placeholders, nothing is connected to a real backend, and ProQatar is not a government entity.</p>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/catalog.js"></script>
+<script src="assets/icons.js"></script>
+<script src="assets/i18n.js"></script>
+<script>
+  PRO_I18N.add({
+    en: {},
+    ar: {
+      "s.skip": "انتقل إلى التطبيقات", "s.eyebrow": "معاينة التصميم", "s.title": "منصة واحدة لكل الخدمات الحكومية.",
+      "s.lead": "موقع إلكتروني ولوحة للشركات وتطبيق للأفراد ولوحة للموظفين، مصممة كمنتج واحد لخدمات المعقّبين في قطر. كل الخدمات في كتالوج واحد، من تأسيس الشركة إلى تجديد الإقامة.",
+      "s.services": "خدمة", "s.cats": "فئات", "s.bundles": "باقات جاهزة", "s.langs": "عربي وإنجليزي، فاتح وداكن",
+      "s.web": "الموقع الإلكتروني", "s.web1": "كل الخدمات الـ 102 مع بحث", "s.web2": "حاسبة الأسعار والباقات", "s.web3": "تتبّع الطلب", "s.web4": "الباقات والأسئلة وواتساب",
+      "s.co": "لوحة الشركات", "s.co1": "درجة الامتثال ورادار الانتهاء", "s.co2": "الموظفون والمستندات والتجديدات", "s.co3": "معالج الطلب مع تفصيل الرسوم", "s.co4": "الموافقات والمحفظة والتقارير",
+      "s.pe": "تطبيق الأفراد", "s.pe1": "قدّم وادفع مباشرة", "s.pe2": "حالة كل طلب", "s.pe3": "أفراد العائلة والتذكيرات", "s.pe4": "تتبّع التوصيل",
+      "s.ad": "لوحة الموظفين", "s.ad1": "كل شركة وموظف ومستند", "s.ad2": "لوحة العمل واتفاقية الخدمة", "s.ad3": "سجل الرسوم ومدير الأسعار", "s.ad4": "بحث سريع Ctrl+K", "s.open": "افتح",
+      "s.flow": "كيف تترابط الأجزاء", "s.f1t": "١. العميل يجد الخدمة", "s.f1": "على الموقع، مع السعر والمستندات المطلوبة.", "s.f2t": "٢. يطلب ويدفع", "s.f2": "شركة أو فرد. رسومنا والرسوم الحكومية تظهر منفصلة.",
+      "s.f3t": "٣. الموظفون ينفّذون", "s.f3": "ينتقل الطلب عبر ست مراحل على لوحة العمل مع مراجعة المستندات.", "s.f4t": "٤. العميل يتابع كل خطوة", "s.f4": "تتبّع مباشر وتحديثات واتساب ورادار انتهاء لكل تجديد.",
+      "s.note": "كل ما هنا نموذج تصميم ببيانات تجريبية. الأسماء والرسوم والمدد افتراضية، ولا يوجد ربط بنظام حقيقي، وبرو قطر ليست جهة حكومية."
+    }
+  });
+  PRO_I18N.add({ en: { "s.skip": "Skip to the apps", "s.eyebrow": "Design preview", "s.title": "One platform for every government service.", "s.services": "services", "s.cats": "categories", "s.bundles": "ready-made packs", "s.langs": "English and Arabic, light and dark", "s.open": "Open" } });
+  document.getElementById("n-services").textContent = PRO.services.length;
+  document.getElementById("n-cats").textContent = PRO.categories.length;
+  document.getElementById("n-bundles").textContent = PRO.bundles.length;
+</script>
+</body>
+</html>

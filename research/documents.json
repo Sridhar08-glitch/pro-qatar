@@ -1,0 +1,1051 @@
+{
+ "category": "documents",
+ "retrieved_on": "2026-11-26",
+ "services": [
+  {
+   "id": "attest-mofa",
+   "official_name": {
+    "en": "Document attestation / legalisation (Consular Affairs)",
+    "ar": "تصديق المستندات (إدارة الشؤون القنصلية)"
+   },
+   "authority": "MOFA",
+   "authority_current_name": {
+    "en": "Ministry of Foreign Affairs",
+    "ar": "وزارة الخارجية"
+   },
+   "status": "active",
+   "channel": "authority portal (mofa.gov.qa e-services) | government service centres | Consular Affairs Dept",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Attestation of civil, personal-status, judicial, education and medical documents; public/private agency documents",
+     "amount_qar": 100,
+     "unit": "per document",
+     "conditions": "Death and Islam-conversion certificates exempt per MOFA fee page",
+     "source": 1
+    },
+    {
+     "label": "Complete attestation (document issued abroad without required stamps; MOFA routes it to the Qatari mission)",
+     "amount_qar": 150,
+     "unit": "per document",
+     "conditions": "Plus Qatari mission fee 120 and host-country ministry fees (vary)",
+     "source": 3
+    },
+    {
+     "label": "Certificate of origin, packing list, business contract, commercial power of attorney",
+     "amount_qar": 150,
+     "unit": "per document",
+     "conditions": "Commercial categories",
+     "source": 1
+    },
+    {
+     "label": "Commercial invoice by value: 500 (1-15,000); 1,000 (15,001-100,000); 2,500 (100,001-250,000); 5,000 (250,001-1,000,000); 0.6% of value above 1,000,001",
+     "amount_qar": null,
+     "unit": "per invoice",
+     "conditions": "Tiered; the fetched page text confirmed the 500 and 5,000 bands and the 0.6% rate, the middle bands come from a search excerpt of the same page",
+     "source": 1
+    },
+    {
+     "label": "Electronic attestation (good conduct and academic certificates only)",
+     "amount_qar": 100,
+     "unit": "per document",
+     "conditions": "Issued in about one minute",
+     "source": 2
+    },
+    {
+     "label": "Qatar Post collection and delivery",
+     "amount_qar": 40,
+     "unit": "per request",
+     "conditions": "Optional",
+     "source": 2
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Prior attestation chain in issuing country (issuer, foreign ministry, Qatari embassy)",
+     "amount_qar": null,
+     "notes": "Varies by country; not researched",
+     "source": 14
+    }
+   ],
+   "validity": "Permanent (no expiry stated); receiving bodies may want recent issue dates",
+   "processing_time": {
+    "official": "Standard attestation 3-4 working days (MOFA FAQ); online review reported as about 1 working day (secondary)",
+    "typical_days": [
+     1,
+     4
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "original",
+     "name_en": "Original document in Arabic or English, or certified translation",
+     "name_ar": "المستند الأصلي بالعربية أو الإنجليزية أو ترجمة معتمدة",
+     "notes": "Stamps must be live/watermarked; foreign documents must end with a Qatari mission seal",
+     "mandatory": true,
+     "source": 2
+    },
+    {
+     "key": "passport",
+     "name_en": "ID or passport of applicant",
+     "name_ar": "هوية أو جواز المتقدم",
+     "notes": "Not itemised on the pages fetched; confirm",
+     "mandatory": false,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Log in to MOFA e-services",
+    "Attach document files",
+    "Department review",
+    "Pay fee",
+    "Book appointment",
+    "Collect or receive by Qatar Post"
+   ],
+   "conditions_and_exceptions": [
+    "Also accepted in person Sun-Thu (7:00/7:30 to 13:00) and at government service centres (Al Shamal, Rawdat Al Hamama, Al Khor, Lusail, The Pearl, Al Rayyan, Al Hilal, Al Wakra)",
+    "Qatar was not found to be an Apostille Convention party. It became an HCCH member on 17 Sep 2026, which is a different step; consular legalisation still applies unless accession is confirmed",
+    "Urgent fees of 250/400/500 (72h/48h/24h) appeared only in a search excerpt, not on a page we could open"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://mofa.gov.qa/en/consular-services/legalization",
+     "type": "official",
+     "title": "MOFA - Legalization services (fee schedule)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://mofa.gov.qa/en/eservices/faq",
+     "type": "official",
+     "title": "MOFA e-services FAQ (channels, timing, e-attestation)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 3,
+     "url": "https://mofa.gov.qa/en/eservices/attestation/complete-attestation-outside-qatar",
+     "type": "official",
+     "title": "MOFA - Complete attestation outside Qatar",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 4,
+     "url": "https://mofa.gov.qa/en/eservices/attestation/public-agency",
+     "type": "official",
+     "title": "MOFA - Public agency attestation",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 14,
+     "url": "https://www.qatarliving.com/en/article/attesting-degree-documents-qatar-full-process",
+     "type": "secondary",
+     "title": "Qatar Living - Attesting degrees and documents for Qatar",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 15,
+     "url": "https://qna.org.qa/en/News-Area/News/2026-9/17/qatar-formally-deposits-instrument-of-acceptance-as-95th-hcch-member",
+     "type": "official",
+     "title": "QNA - Qatar becomes 95th HCCH member (17 Sep 2026)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "high",
+   "confidence_reason": "Fee schedule and channels are on official MOFA pages. Processing time and urgent options are not on the page text.",
+   "needs_human_verification": [
+    "Whether urgent (24/48/72h) options exist and their fees",
+    "Exact middle invoice tiers",
+    "Applicant ID requirement",
+    "Apostille status after HCCH membership"
+   ],
+   "changes_vs_catalogue": "Catalogue fee 200 is not an official figure: government fee is 100 per document (150 for complete attestation and commercial categories). Document list only partly confirmed. Duration 2-6 days broadly consistent with 3-4 working days."
+  },
+  {
+   "id": "attest-embassy",
+   "official_name": {
+    "en": "Embassy attestation (Qatari mission abroad / foreign embassy in Doha)",
+    "ar": "تصديق السفارة"
+   },
+   "authority": "MOFA",
+   "authority_current_name": {
+    "en": "Ministry of Foreign Affairs",
+    "ar": "وزارة الخارجية"
+   },
+   "status": "unclear",
+   "channel": "other (Qatari embassies abroad; foreign embassies in Doha; MOFA overseas service)",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Qatari mission fee within the MOFA 'complete attestation' service (document issued abroad)",
+     "amount_qar": 120,
+     "unit": "per document",
+     "conditions": "Plus MOFA completion fee 150 and host-country ministry fee (varies)",
+     "source": 3
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Foreign embassy in Doha legalisation fee",
+     "amount_qar": null,
+     "notes": "Set by each embassy; not researched",
+     "source": null
+    }
+   ],
+   "validity": null,
+   "processing_time": {
+    "official": "Not stated",
+    "typical_days": [
+     3,
+     10
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "original",
+     "name_en": "Original document",
+     "name_ar": "المستند الأصلي",
+     "notes": "",
+     "mandatory": true,
+     "source": 3
+    }
+   ],
+   "steps": [
+    "For documents issued abroad: MOFA overseas attestation e-service routes the document to the Qatari mission and the host-country foreign ministry, then back to MOFA in Qatar",
+    "For Qatari documents used abroad: MOFA attestation first, then the destination country's embassy in Doha"
+   ],
+   "conditions_and_exceptions": [
+    "Two directions with different authorities and fees; the catalogue's single MOFA entry blurs them"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 3,
+     "url": "https://mofa.gov.qa/en/eservices/attestation/complete-attestation-outside-qatar",
+     "type": "official",
+     "title": "MOFA - Complete attestation outside Qatar",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 5,
+     "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2024/12/26/ministry-of-foreign-affairs-launches-new-overseas-document-attestation-service",
+     "type": "official",
+     "title": "MOFA news - overseas attestation service launched (26 Dec 2024)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 14,
+     "url": "https://www.qatarliving.com/en/article/attesting-degree-documents-qatar-full-process",
+     "type": "secondary",
+     "title": "Qatar Living - Attesting degrees and documents for Qatar",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Only the 120 mission fee is official and it applies to one flow. Embassy fees in Doha are set per embassy and were not researched.",
+   "needs_human_verification": [
+    "Decide which flow the product means and list per-country embassy fees",
+    "Confirm MOFA overseas service timing"
+   ],
+   "changes_vs_catalogue": "Authority is not MOFA alone: the mission abroad or foreign embassy collects the fee. Catalogue fee 260 has no official basis."
+  },
+  {
+   "id": "attest-chamber",
+   "official_name": {
+    "en": "Authentication of commercial documents (Qatar Chamber)",
+    "ar": "تصديق المستندات التجارية (غرفة قطر)"
+   },
+   "authority": "QCC",
+   "authority_current_name": {
+    "en": "Qatar Chamber",
+    "ar": "غرفة قطر"
+   },
+   "status": "active",
+   "channel": "authority portal / Chamber offices",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Commercial invoice approval",
+     "amount_qar": 50,
+     "unit": "per document",
+     "conditions": "Cabinet Decision 19/2024, effective 20 Oct 2024",
+     "source": 7
+    },
+    {
+     "label": "Certificate of origin",
+     "amount_qar": 50,
+     "unit": "per document",
+     "conditions": "",
+     "source": 7
+    },
+    {
+     "label": "Certificate 'to whom it may concern' / signature attestation",
+     "amount_qar": 50,
+     "unit": "per document",
+     "conditions": "From a search excerpt; the QNA summary says invoices, origin certificates and attestations are 50 each",
+     "source": 7
+    },
+    {
+     "label": "Duplicate copy",
+     "amount_qar": 10,
+     "unit": "per copy",
+     "conditions": "",
+     "source": 7
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Per document",
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     1,
+     3
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration and Chamber membership",
+     "name_ar": "السجل التجاري",
+     "notes": "Not itemised in fetched pages; confirm",
+     "mandatory": false,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Submit via Chamber service",
+    "Pay",
+    "Collect stamped document",
+    "Then MOFA legalisation for foreign use (150 per commercial document, invoices tiered by value)"
+   ],
+   "conditions_and_exceptions": [
+    "Chamber attestation normally precedes MOFA for commercial documents"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://mofa.gov.qa/en/consular-services/legalization",
+     "type": "official",
+     "title": "MOFA - Legalization services (fee schedule)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 7,
+     "url": "https://www.qna.org.qa/en/News-Area/News/2024-10/19/0011-qatar-chamber-implements-fees-reduction",
+     "type": "official",
+     "title": "QNA - Qatar Chamber fee reduction, Cabinet Decision 19/2024, effective 20 Oct 2024",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Fee comes from an official news report of a Cabinet decision (Oct 2024); the Chamber service page was not opened.",
+   "needs_human_verification": [
+    "Chamber channel, documents and processing time",
+    "Whether the fee is still 50 in 2026"
+   ],
+   "changes_vs_catalogue": "Catalogue fee 180 is far above the 50 per document government fee."
+  },
+  {
+   "id": "translate",
+   "official_name": {
+    "en": "Certified legal translation",
+    "ar": "الترجمة القانونية المعتمدة"
+   },
+   "authority": "PRO",
+   "authority_current_name": {
+    "en": "Private licensed translation offices (no government fee)",
+    "ar": "مكاتب الترجمة المرخصة"
+   },
+   "status": "active",
+   "channel": "other (private translation office)",
+   "applicant": "individual",
+   "government_fees": [],
+   "third_party_fees": [
+    {
+     "label": "Certified translation, market range",
+     "amount_qar": null,
+     "notes": "One commercial site reports 100-300+ per page certified, 50-200 standard, 2-5 working days; another listing about 35 per page Arabic-English",
+     "source": 13
+    }
+   ],
+   "validity": null,
+   "processing_time": {
+    "official": "2-5 working days (market)",
+    "typical_days": [
+     1,
+     3
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "original",
+     "name_en": "Original or clear copy of document",
+     "name_ar": "المستند الأصلي",
+     "notes": "",
+     "mandatory": true,
+     "source": 13
+    }
+   ],
+   "steps": [
+    "Submit document to a licensed translation office",
+    "Collect stamped translation",
+    "Attest if required (MOJ/MOFA)"
+   ],
+   "conditions_and_exceptions": [
+    "Many authorities require translators recognised by the Ministry of Justice; confirm per receiving body"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 13,
+     "url": "https://www.lingoqatar.com/an-in-depth-analysis-of-the-cost-to-translate-a-certificate-in-qatar/",
+     "type": "secondary",
+     "title": "Lingo Qatar - translation cost (commercial site)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Only commercial sources; no government fee exists.",
+   "needs_human_verification": [
+    "Which translators MOFA/MOJ accept",
+    "Price benchmarks from two or three Doha offices"
+   ],
+   "changes_vs_catalogue": "No government fee; authority PRO (private) is right. Fee 140 sits inside the market range."
+  },
+  {
+   "id": "notarise",
+   "official_name": {
+    "en": "Notarisation / authentication (Ministry of Justice)",
+    "ar": "التوثيق (وزارة العدل)"
+   },
+   "authority": "MOJ",
+   "authority_current_name": {
+    "en": "Ministry of Justice",
+    "ar": "وزارة العدل"
+   },
+   "status": "active",
+   "channel": "Hukoomi/MOJ e-services (SAK) | OSS branches | MOJ Corniche office",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Special power of attorney for real estate",
+     "amount_qar": 100,
+     "unit": "per document",
+     "conditions": "Cut from 300 by Ministerial Decision 5/2026, effective 15 Jan 2026",
+     "source": 6
+    },
+    {
+     "label": "Notarisation in favour of ministries, public authorities and government bodies",
+     "amount_qar": 0,
+     "unit": "per document",
+     "conditions": "Exempt since 15 Jan 2026",
+     "source": 6
+    },
+    {
+     "label": "Marriage contract authentication (non-Muslim)",
+     "amount_qar": 100,
+     "unit": "three copies",
+     "conditions": "Plus 50 per party; extra copy 50; secondary source",
+     "source": 8
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": "1 day in person; 1-2 days online after payment (secondary, marriage contract)",
+    "typical_days": [
+     1,
+     3
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "qid",
+     "name_en": "QID or passport",
+     "name_ar": "بطاقة الهوية أو الجواز",
+     "notes": "",
+     "mandatory": true,
+     "source": 9
+    }
+   ],
+   "steps": [
+    "Log in to Hukoomi/SAK, submit application and documents, receive approval notice, pay and collect at MOJ or an OSS branch"
+   ],
+   "conditions_and_exceptions": [
+    "MOJ reports over 200 e-services available around the clock (QNA, March 2026)",
+    "Applications left unpaid after 30 days are cancelled (secondary)"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 6,
+     "url": "https://qna.org.qa/en/News-Area/News/2026-1/15/qatar-cuts-justice-ministry-fees-and-expands-exemptions-to-boost-investment-climate",
+     "type": "official",
+     "title": "QNA (state news agency) - MOJ fee cuts, Ministerial Decision 5/2026, effective 15 Jan 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 8,
+     "url": "https://www.wikiprocedure.com/index.php/Qatar_-_Authenticate_Marriage_Contract_of_Non-Muslims",
+     "type": "secondary",
+     "title": "WikiProcedure - Authenticate marriage contract of non-Muslims (MOJ)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 9,
+     "url": "https://hukoomi.gov.qa/en/categories/legal-affairs-and-justice/apply-for-authenticating-general-power-of-attorney-for-lawsuits",
+     "type": "official",
+     "title": "Hukoomi - General power of attorney for lawsuits (HTTP 403 on fetch; fee text seen only in a search-result excerpt)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Fee-cut decision is official-sourced; the general notarisation fee schedule was not found.",
+   "needs_human_verification": [
+    "General notarisation/authentication fee schedule after Jan 2026",
+    "Whether in-person visits are still needed"
+   ],
+   "changes_vs_catalogue": "Catalogue fee 250 is not supported; documented fees are 100 (special POA for real estate) or 100 per three copies plus 50 per party (marriage)."
+  },
+  {
+   "id": "poa",
+   "official_name": {
+    "en": "Authenticate power of attorney (general / special)",
+    "ar": "توثيق الوكالات (عامة / خاصة)"
+   },
+   "authority": "MOJ",
+   "authority_current_name": {
+    "en": "Ministry of Justice",
+    "ar": "وزارة العدل"
+   },
+   "status": "active",
+   "channel": "Hukoomi / MOJ e-services (SAK) | MOJ authentication department | OSS branches",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "General power of attorney (e.g. for lawsuits)",
+     "amount_qar": 500,
+     "unit": "three copies",
+     "conditions": "Plus 50 per party; extra copy 50 (Hukoomi excerpt)",
+     "source": 9
+    },
+    {
+     "label": "Special power of attorney, e.g. to receive financial entitlements",
+     "amount_qar": 100,
+     "unit": "three copies",
+     "conditions": "Plus 50 per party; extra copy 50 (Hukoomi/MOJ excerpt)",
+     "source": 9
+    },
+    {
+     "label": "Special power of attorney for real estate",
+     "amount_qar": 100,
+     "unit": "per document",
+     "conditions": "After 15 Jan 2026 cut from 300",
+     "source": 6
+    },
+    {
+     "label": "Power of attorney in favour of government bodies",
+     "amount_qar": 0,
+     "unit": "per document",
+     "conditions": "Exempt per the 2026 decision",
+     "source": 6
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Until revoked or the time limit stated in the POA",
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     1,
+     3
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "id",
+     "name_en": "ID card or passport",
+     "name_ar": "بطاقة الهوية أو الجواز",
+     "notes": "",
+     "mandatory": true,
+     "source": 9
+    },
+    {
+     "key": "cr",
+     "name_en": "Commercial registration, establishment card, trade licence (companies)",
+     "name_ar": "السجل التجاري وبطاقة المنشأة والرخصة",
+     "notes": "",
+     "mandatory": false,
+     "source": 9
+    },
+    {
+     "key": "support",
+     "name_en": "Succession certificate / minors' affairs letter / approvals where relevant",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": false,
+     "source": 9
+    }
+   ],
+   "steps": [
+    "Log in to Hukoomi/SAK",
+    "Submit request and documents",
+    "Pay fee",
+    "Attend authentication or collect the electronic POA"
+   ],
+   "conditions_and_exceptions": [
+    "Paper POAs are replaced by electronic ones; MOJ asked holders of POAs issued before 2011 to register them (Peninsula, June 2025)",
+    "Hukoomi lists several distinct POA services (government transactions, company, lease dispute, passport/residence, financial indemnities, customs): confirm which one ProQatar uses"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 6,
+     "url": "https://qna.org.qa/en/News-Area/News/2026-1/15/qatar-cuts-justice-ministry-fees-and-expands-exemptions-to-boost-investment-climate",
+     "type": "official",
+     "title": "QNA (state news agency) - MOJ fee cuts, Ministerial Decision 5/2026, effective 15 Jan 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 9,
+     "url": "https://hukoomi.gov.qa/en/categories/legal-affairs-and-justice/apply-for-authenticating-general-power-of-attorney-for-lawsuits",
+     "type": "official",
+     "title": "Hukoomi - General power of attorney for lawsuits (HTTP 403 on fetch; fee text seen only in a search-result excerpt)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Fees come from Hukoomi/MOJ excerpts seen only through search results (pages blocked), plus an official 2026 fee decision.",
+   "needs_human_verification": [
+    "Fee for the specific POA type used for PRO work (government transactions)",
+    "Per-party fee wording"
+   ],
+   "changes_vs_catalogue": "Catalogue fee 260 is not an official number. Fees depend on POA type: 100 or 500 per three copies plus 50 per party."
+  },
+  {
+   "id": "good-conduct",
+   "official_name": {
+    "en": "Police clearance / good conduct certificate",
+    "ar": "شهادة حسن سيرة وسلوك"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Ministry of Interior (Criminal Evidence and Information)",
+    "ar": "وزارة الداخلية - إدارة الأدلة الجنائية"
+   },
+   "status": "active",
+   "channel": "Metrash app / MOI portal",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Police clearance certificate",
+     "amount_qar": 10,
+     "unit": "per certificate",
+     "conditions": "Secondary sources only; may be stale",
+     "source": 10
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Not stated (receiving bodies often want 3-6 months)",
+   "processing_time": {
+    "official": "Not stated",
+    "typical_days": [
+     3,
+     7
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "qid",
+     "name_en": "Qatar ID (valid residence)",
+     "name_ar": "بطاقة الهوية",
+     "notes": "",
+     "mandatory": true,
+     "source": 10
+    },
+    {
+     "key": "prints",
+     "name_en": "Fingerprints on file with MOI and at least 6 months' stay",
+     "name_ar": "",
+     "notes": "Eligibility condition",
+     "mandatory": true,
+     "source": 10
+    },
+    {
+     "key": "passport",
+     "name_en": "Current and previous passports (non-app routes)",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": false,
+     "source": 10
+    }
+   ],
+   "steps": [
+    "Log in to Metrash or the MOI portal",
+    "General Services - Police Clearance Certificate - Request",
+    "Submit and collect",
+    "Optionally attest at MOFA (100; e-attestation 100 in about a minute)"
+   ],
+   "conditions_and_exceptions": [
+    "The redesigned Metrash replaced the Metrash2 app (Dec 2024; old app off 1 Mar 2025, per a secondary source)"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 2,
+     "url": "https://mofa.gov.qa/en/eservices/faq",
+     "type": "official",
+     "title": "MOFA e-services FAQ (channels, timing, e-attestation)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 10,
+     "url": "https://www.qatarliving.com/en/article/how-get-police-clearance-certificate-qatar",
+     "type": "secondary",
+     "title": "Qatar Living - How to get a police clearance certificate",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 17,
+     "url": "https://www.qatarliving.com/en/article/qatar-government-services-online-changes",
+     "type": "secondary",
+     "title": "Qatar Living - Government services 2026 changes (Metrash)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Fee and process only from secondary sources.",
+   "needs_human_verification": [
+    "Current PCC fee and whether fully online",
+    "Validity and processing time"
+   ],
+   "changes_vs_catalogue": "Catalogue fee 250 is not a government fee; reported fee is 10. App name Metrash2 is outdated."
+  },
+  {
+   "id": "edu-equiv",
+   "official_name": {
+    "en": "Degree and certificate equivalency",
+    "ar": "معادلة الشهادات"
+   },
+   "authority": "MOEHE",
+   "authority_current_name": {
+    "en": "Ministry of Education and Higher Education",
+    "ar": "وزارة التربية والتعليم والتعليم العالي"
+   },
+   "status": "active",
+   "channel": "authority portal (MOEHE public service portal)",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "University degree equivalency",
+     "amount_qar": 300,
+     "unit": "per equivalency",
+     "conditions": "Secondary source dated May 2025",
+     "source": 11
+    },
+    {
+     "label": "School certificate equivalency (private schools in Qatar)",
+     "amount_qar": 0,
+     "unit": "per certificate",
+     "conditions": "Free, online within 24h (news report, 2020)",
+     "source": null
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Stated as permanent (secondary)",
+   "processing_time": {
+    "official": "About 1 week (secondary)",
+    "typical_days": [
+     7,
+     10
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cert",
+     "name_en": "Graduation certificate and transcripts",
+     "name_ar": "",
+     "notes": "Degree must come from an accredited university",
+     "mandatory": true,
+     "source": 11
+    },
+    {
+     "key": "id",
+     "name_en": "ID and passport copies",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 11
+    }
+   ],
+   "steps": [
+    "Register on the portal",
+    "Select equivalency",
+    "Upload documents",
+    "Pay by card",
+    "Notified by SMS/email"
+   ],
+   "conditions_and_exceptions": [
+    "Attested certificates are normally needed first",
+    "MOEHE is tightening action on unaccredited degrees (Peninsula, Sep 2026, seen via search list only)"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 11,
+     "url": "https://www.wikiprocedure.com/index.php/Qatar_-_University_Certificate_Equivalency_Request",
+     "type": "secondary",
+     "title": "WikiProcedure - University certificate equivalency request (page dated May 2025)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Fee only from a secondary wiki; the MOEHE page was not opened.",
+   "needs_human_verification": [
+    "Current fee and MOEHE portal URL",
+    "Processing time"
+   ],
+   "changes_vs_catalogue": "Catalogue 600 is double the reported 300; duration 10-30 days is longer than the reported week."
+  },
+  {
+   "id": "marriage",
+   "official_name": {
+    "en": "Marriage contract registration and attestation",
+    "ar": "عقد الزواج - تسجيل وتصديق"
+   },
+   "authority": "MOJ",
+   "authority_current_name": {
+    "en": "Supreme Judiciary Council / Ministry of Justice; MOFA for attestation",
+    "ar": "المجلس الأعلى للقضاء / وزارة العدل / وزارة الخارجية"
+   },
+   "status": "unclear",
+   "channel": "SJC family services / Hukoomi; MOFA e-services for attestation",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "MOFA attestation of marriage certificate",
+     "amount_qar": 100,
+     "unit": "per document",
+     "conditions": "",
+     "source": 1
+    },
+    {
+     "label": "Marriage contract authentication (non-Muslim, MOJ)",
+     "amount_qar": 100,
+     "unit": "three copies",
+     "conditions": "Plus 50 per party; secondary",
+     "source": 8
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Translation into Arabic",
+     "amount_qar": null,
+     "notes": "Needed for foreign certificates",
+     "source": 16
+    }
+   ],
+   "validity": "Permanent",
+   "processing_time": {
+    "official": "Not stated",
+    "typical_days": [
+     2,
+     6
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cert",
+     "name_en": "Marriage certificate/contract",
+     "name_ar": "عقد الزواج",
+     "notes": "Foreign: must carry the foreign-ministry and Qatari-mission chain",
+     "mandatory": true,
+     "source": 2
+    }
+   ],
+   "steps": [
+    "Muslim contracts via family services; non-Muslim: church-issued then MOJ authentication; then MOFA attestation if needed"
+   ],
+   "conditions_and_exceptions": [
+    "Only Christian ceremonies by recognised clergy are possible for non-Muslims (secondary)"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://mofa.gov.qa/en/consular-services/legalization",
+     "type": "official",
+     "title": "MOFA - Legalization services (fee schedule)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 8,
+     "url": "https://www.wikiprocedure.com/index.php/Qatar_-_Authenticate_Marriage_Contract_of_Non-Muslims",
+     "type": "secondary",
+     "title": "WikiProcedure - Authenticate marriage contract of non-Muslims (MOJ)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 16,
+     "url": "https://www.qatarliving.com/en/article/marriage-procedures-qatar-official-information",
+     "type": "secondary",
+     "title": "Qatar Living - Marriage procedures in Qatar",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Authority split unclear; fees from official MOFA and secondary sources.",
+   "needs_human_verification": [
+    "Which body registers marriages now, and the fee"
+   ],
+   "changes_vs_catalogue": "Catalogue lists MOJ; the process spans SJC/MOJ and MOFA. Fee 300 not supported."
+  },
+  {
+   "id": "birth",
+   "official_name": {
+    "en": "Birth certificate (newborn registration)",
+    "ar": "شهادة الميلاد"
+   },
+   "authority": "MOPH",
+   "authority_current_name": {
+    "en": "Ministry of Public Health",
+    "ar": "وزارة الصحة العامة"
+   },
+   "status": "active",
+   "channel": "MOPH online / hospital birth registration offices / Qatar Post delivery",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Birth certificate",
+     "amount_qar": 20,
+     "unit": "per certificate",
+     "conditions": "Secondary source, search excerpt only",
+     "source": 12
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Permanent",
+   "processing_time": {
+    "official": "Same day (secondary)",
+    "typical_days": [
+     1,
+     2
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "passports",
+     "name_en": "Parents' passports (non-Qatari)",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 12
+    }
+   ],
+   "steps": [
+    "Apply online or at the hospital registration office",
+    "Pay",
+    "Collect or delivery"
+   ],
+   "conditions_and_exceptions": [
+    "Attestation for use abroad: MOFA 100"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://mofa.gov.qa/en/consular-services/legalization",
+     "type": "official",
+     "title": "MOFA - Legalization services (fee schedule)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 12,
+     "url": "https://www.qatarliving.com/en/article/how-birth-certificate-new-born-qatar-everything-you-need-know",
+     "type": "secondary",
+     "title": "Qatar Living - Birth certificate for a newborn (seen only via search excerpt)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Secondary only.",
+   "needs_human_verification": [
+    "MOPH fee and documents"
+   ],
+   "changes_vs_catalogue": "Catalogue fee 250 and 2-6 days are not supported (reported 20, same day)."
+  },
+  {
+   "id": "salary-cert",
+   "official_name": {
+    "en": "Salary and employment certificate",
+    "ar": "شهادة راتب وتعريف بالعمل"
+   },
+   "authority": "PRO",
+   "authority_current_name": {
+    "en": "Issued by the employer (no government fee)",
+    "ar": "جهة العمل"
+   },
+   "status": "active",
+   "channel": "other (employer letter)",
+   "applicant": "employer",
+   "government_fees": [],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": "Not applicable",
+    "typical_days": [
+     1,
+     2
+    ]
+   },
+   "required_documents": [],
+   "steps": [
+    "Employer issues the letter on letterhead; some banks/embassies require chamber or MOFA attestation"
+   ],
+   "conditions_and_exceptions": [
+    "No government fee found"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [],
+   "confidence": "unverified",
+   "confidence_reason": "No official source; the service is private.",
+   "needs_human_verification": [
+    "Whether any authority issues a salary certificate"
+   ],
+   "changes_vs_catalogue": "No government fee. Authority PRO is appropriate."
+  }
+ ],
+ "missing_services": [],
+ "catalogue_corrections": [
+  "Catalogue fees are not official: MOFA 100 per document, Chamber 50, PCC 10 (secondary), degree equivalency 300 (secondary).",
+  "Metrash2 is now the redesigned Metrash app (secondary source).",
+  "Qatar joined the HCCH on 17 Sep 2026; no Apostille Convention accession was found."
+ ]
+}

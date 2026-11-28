@@ -1,0 +1,19 @@
+{
+  "inbox": {
+    "updates": {
+      "dismiss": "تجاهل",
+      "restore": "استعادة",
+      "dismissFor": "تجاهل {title}",
+      "restoreFor": "استعادة {title}",
+      "dismissFailed": "تعذّر تحديث هذا الإشعار",
+      "dismissedMsg": "تم التجاهل: {title}. لن يظهر بعد الآن في الموجز.",
+      "restoredMsg": "تمت الاستعادة: {title}.",
+      "undo": "تراجع",
+      "view": "عرض",
+      "viewActive": "النشطة",
+      "viewDismissed": "المتجاهلة",
+      "dismissedEmptyTitle": "لا شيء متجاهل",
+      "dismissedEmptyText": "تظهر هنا التحديثات التي تتجاهلها ليمكنك استعادتها."
+    }
+  }
+}

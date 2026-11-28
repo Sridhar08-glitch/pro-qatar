@@ -1,0 +1,2967 @@
+{
+ "authorities": {
+  "MOCI": {
+   "en": "Ministry of Commerce and Industry",
+   "ar": "وزارة التجارة والصناعة"
+  },
+  "MOL": {
+   "en": "Ministry of Labour",
+   "ar": "وزارة العمل"
+  },
+  "MOI": {
+   "en": "Ministry of Interior",
+   "ar": "وزارة الداخلية"
+  },
+  "MOPH": {
+   "en": "Ministry of Public Health",
+   "ar": "وزارة الصحة العامة"
+  },
+  "MOFA": {
+   "en": "Ministry of Foreign Affairs",
+   "ar": "وزارة الخارجية"
+  },
+  "GTA": {
+   "en": "General Tax Authority",
+   "ar": "الهيئة العامة للضرائب"
+  },
+  "MOM": {
+   "en": "Ministry of Municipality",
+   "ar": "وزارة البلدية"
+  },
+  "QFC": {
+   "en": "Qatar Financial Centre",
+   "ar": "مركز قطر للمال"
+  },
+  "QCC": {
+   "en": "Qatar Chamber",
+   "ar": "غرفة قطر"
+  },
+  "MOJ": {
+   "en": "Ministry of Justice",
+   "ar": "وزارة العدل"
+  },
+  "MECC": {
+   "en": "Ministry of Environment and Climate Change",
+   "ar": "وزارة البيئة والتغير المناخي"
+  },
+  "MOEHE": {
+   "en": "Ministry of Education and Higher Education",
+   "ar": "وزارة التعليم والتعليم العالي"
+  },
+  "GAC": {
+   "en": "General Authority of Customs",
+   "ar": "الهيئة العامة للجمارك"
+  },
+  "CD": {
+   "en": "Civil Defence",
+   "ar": "الدفاع المدني"
+  },
+  "KM": {
+   "en": "Kahramaa",
+   "ar": "كهرماء"
+  },
+  "GRSIA": {
+   "en": "General Retirement and Social Insurance Authority",
+   "ar": "الهيئة العامة للتقاعد والتأمينات الاجتماعية"
+  },
+  "QFZ": {
+   "en": "Qatar Free Zones Authority",
+   "ar": "هيئة المناطق الحرة في قطر"
+  },
+  "PRO": {
+   "en": "ProQatar service desk",
+   "ar": "مكتب خدمات برو قطر"
+  }
+ },
+ "categories": [
+  {
+   "id": "company",
+   "icon": "building",
+   "en": "Company formation and commercial registration",
+   "ar": "تأسيس الشركات والسجل التجاري"
+  },
+  {
+   "id": "licences",
+   "icon": "stamp",
+   "en": "Licences, permits and approvals",
+   "ar": "التراخيص والتصاريح والموافقات"
+  },
+  {
+   "id": "tax",
+   "icon": "receipt",
+   "en": "Tax, finance and social insurance",
+   "ar": "الضرائب والمالية والتأمينات"
+  },
+  {
+   "id": "labour",
+   "icon": "briefcase",
+   "en": "Labour and employment",
+   "ar": "العمل والتوظيف"
+  },
+  {
+   "id": "residence",
+   "icon": "id",
+   "en": "Residence and visas",
+   "ar": "الإقامة والتأشيرات"
+  },
+  {
+   "id": "health",
+   "icon": "heart",
+   "en": "Health cards and medical",
+   "ar": "البطاقة الصحية والفحوص الطبية"
+  },
+  {
+   "id": "documents",
+   "icon": "file",
+   "en": "Documents, attestation and legal",
+   "ar": "المستندات والتصديق والشؤون القانونية"
+  },
+  {
+   "id": "vehicles",
+   "icon": "car",
+   "en": "Driving licences and vehicles",
+   "ar": "رخص القيادة والمركبات"
+  },
+  {
+   "id": "property",
+   "icon": "home",
+   "en": "Property and utilities",
+   "ar": "العقارات والخدمات"
+  },
+  {
+   "id": "support",
+   "icon": "shield",
+   "en": "Ongoing PRO support and compliance",
+   "ar": "الدعم المستمر والامتثال"
+  }
+ ],
+ "docs": {
+  "passport": {
+   "en": "Passport copy (valid 6+ months)",
+   "ar": "نسخة جواز السفر (سارية 6 أشهر فأكثر)"
+  },
+  "qid": {
+   "en": "QID copy (front and back)",
+   "ar": "نسخة بطاقة الهوية (وجهان)"
+  },
+  "photo": {
+   "en": "Passport-size photo, white background",
+   "ar": "صورة شخصية بخلفية بيضاء"
+  },
+  "form": {
+   "en": "Signed application form",
+   "ar": "نموذج الطلب موقّعاً"
+  },
+  "cr": {
+   "en": "Commercial registration and licence",
+   "ar": "السجل التجاري والرخصة"
+  },
+  "est": {
+   "en": "Establishment card",
+   "ar": "بطاقة المنشأة"
+  },
+  "signatory": {
+   "en": "Authorised signatory QID and authorisation",
+   "ar": "هوية المفوّض بالتوقيع والتفويض"
+  },
+  "lease": {
+   "en": "Lease contract (registered)",
+   "ar": "عقد الإيجار (موثّق)"
+  },
+  "poa": {
+   "en": "Power of attorney to ProQatar",
+   "ar": "وكالة لصالح برو قطر"
+  },
+  "contract": {
+   "en": "Signed employment contract",
+   "ar": "عقد العمل موقّعاً"
+  },
+  "offer": {
+   "en": "Offer letter and job description",
+   "ar": "عرض العمل والوصف الوظيفي"
+  },
+  "cert": {
+   "en": "Educational / professional certificates (attested)",
+   "ar": "الشهادات العلمية والمهنية (مصدّقة)"
+  },
+  "medical": {
+   "en": "Medical fitness result",
+   "ar": "نتيجة الفحص الطبي"
+  },
+  "entry": {
+   "en": "Entry stamp / visa copy",
+   "ar": "ختم الدخول / نسخة التأشيرة"
+  },
+  "nameopts": {
+   "en": "Three trade name options",
+   "ar": "ثلاثة خيارات للاسم التجاري"
+  },
+  "activity": {
+   "en": "Business activity details",
+   "ar": "تفاصيل النشاط التجاري"
+  },
+  "owner": {
+   "en": "Owners' passports and QIDs",
+   "ar": "جوازات وهويات الملاك"
+  },
+  "moa": {
+   "en": "Memorandum and articles of association",
+   "ar": "عقد التأسيس والنظام الأساسي"
+  },
+  "floor": {
+   "en": "Floor plan and site photos",
+   "ar": "مخطط الموقع وصور المكان"
+  },
+  "insurance": {
+   "en": "Insurance certificate",
+   "ar": "شهادة التأمين"
+  },
+  "istimara": {
+   "en": "Vehicle registration (Istimara)",
+   "ar": "استمارة المركبة"
+  },
+  "inspection": {
+   "en": "Vehicle inspection certificate",
+   "ar": "شهادة فحص المركبة"
+  },
+  "eye": {
+   "en": "Eye test certificate",
+   "ar": "شهادة فحص النظر"
+  },
+  "licence": {
+   "en": "Existing driving licence",
+   "ar": "رخصة القيادة الحالية"
+  },
+  "marriage": {
+   "en": "Marriage certificate (attested)",
+   "ar": "عقد الزواج (مصدّق)"
+  },
+  "birth": {
+   "en": "Birth certificate (attested)",
+   "ar": "شهادة الميلاد (مصدّقة)"
+  },
+  "salary": {
+   "en": "Sponsor salary certificate",
+   "ar": "شهادة راتب الكفيل"
+  },
+  "original": {
+   "en": "Original document",
+   "ar": "المستند الأصلي"
+  },
+  "payroll": {
+   "en": "Payroll sheet and bank details",
+   "ar": "كشف الرواتب وبيانات البنك"
+  },
+  "fin": {
+   "en": "Financial statements",
+   "ar": "القوائم المالية"
+  },
+  "invite": {
+   "en": "Invitation letter",
+   "ar": "خطاب الدعوة"
+  },
+  "noc": {
+   "en": "No-objection letter from current employer",
+   "ar": "خطاب عدم ممانعة من صاحب العمل الحالي"
+  },
+  "settle": {
+   "en": "Final settlement calculation",
+   "ar": "احتساب مستحقات نهاية الخدمة"
+  },
+  "bank": {
+   "en": "Bank reference letter",
+   "ar": "خطاب مرجع من البنك"
+  },
+  "police": {
+   "en": "Fingerprints / police form",
+   "ar": "نموذج البصمات / الشرطة"
+  },
+  "plan": {
+   "en": "Business plan",
+   "ar": "خطة العمل"
+  },
+  "parents": {
+   "en": "Parents' passports and proof of relation",
+   "ar": "جوازات الوالدين وإثبات القرابة"
+  },
+  "utility": {
+   "en": "Property ownership or lease proof",
+   "ar": "إثبات الملكية أو الإيجار"
+  }
+ },
+ "flows": {
+  "company": [
+   {
+    "id": 1,
+    "en": "Request received",
+    "ar": "تم استلام الطلب"
+   },
+   {
+    "id": 2,
+    "en": "Documents and name check",
+    "ar": "مراجعة المستندات والاسم"
+   },
+   {
+    "id": 3,
+    "en": "Submitted to the ministry portal",
+    "ar": "تم التقديم على بوابة الوزارة"
+   },
+   {
+    "id": 4,
+    "en": "Ministry review and payment",
+    "ar": "مراجعة الوزارة والسداد"
+   },
+   {
+    "id": 5,
+    "en": "Certificate issued",
+    "ar": "صدور الشهادة"
+   },
+   {
+    "id": 6,
+    "en": "Delivered and closed",
+    "ar": "تم التسليم"
+   }
+  ],
+  "labour": [
+   {
+    "id": 1,
+    "en": "Request received",
+    "ar": "تم استلام الطلب"
+   },
+   {
+    "id": 2,
+    "en": "Contract and documents check",
+    "ar": "مراجعة العقد والمستندات"
+   },
+   {
+    "id": 3,
+    "en": "Submitted to Ministry of Labour",
+    "ar": "تم التقديم لوزارة العمل"
+   },
+   {
+    "id": 4,
+    "en": "Labour approval",
+    "ar": "موافقة وزارة العمل"
+   },
+   {
+    "id": 5,
+    "en": "Permit / visa issued",
+    "ar": "صدور التصريح / التأشيرة"
+   },
+   {
+    "id": 6,
+    "en": "Delivered and closed",
+    "ar": "تم التسليم"
+   }
+  ],
+  "residence": [
+   {
+    "id": 1,
+    "en": "Request received",
+    "ar": "تم استلام الطلب"
+   },
+   {
+    "id": 2,
+    "en": "Passport and medical check",
+    "ar": "مراجعة الجواز والفحص الطبي"
+   },
+   {
+    "id": 3,
+    "en": "Submitted to Interior",
+    "ar": "تم التقديم لوزارة الداخلية"
+   },
+   {
+    "id": 4,
+    "en": "Biometrics and approval",
+    "ar": "البصمة والموافقة"
+   },
+   {
+    "id": 5,
+    "en": "QID printed and ready",
+    "ar": "طباعة الهوية وجاهزيتها"
+   },
+   {
+    "id": 6,
+    "en": "Delivered and closed",
+    "ar": "تم التسليم"
+   }
+  ],
+  "health": [
+   {
+    "id": 1,
+    "en": "Request received",
+    "ar": "تم استلام الطلب"
+   },
+   {
+    "id": 2,
+    "en": "QID and photo check",
+    "ar": "مراجعة الهوية والصورة"
+   },
+   {
+    "id": 3,
+    "en": "Submitted to health authority",
+    "ar": "تم التقديم لجهة الصحة"
+   },
+   {
+    "id": 4,
+    "en": "Authority processing",
+    "ar": "قيد المعالجة"
+   },
+   {
+    "id": 5,
+    "en": "Card ready",
+    "ar": "البطاقة جاهزة"
+   },
+   {
+    "id": 6,
+    "en": "Delivered and closed",
+    "ar": "تم التسليم"
+   }
+  ],
+  "documents": [
+   {
+    "id": 1,
+    "en": "Request received",
+    "ar": "تم استلام الطلب"
+   },
+   {
+    "id": 2,
+    "en": "Documents check",
+    "ar": "مراجعة المستندات"
+   },
+   {
+    "id": 3,
+    "en": "Submitted to the authority",
+    "ar": "تم التقديم للجهة"
+   },
+   {
+    "id": 4,
+    "en": "In process at the authority",
+    "ar": "قيد المعالجة"
+   },
+   {
+    "id": 5,
+    "en": "Approved and ready",
+    "ar": "جاهز ومعتمد"
+   },
+   {
+    "id": 6,
+    "en": "Delivered and closed",
+    "ar": "تم التسليم"
+   }
+  ]
+ },
+ "services": [
+  {
+   "id": "trade-name",
+   "cat": "company",
+   "auth": "MOCI",
+   "days": [
+    1,
+    2
+   ],
+   "fee": 250,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Trade name reservation",
+   "ar": "حجز الاسم التجاري",
+   "docs": [
+    "owner",
+    "nameopts"
+   ]
+  },
+  {
+   "id": "cr-llc",
+   "cat": "company",
+   "auth": "MOCI",
+   "days": [
+    4,
+    10
+   ],
+   "fee": 1800,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": true,
+   "en": "New LLC (W.L.L.) commercial registration",
+   "ar": "سجل تجاري لشركة ذات مسؤولية محدودة",
+   "docs": [
+    "owner",
+    "moa",
+    "lease",
+    "activity",
+    "poa"
+   ]
+  },
+  {
+   "id": "cr-sole",
+   "cat": "company",
+   "auth": "MOCI",
+   "days": [
+    3,
+    7
+   ],
+   "fee": 1200,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Sole proprietorship commercial registration",
+   "ar": "سجل تجاري لمؤسسة فردية",
+   "docs": [
+    "owner",
+    "lease",
+    "activity"
+   ]
+  },
+  {
+   "id": "cr-branch",
+   "cat": "company",
+   "auth": "MOCI",
+   "days": [
+    7,
+    21
+   ],
+   "fee": 3200,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Foreign company branch registration",
+   "ar": "تسجيل فرع شركة أجنبية",
+   "docs": [
+    "moa",
+    "owner",
+    "lease",
+    "poa"
+   ]
+  },
+  {
+   "id": "cr-partner",
+   "cat": "company",
+   "auth": "MOCI",
+   "days": [
+    3,
+    8
+   ],
+   "fee": 900,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Partner / shareholder change",
+   "ar": "تغيير الشركاء / المساهمين",
+   "docs": [
+    "moa",
+    "owner",
+    "poa"
+   ]
+  },
+  {
+   "id": "cr-activity",
+   "cat": "company",
+   "auth": "MOCI",
+   "days": [
+    2,
+    6
+   ],
+   "fee": 650,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Add or change business activity",
+   "ar": "إضافة أو تعديل النشاط التجاري",
+   "docs": [
+    "cr",
+    "activity"
+   ]
+  },
+  {
+   "id": "cr-capital",
+   "cat": "company",
+   "auth": "MOCI",
+   "days": [
+    3,
+    8
+   ],
+   "fee": 800,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Capital increase or decrease",
+   "ar": "زيادة أو تخفيض رأس المال",
+   "docs": [
+    "cr",
+    "moa",
+    "bank"
+   ]
+  },
+  {
+   "id": "cr-address",
+   "cat": "company",
+   "auth": "MOCI",
+   "days": [
+    2,
+    5
+   ],
+   "fee": 550,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Change registered address",
+   "ar": "تغيير العنوان المسجّل",
+   "docs": [
+    "cr",
+    "lease"
+   ]
+  },
+  {
+   "id": "cr-name",
+   "cat": "company",
+   "auth": "MOCI",
+   "days": [
+    3,
+    7
+   ],
+   "fee": 700,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Change trade name",
+   "ar": "تغيير الاسم التجاري",
+   "docs": [
+    "cr",
+    "nameopts"
+   ]
+  },
+  {
+   "id": "cr-manager",
+   "cat": "company",
+   "auth": "MOCI",
+   "days": [
+    2,
+    5
+   ],
+   "fee": 600,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Change manager / authorised signatory",
+   "ar": "تغيير المدير / المفوّض بالتوقيع",
+   "docs": [
+    "cr",
+    "signatory",
+    "poa"
+   ]
+  },
+  {
+   "id": "cr-renew",
+   "cat": "company",
+   "auth": "MOCI",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 450,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": true,
+   "en": "Commercial registration (CR) renewal",
+   "ar": "تجديد السجل التجاري",
+   "docs": [
+    "cr",
+    "lease"
+   ]
+  },
+  {
+   "id": "cr-extract",
+   "cat": "company",
+   "auth": "MOCI",
+   "days": [
+    1,
+    1
+   ],
+   "fee": 120,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "CR extract and certificates",
+   "ar": "مستخرج السجل التجاري وشهاداته",
+   "docs": [
+    "cr",
+    "signatory"
+   ]
+  },
+  {
+   "id": "moa",
+   "cat": "company",
+   "auth": "MOJ",
+   "days": [
+    2,
+    5
+   ],
+   "fee": 1100,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Articles of association drafting and notarisation",
+   "ar": "صياغة وتوثيق عقد التأسيس",
+   "docs": [
+    "owner",
+    "activity"
+   ]
+  },
+  {
+   "id": "qfc-setup",
+   "cat": "company",
+   "auth": "QFC",
+   "days": [
+    10,
+    30
+   ],
+   "fee": 4500,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "QFC company set-up support",
+   "ar": "دعم تأسيس شركة في مركز قطر للمال",
+   "docs": [
+    "owner",
+    "plan",
+    "moa"
+   ]
+  },
+  {
+   "id": "qfz-setup",
+   "cat": "company",
+   "auth": "QFZ",
+   "days": [
+    10,
+    30
+   ],
+   "fee": 4200,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Qatar Free Zones company set-up support",
+   "ar": "دعم تأسيس شركة في المناطق الحرة",
+   "docs": [
+    "owner",
+    "plan",
+    "moa"
+   ]
+  },
+  {
+   "id": "liquidation",
+   "cat": "company",
+   "auth": "MOCI",
+   "days": [
+    14,
+    45
+   ],
+   "fee": 3500,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Company liquidation and CR cancellation",
+   "ar": "تصفية الشركة وإلغاء السجل التجاري",
+   "docs": [
+    "cr",
+    "moa",
+    "fin",
+    "poa"
+   ]
+  },
+  {
+   "id": "cl-new",
+   "cat": "licences",
+   "auth": "MOCI",
+   "days": [
+    2,
+    6
+   ],
+   "fee": 900,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": true,
+   "en": "Commercial licence issue",
+   "ar": "إصدار الرخصة التجارية",
+   "docs": [
+    "cr",
+    "lease",
+    "est"
+   ]
+  },
+  {
+   "id": "cl-renew",
+   "cat": "licences",
+   "auth": "MOCI",
+   "days": [
+    2,
+    5
+   ],
+   "fee": 450,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": true,
+   "en": "Commercial licence renewal",
+   "ar": "تجديد الرخصة التجارية",
+   "docs": [
+    "cr",
+    "lease",
+    "est"
+   ]
+  },
+  {
+   "id": "cl-amend",
+   "cat": "licences",
+   "auth": "MOCI",
+   "days": [
+    2,
+    6
+   ],
+   "fee": 600,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Licence amendment (activity, address)",
+   "ar": "تعديل الرخصة التجارية",
+   "docs": [
+    "cr",
+    "activity",
+    "lease"
+   ]
+  },
+  {
+   "id": "est-new",
+   "cat": "licences",
+   "auth": "MOI",
+   "days": [
+    2,
+    5
+   ],
+   "fee": 450,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": true,
+   "en": "Establishment card issue",
+   "ar": "إصدار بطاقة المنشأة",
+   "docs": [
+    "cr",
+    "signatory"
+   ]
+  },
+  {
+   "id": "est-renew",
+   "cat": "licences",
+   "auth": "MOI",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 350,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": true,
+   "en": "Establishment card renewal",
+   "ar": "تجديد بطاقة المنشأة",
+   "docs": [
+    "cr",
+    "signatory"
+   ]
+  },
+  {
+   "id": "chamber-new",
+   "cat": "licences",
+   "auth": "QCC",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 320,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Qatar Chamber membership",
+   "ar": "عضوية غرفة قطر",
+   "docs": [
+    "cr"
+   ]
+  },
+  {
+   "id": "chamber-renew",
+   "cat": "licences",
+   "auth": "QCC",
+   "days": [
+    1,
+    2
+   ],
+   "fee": 250,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": true,
+   "en": "Qatar Chamber renewal",
+   "ar": "تجديد عضوية غرفة قطر",
+   "docs": [
+    "cr"
+   ]
+  },
+  {
+   "id": "municipal",
+   "cat": "licences",
+   "auth": "MOM",
+   "days": [
+    5,
+    14
+   ],
+   "fee": 950,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Municipal licence for premises",
+   "ar": "ترخيص البلدية للموقع",
+   "docs": [
+    "lease",
+    "floor",
+    "activity"
+   ]
+  },
+  {
+   "id": "civil-defence",
+   "cat": "licences",
+   "auth": "CD",
+   "days": [
+    5,
+    14
+   ],
+   "fee": 850,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Civil defence approval",
+   "ar": "موافقة الدفاع المدني",
+   "docs": [
+    "floor",
+    "lease"
+   ]
+  },
+  {
+   "id": "signboard",
+   "cat": "licences",
+   "auth": "MOM",
+   "days": [
+    4,
+    10
+   ],
+   "fee": 600,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Signboard permit",
+   "ar": "تصريح لوحة المحل",
+   "docs": [
+    "cr",
+    "floor"
+   ]
+  },
+  {
+   "id": "food-licence",
+   "cat": "licences",
+   "auth": "MOPH",
+   "days": [
+    7,
+    21
+   ],
+   "fee": 1200,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Food activity licence and inspection",
+   "ar": "ترخيص الأنشطة الغذائية والتفتيش",
+   "docs": [
+    "cr",
+    "floor",
+    "activity"
+   ]
+  },
+  {
+   "id": "health-facility",
+   "cat": "licences",
+   "auth": "MOPH",
+   "days": [
+    14,
+    60
+   ],
+   "fee": 3800,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Healthcare facility licence",
+   "ar": "ترخيص منشأة صحية",
+   "docs": [
+    "cr",
+    "floor",
+    "plan"
+   ]
+  },
+  {
+   "id": "import-export",
+   "cat": "licences",
+   "auth": "GAC",
+   "days": [
+    3,
+    8
+   ],
+   "fee": 700,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Importer / exporter customs registration",
+   "ar": "تسجيل مستورد / مصدّر في الجمارك",
+   "docs": [
+    "cr",
+    "signatory"
+   ]
+  },
+  {
+   "id": "agency",
+   "cat": "licences",
+   "auth": "MOCI",
+   "days": [
+    7,
+    20
+   ],
+   "fee": 1500,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Commercial agency registration",
+   "ar": "تسجيل وكالة تجارية",
+   "docs": [
+    "cr",
+    "moa",
+    "poa"
+   ]
+  },
+  {
+   "id": "industrial",
+   "cat": "licences",
+   "auth": "MOCI",
+   "days": [
+    10,
+    30
+   ],
+   "fee": 2600,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Industrial licence",
+   "ar": "ترخيص صناعي",
+   "docs": [
+    "cr",
+    "plan",
+    "floor"
+   ]
+  },
+  {
+   "id": "env-permit",
+   "cat": "licences",
+   "auth": "MECC",
+   "days": [
+    10,
+    30
+   ],
+   "fee": 2200,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Environmental permit",
+   "ar": "تصريح بيئي",
+   "docs": [
+    "cr",
+    "floor",
+    "activity"
+   ]
+  },
+  {
+   "id": "tax-reg",
+   "cat": "tax",
+   "auth": "GTA",
+   "days": [
+    3,
+    6
+   ],
+   "fee": 650,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": true,
+   "en": "Tax registration and tax card",
+   "ar": "التسجيل الضريبي والبطاقة الضريبية",
+   "docs": [
+    "cr",
+    "est",
+    "fin"
+   ]
+  },
+  {
+   "id": "tax-return",
+   "cat": "tax",
+   "auth": "GTA",
+   "days": [
+    3,
+    10
+   ],
+   "fee": 1600,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": true,
+   "en": "Annual tax return filing",
+   "ar": "تقديم الإقرار الضريبي السنوي",
+   "docs": [
+    "fin",
+    "cr"
+   ]
+  },
+  {
+   "id": "wht",
+   "cat": "tax",
+   "auth": "GTA",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 350,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Withholding tax filing",
+   "ar": "تقديم إقرار الضريبة المقتطعة",
+   "docs": [
+    "fin"
+   ]
+  },
+  {
+   "id": "audit",
+   "cat": "tax",
+   "auth": "PRO",
+   "days": [
+    10,
+    30
+   ],
+   "fee": 3500,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Audited financial statements (partner auditor)",
+   "ar": "القوائم المالية المدققة (مدقق شريك)",
+   "docs": [
+    "fin",
+    "bank"
+   ]
+  },
+  {
+   "id": "grsia",
+   "cat": "tax",
+   "auth": "GRSIA",
+   "days": [
+    2,
+    5
+   ],
+   "fee": 400,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Social insurance registration for Qatari staff",
+   "ar": "تسجيل الموظفين القطريين في التأمينات",
+   "docs": [
+    "cr",
+    "contract"
+   ]
+  },
+  {
+   "id": "bank-intro",
+   "cat": "tax",
+   "auth": "PRO",
+   "days": [
+    3,
+    7
+   ],
+   "fee": 500,
+   "flow": "company",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Bank account opening support",
+   "ar": "دعم فتح حساب بنكي",
+   "docs": [
+    "cr",
+    "owner",
+    "moa"
+   ]
+  },
+  {
+   "id": "mol-file",
+   "cat": "labour",
+   "auth": "MOL",
+   "days": [
+    2,
+    5
+   ],
+   "fee": 450,
+   "flow": "labour",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Register establishment with the Ministry of Labour",
+   "ar": "تسجيل المنشأة في وزارة العمل",
+   "docs": [
+    "cr",
+    "est",
+    "signatory"
+   ]
+  },
+  {
+   "id": "recruit",
+   "cat": "labour",
+   "auth": "MOL",
+   "days": [
+    5,
+    14
+   ],
+   "fee": 700,
+   "flow": "labour",
+   "co": 1,
+   "pe": 0,
+   "popular": true,
+   "en": "Recruitment approval / work visa quota",
+   "ar": "موافقة الاستقدام / حصة التأشيرات",
+   "docs": [
+    "cr",
+    "est",
+    "offer"
+   ]
+  },
+  {
+   "id": "work-visa",
+   "cat": "labour",
+   "auth": "MOL",
+   "days": [
+    7,
+    21
+   ],
+   "fee": 650,
+   "flow": "labour",
+   "co": 1,
+   "pe": 0,
+   "popular": true,
+   "en": "New employee work visa",
+   "ar": "تأشيرة عمل لموظف جديد",
+   "docs": [
+    "contract",
+    "passport",
+    "photo",
+    "est"
+   ]
+  },
+  {
+   "id": "contract-auth",
+   "cat": "labour",
+   "auth": "MOL",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 150,
+   "flow": "labour",
+   "co": 1,
+   "pe": 0,
+   "popular": true,
+   "en": "Employment contract authentication",
+   "ar": "توثيق عقد العمل",
+   "docs": [
+    "contract",
+    "qid"
+   ]
+  },
+  {
+   "id": "contract-amend",
+   "cat": "labour",
+   "auth": "MOL",
+   "days": [
+    1,
+    4
+   ],
+   "fee": 200,
+   "flow": "labour",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Contract amendment",
+   "ar": "تعديل عقد العمل",
+   "docs": [
+    "contract",
+    "qid"
+   ]
+  },
+  {
+   "id": "transfer",
+   "cat": "labour",
+   "auth": "MOL",
+   "days": [
+    5,
+    12
+   ],
+   "fee": 500,
+   "flow": "labour",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Change of employer (transfer)",
+   "ar": "نقل العامل / تغيير صاحب العمل",
+   "docs": [
+    "contract",
+    "qid",
+    "est",
+    "noc"
+   ]
+  },
+  {
+   "id": "noc",
+   "cat": "labour",
+   "auth": "MOL",
+   "days": [
+    1,
+    4
+   ],
+   "fee": 250,
+   "flow": "labour",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "No-objection certificate",
+   "ar": "شهادة عدم ممانعة",
+   "docs": [
+    "contract",
+    "qid"
+   ]
+  },
+  {
+   "id": "wps",
+   "cat": "labour",
+   "auth": "MOL",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 300,
+   "flow": "labour",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Wage Protection System set-up and monthly file",
+   "ar": "إعداد نظام حماية الأجور والملف الشهري",
+   "docs": [
+    "payroll",
+    "bank"
+   ]
+  },
+  {
+   "id": "cancel-wp",
+   "cat": "labour",
+   "auth": "MOL",
+   "days": [
+    2,
+    6
+   ],
+   "fee": 300,
+   "flow": "labour",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Work permit cancellation",
+   "ar": "إلغاء تصريح العمل",
+   "docs": [
+    "qid",
+    "contract"
+   ]
+  },
+  {
+   "id": "eosb",
+   "cat": "labour",
+   "auth": "MOL",
+   "days": [
+    2,
+    7
+   ],
+   "fee": 350,
+   "flow": "labour",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "End-of-service settlement paperwork",
+   "ar": "إجراءات مستحقات نهاية الخدمة",
+   "docs": [
+    "settle",
+    "contract"
+   ]
+  },
+  {
+   "id": "labour-case",
+   "cat": "labour",
+   "auth": "MOL",
+   "days": [
+    3,
+    20
+   ],
+   "fee": 800,
+   "flow": "labour",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Labour dispute / complaint support",
+   "ar": "دعم الشكاوى والنزاعات العمالية",
+   "docs": [
+    "contract",
+    "qid"
+   ]
+  },
+  {
+   "id": "domestic",
+   "cat": "labour",
+   "auth": "MOL",
+   "days": [
+    10,
+    30
+   ],
+   "fee": 900,
+   "flow": "labour",
+   "co": 0,
+   "pe": 1,
+   "popular": false,
+   "en": "Domestic worker recruitment and contract",
+   "ar": "استقدام عاملة منزلية وعقد العمل",
+   "docs": [
+    "qid",
+    "salary",
+    "form"
+   ]
+  },
+  {
+   "id": "absconding",
+   "cat": "labour",
+   "auth": "MOI",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 250,
+   "flow": "labour",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Absconding report / withdrawal",
+   "ar": "بلاغ تغيّب / سحب البلاغ",
+   "docs": [
+    "qid",
+    "contract"
+   ]
+  },
+  {
+   "id": "rp-new",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    5,
+    10
+   ],
+   "fee": 350,
+   "flow": "residence",
+   "co": 1,
+   "pe": 1,
+   "popular": true,
+   "en": "Residence permit (QID) issue",
+   "ar": "إصدار الإقامة (بطاقة الهوية)",
+   "docs": [
+    "entry",
+    "medical",
+    "passport",
+    "photo"
+   ]
+  },
+  {
+   "id": "rp-renew",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    1,
+    4
+   ],
+   "fee": 250,
+   "flow": "residence",
+   "co": 1,
+   "pe": 1,
+   "popular": true,
+   "en": "Residence permit (QID) renewal",
+   "ar": "تجديد الإقامة (بطاقة الهوية)",
+   "docs": [
+    "qid",
+    "passport"
+   ]
+  },
+  {
+   "id": "rp-cancel",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    1,
+    4
+   ],
+   "fee": 250,
+   "flow": "residence",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Residence cancellation",
+   "ar": "إلغاء الإقامة",
+   "docs": [
+    "qid",
+    "passport"
+   ]
+  },
+  {
+   "id": "rp-transfer",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    3,
+    7
+   ],
+   "fee": 350,
+   "flow": "residence",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Residence transfer to a new sponsor",
+   "ar": "نقل الإقامة إلى كفيل جديد",
+   "docs": [
+    "qid",
+    "passport",
+    "contract"
+   ]
+  },
+  {
+   "id": "rp-profession",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    2,
+    5
+   ],
+   "fee": 300,
+   "flow": "residence",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Profession amendment on residence",
+   "ar": "تعديل المهنة في الإقامة",
+   "docs": [
+    "qid",
+    "contract",
+    "cert"
+   ]
+  },
+  {
+   "id": "rp-replace",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    2,
+    5
+   ],
+   "fee": 250,
+   "flow": "residence",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Lost or damaged QID replacement",
+   "ar": "بدل فاقد / تالف للهوية",
+   "docs": [
+    "passport",
+    "photo",
+    "form"
+   ]
+  },
+  {
+   "id": "rp-passport",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 200,
+   "flow": "residence",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Update passport details on residence",
+   "ar": "تحديث بيانات الجواز في الإقامة",
+   "docs": [
+    "qid",
+    "passport"
+   ]
+  },
+  {
+   "id": "family-visa",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    7,
+    20
+   ],
+   "fee": 600,
+   "flow": "residence",
+   "co": 0,
+   "pe": 1,
+   "popular": true,
+   "en": "Family residence visa (spouse and children)",
+   "ar": "تأشيرة إقامة عائلية (زوج وأبناء)",
+   "docs": [
+    "salary",
+    "marriage",
+    "birth",
+    "passport"
+   ]
+  },
+  {
+   "id": "parents-visa",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    7,
+    25
+   ],
+   "fee": 650,
+   "flow": "residence",
+   "co": 0,
+   "pe": 1,
+   "popular": false,
+   "en": "Parents' residence / long-stay visa",
+   "ar": "تأشيرة إقامة / مكوث للوالدين",
+   "docs": [
+    "salary",
+    "parents",
+    "passport"
+   ]
+  },
+  {
+   "id": "family-renew",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    2,
+    6
+   ],
+   "fee": 300,
+   "flow": "residence",
+   "co": 0,
+   "pe": 1,
+   "popular": true,
+   "en": "Family residence renewal",
+   "ar": "تجديد الإقامة العائلية",
+   "docs": [
+    "qid",
+    "passport"
+   ]
+  },
+  {
+   "id": "domestic-visa",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    5,
+    14
+   ],
+   "fee": 500,
+   "flow": "residence",
+   "co": 0,
+   "pe": 1,
+   "popular": false,
+   "en": "Domestic worker visa and residence",
+   "ar": "تأشيرة وإقامة عاملة منزلية",
+   "docs": [
+    "passport",
+    "salary",
+    "contract"
+   ]
+  },
+  {
+   "id": "visit-family",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    1,
+    4
+   ],
+   "fee": 300,
+   "flow": "residence",
+   "co": 0,
+   "pe": 1,
+   "popular": true,
+   "en": "Family visit visa",
+   "ar": "تأشيرة زيارة عائلية",
+   "docs": [
+    "passport",
+    "salary",
+    "invite"
+   ]
+  },
+  {
+   "id": "visit-business",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    2,
+    5
+   ],
+   "fee": 350,
+   "flow": "residence",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Business visit visa",
+   "ar": "تأشيرة زيارة عمل",
+   "docs": [
+    "passport",
+    "invite",
+    "cr"
+   ]
+  },
+  {
+   "id": "visa-extend",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 250,
+   "flow": "residence",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Visit visa extension",
+   "ar": "تمديد تأشيرة الزيارة",
+   "docs": [
+    "passport",
+    "entry"
+   ]
+  },
+  {
+   "id": "reentry",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    1,
+    2
+   ],
+   "fee": 150,
+   "flow": "residence",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Re-entry permit",
+   "ar": "تصريح عودة",
+   "docs": [
+    "qid",
+    "passport"
+   ]
+  },
+  {
+   "id": "exit-permit",
+   "cat": "residence",
+   "auth": "MOI",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 200,
+   "flow": "residence",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Exit permit support (where required)",
+   "ar": "دعم تصريح الخروج (عند الحاجة)",
+   "docs": [
+    "qid",
+    "contract"
+   ]
+  },
+  {
+   "id": "hc-new",
+   "cat": "health",
+   "auth": "MOPH",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 150,
+   "flow": "health",
+   "co": 1,
+   "pe": 1,
+   "popular": true,
+   "en": "Health card issue",
+   "ar": "إصدار البطاقة الصحية",
+   "docs": [
+    "qid",
+    "photo"
+   ]
+  },
+  {
+   "id": "hc-renew",
+   "cat": "health",
+   "auth": "MOPH",
+   "days": [
+    1,
+    2
+   ],
+   "fee": 120,
+   "flow": "health",
+   "co": 1,
+   "pe": 1,
+   "popular": true,
+   "en": "Health card renewal",
+   "ar": "تجديد البطاقة الصحية",
+   "docs": [
+    "qid"
+   ]
+  },
+  {
+   "id": "hc-replace",
+   "cat": "health",
+   "auth": "MOPH",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 120,
+   "flow": "health",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Health card replacement",
+   "ar": "بدل فاقد للبطاقة الصحية",
+   "docs": [
+    "qid",
+    "form"
+   ]
+  },
+  {
+   "id": "medical-fit",
+   "cat": "health",
+   "auth": "MOPH",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 220,
+   "flow": "health",
+   "co": 1,
+   "pe": 1,
+   "popular": true,
+   "en": "Medical fitness test booking and follow-up",
+   "ar": "حجز الفحص الطبي ومتابعته",
+   "docs": [
+    "passport",
+    "entry"
+   ]
+  },
+  {
+   "id": "vaccine",
+   "cat": "health",
+   "auth": "MOPH",
+   "days": [
+    1,
+    2
+   ],
+   "fee": 100,
+   "flow": "health",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Vaccination certificate",
+   "ar": "شهادة التطعيم",
+   "docs": [
+    "qid"
+   ]
+  },
+  {
+   "id": "practitioner",
+   "cat": "health",
+   "auth": "MOPH",
+   "days": [
+    14,
+    60
+   ],
+   "fee": 1500,
+   "flow": "health",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Healthcare practitioner licence",
+   "ar": "ترخيص مزاولة مهنة صحية",
+   "docs": [
+    "cert",
+    "passport",
+    "photo"
+   ]
+  },
+  {
+   "id": "attest-mofa",
+   "cat": "documents",
+   "auth": "MOFA",
+   "days": [
+    2,
+    6
+   ],
+   "fee": 200,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": true,
+   "en": "Document attestation (Foreign Affairs)",
+   "ar": "تصديق المستندات (وزارة الخارجية)",
+   "docs": [
+    "original",
+    "passport"
+   ]
+  },
+  {
+   "id": "attest-embassy",
+   "cat": "documents",
+   "auth": "MOFA",
+   "days": [
+    3,
+    10
+   ],
+   "fee": 260,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Embassy attestation",
+   "ar": "تصديق السفارة",
+   "docs": [
+    "original",
+    "passport"
+   ]
+  },
+  {
+   "id": "attest-chamber",
+   "cat": "documents",
+   "auth": "QCC",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 180,
+   "flow": "documents",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Commercial documents attestation (Chamber)",
+   "ar": "تصديق المستندات التجارية (الغرفة)",
+   "docs": [
+    "original",
+    "cr"
+   ]
+  },
+  {
+   "id": "translate",
+   "cat": "documents",
+   "auth": "PRO",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 140,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": true,
+   "en": "Certified legal translation",
+   "ar": "ترجمة قانونية معتمدة",
+   "docs": [
+    "original"
+   ]
+  },
+  {
+   "id": "notarise",
+   "cat": "documents",
+   "auth": "MOJ",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 250,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Notarisation of documents",
+   "ar": "توثيق المستندات",
+   "docs": [
+    "original",
+    "qid"
+   ]
+  },
+  {
+   "id": "poa",
+   "cat": "documents",
+   "auth": "MOJ",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 260,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": true,
+   "en": "Power of attorney",
+   "ar": "وكالة قانونية",
+   "docs": [
+    "qid",
+    "form"
+   ]
+  },
+  {
+   "id": "good-conduct",
+   "cat": "documents",
+   "auth": "MOI",
+   "days": [
+    3,
+    7
+   ],
+   "fee": 250,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Certificate of good conduct",
+   "ar": "شهادة حسن سيرة وسلوك",
+   "docs": [
+    "qid",
+    "passport",
+    "police"
+   ]
+  },
+  {
+   "id": "edu-equiv",
+   "cat": "documents",
+   "auth": "MOEHE",
+   "days": [
+    10,
+    30
+   ],
+   "fee": 600,
+   "flow": "documents",
+   "co": 0,
+   "pe": 1,
+   "popular": false,
+   "en": "Degree equivalency",
+   "ar": "معادلة الشهادات",
+   "docs": [
+    "cert",
+    "passport"
+   ]
+  },
+  {
+   "id": "marriage",
+   "cat": "documents",
+   "auth": "MOJ",
+   "days": [
+    2,
+    6
+   ],
+   "fee": 300,
+   "flow": "documents",
+   "co": 0,
+   "pe": 1,
+   "popular": false,
+   "en": "Marriage certificate registration / attestation",
+   "ar": "تسجيل / تصديق عقد الزواج",
+   "docs": [
+    "passport",
+    "original"
+   ]
+  },
+  {
+   "id": "birth",
+   "cat": "documents",
+   "auth": "MOPH",
+   "days": [
+    2,
+    6
+   ],
+   "fee": 250,
+   "flow": "documents",
+   "co": 0,
+   "pe": 1,
+   "popular": false,
+   "en": "Birth certificate registration",
+   "ar": "تسجيل شهادة الميلاد",
+   "docs": [
+    "passport",
+    "original"
+   ]
+  },
+  {
+   "id": "salary-cert",
+   "cat": "documents",
+   "auth": "PRO",
+   "days": [
+    1,
+    2
+   ],
+   "fee": 100,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Salary and employment certificates",
+   "ar": "شهادات الراتب والتوظيف",
+   "docs": [
+    "contract",
+    "qid"
+   ]
+  },
+  {
+   "id": "dl-new",
+   "cat": "vehicles",
+   "auth": "MOI",
+   "days": [
+    4,
+    12
+   ],
+   "fee": 350,
+   "flow": "documents",
+   "co": 0,
+   "pe": 1,
+   "popular": false,
+   "en": "Driving licence issue",
+   "ar": "إصدار رخصة قيادة",
+   "docs": [
+    "qid",
+    "eye",
+    "photo"
+   ]
+  },
+  {
+   "id": "dl-renew",
+   "cat": "vehicles",
+   "auth": "MOI",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 200,
+   "flow": "documents",
+   "co": 0,
+   "pe": 1,
+   "popular": true,
+   "en": "Driving licence renewal",
+   "ar": "تجديد رخصة القيادة",
+   "docs": [
+    "qid",
+    "licence",
+    "eye"
+   ]
+  },
+  {
+   "id": "dl-convert",
+   "cat": "vehicles",
+   "auth": "MOI",
+   "days": [
+    3,
+    10
+   ],
+   "fee": 400,
+   "flow": "documents",
+   "co": 0,
+   "pe": 1,
+   "popular": false,
+   "en": "Convert a foreign driving licence",
+   "ar": "تحويل رخصة قيادة أجنبية",
+   "docs": [
+    "qid",
+    "licence",
+    "eye",
+    "photo"
+   ]
+  },
+  {
+   "id": "dl-replace",
+   "cat": "vehicles",
+   "auth": "MOI",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 200,
+   "flow": "documents",
+   "co": 0,
+   "pe": 1,
+   "popular": false,
+   "en": "Driving licence replacement",
+   "ar": "بدل فاقد لرخصة القيادة",
+   "docs": [
+    "qid",
+    "form"
+   ]
+  },
+  {
+   "id": "veh-new",
+   "cat": "vehicles",
+   "auth": "MOI",
+   "days": [
+    2,
+    5
+   ],
+   "fee": 300,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "New vehicle registration",
+   "ar": "تسجيل مركبة جديدة",
+   "docs": [
+    "qid",
+    "insurance",
+    "original"
+   ]
+  },
+  {
+   "id": "veh-renew",
+   "cat": "vehicles",
+   "auth": "MOI",
+   "days": [
+    1,
+    2
+   ],
+   "fee": 150,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": true,
+   "en": "Vehicle registration (Istimara) renewal",
+   "ar": "تجديد استمارة المركبة",
+   "docs": [
+    "istimara",
+    "insurance",
+    "inspection"
+   ]
+  },
+  {
+   "id": "veh-transfer",
+   "cat": "vehicles",
+   "auth": "MOI",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 250,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Vehicle ownership transfer",
+   "ar": "نقل ملكية مركبة",
+   "docs": [
+    "istimara",
+    "qid",
+    "insurance"
+   ]
+  },
+  {
+   "id": "veh-inspect",
+   "cat": "vehicles",
+   "auth": "MOI",
+   "days": [
+    1,
+    1
+   ],
+   "fee": 80,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Vehicle inspection booking",
+   "ar": "حجز فحص المركبة",
+   "docs": [
+    "istimara"
+   ]
+  },
+  {
+   "id": "fines",
+   "cat": "vehicles",
+   "auth": "MOI",
+   "days": [
+    1,
+    1
+   ],
+   "fee": 60,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Traffic fines inquiry and payment",
+   "ar": "الاستعلام عن المخالفات المرورية وسدادها",
+   "docs": [
+    "qid"
+   ]
+  },
+  {
+   "id": "fleet-renew",
+   "cat": "vehicles",
+   "auth": "MOI",
+   "days": [
+    2,
+    6
+   ],
+   "fee": 90,
+   "flow": "documents",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Company fleet renewal (per vehicle)",
+   "ar": "تجديد أسطول الشركة (لكل مركبة)",
+   "docs": [
+    "istimara",
+    "insurance",
+    "inspection"
+   ]
+  },
+  {
+   "id": "ejari",
+   "cat": "property",
+   "auth": "MOM",
+   "days": [
+    1,
+    3
+   ],
+   "fee": 200,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Tenancy contract registration (Ejari)",
+   "ar": "تسجيل عقد الإيجار (إيجاري)",
+   "docs": [
+    "lease",
+    "qid"
+   ]
+  },
+  {
+   "id": "kahramaa",
+   "cat": "property",
+   "auth": "KM",
+   "days": [
+    3,
+    10
+   ],
+   "fee": 300,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Electricity and water connection (Kahramaa)",
+   "ar": "توصيل الكهرباء والماء (كهرماء)",
+   "docs": [
+    "lease",
+    "qid",
+    "utility"
+   ]
+  },
+  {
+   "id": "annual-pro",
+   "cat": "support",
+   "auth": "PRO",
+   "days": [
+    0,
+    0
+   ],
+   "fee": 750,
+   "flow": "documents",
+   "co": 1,
+   "pe": 0,
+   "popular": true,
+   "en": "Annual PRO contract (monthly retainer)",
+   "ar": "عقد معقّب سنوي (اشتراك شهري)",
+   "docs": [
+    "cr",
+    "poa"
+   ]
+  },
+  {
+   "id": "doc-control",
+   "cat": "support",
+   "auth": "PRO",
+   "days": [
+    0,
+    0
+   ],
+   "fee": 300,
+   "flow": "documents",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Document control and expiry tracking",
+   "ar": "إدارة المستندات ومتابعة انتهاء الصلاحية",
+   "docs": [
+    "cr",
+    "poa"
+   ]
+  },
+  {
+   "id": "audit-compliance",
+   "cat": "support",
+   "auth": "PRO",
+   "days": [
+    3,
+    10
+   ],
+   "fee": 1800,
+   "flow": "documents",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "Compliance health check",
+   "ar": "فحص الامتثال",
+   "docs": [
+    "cr",
+    "est"
+   ]
+  },
+  {
+   "id": "courier",
+   "cat": "support",
+   "auth": "PRO",
+   "days": [
+    1,
+    1
+   ],
+   "fee": 40,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Document courier and delivery",
+   "ar": "توصيل المستندات والبطاقات",
+   "docs": [
+    "form"
+   ]
+  },
+  {
+   "id": "typing",
+   "cat": "support",
+   "auth": "PRO",
+   "days": [
+    1,
+    1
+   ],
+   "fee": 60,
+   "flow": "documents",
+   "co": 1,
+   "pe": 1,
+   "popular": false,
+   "en": "Forms typing and preparation",
+   "ar": "طباعة وتجهيز النماذج",
+   "docs": [
+    "form"
+   ]
+  },
+  {
+   "id": "on-site",
+   "cat": "support",
+   "auth": "PRO",
+   "days": [
+    0,
+    0
+   ],
+   "fee": 4200,
+   "flow": "documents",
+   "co": 1,
+   "pe": 0,
+   "popular": false,
+   "en": "On-site PRO desk (monthly)",
+   "ar": "مكتب معقّب في موقع الشركة (شهري)",
+   "docs": [
+    "cr",
+    "poa"
+   ]
+  }
+ ],
+ "bundles": [
+  {
+   "id": "launch",
+   "icon": "building",
+   "en": "Launch Pack: start your company",
+   "ar": "باقة الانطلاق: ابدأ شركتك",
+   "items": [
+    "trade-name",
+    "moa",
+    "cr-llc",
+    "cl-new",
+    "est-new",
+    "tax-reg",
+    "chamber-new",
+    "mol-file",
+    "bank-intro"
+   ],
+   "discount": 10,
+   "days": [
+    14,
+    30
+   ]
+  },
+  {
+   "id": "hire",
+   "icon": "briefcase",
+   "en": "New employee onboarding",
+   "ar": "باقة تعيين موظف جديد",
+   "items": [
+    "recruit",
+    "work-visa",
+    "medical-fit",
+    "rp-new",
+    "hc-new",
+    "contract-auth",
+    "wps"
+   ],
+   "discount": 8,
+   "days": [
+    14,
+    30
+   ]
+  },
+  {
+   "id": "renew-emp",
+   "icon": "refresh",
+   "en": "Employee renewal pack",
+   "ar": "باقة تجديد موظف",
+   "items": [
+    "rp-renew",
+    "hc-renew",
+    "contract-amend"
+   ],
+   "discount": 5,
+   "days": [
+    2,
+    6
+   ]
+  },
+  {
+   "id": "exit",
+   "icon": "flag",
+   "en": "Employee exit pack",
+   "ar": "باقة إنهاء خدمة موظف",
+   "items": [
+    "eosb",
+    "cancel-wp",
+    "rp-cancel"
+   ],
+   "discount": 5,
+   "days": [
+    3,
+    8
+   ]
+  },
+  {
+   "id": "family",
+   "icon": "users",
+   "en": "Family sponsorship pack",
+   "ar": "باقة استقدام العائلة",
+   "items": [
+    "attest-mofa",
+    "translate",
+    "family-visa",
+    "medical-fit",
+    "rp-new",
+    "hc-new"
+   ],
+   "discount": 8,
+   "days": [
+    14,
+    35
+   ]
+  },
+  {
+   "id": "annual",
+   "icon": "calendar",
+   "en": "Annual company renewal pack",
+   "ar": "باقة التجديد السنوي للشركة",
+   "items": [
+    "cr-renew",
+    "cl-renew",
+    "est-renew",
+    "chamber-renew",
+    "tax-return"
+   ],
+   "discount": 10,
+   "days": [
+    5,
+    12
+   ]
+  },
+  {
+   "id": "fleet",
+   "icon": "car",
+   "en": "Fleet renewal pack",
+   "ar": "باقة تجديد الأسطول",
+   "items": [
+    "veh-inspect",
+    "veh-renew",
+    "fines"
+   ],
+   "discount": 5,
+   "days": [
+    2,
+    5
+   ]
+  }
+ ],
+ "lifecycles": {
+  "company": [
+   {
+    "id": "start",
+    "en": "Start",
+    "ar": "التأسيس",
+    "items": [
+     "trade-name",
+     "moa",
+     "cr-llc",
+     "cl-new",
+     "est-new",
+     "tax-reg",
+     "chamber-new",
+     "mol-file",
+     "ejari",
+     "bank-intro"
+    ]
+   },
+   {
+    "id": "operate",
+    "en": "Operate",
+    "ar": "التشغيل",
+    "items": [
+     "municipal",
+     "civil-defence",
+     "signboard",
+     "wps",
+     "veh-new",
+     "kahramaa",
+     "wht"
+    ]
+   },
+   {
+    "id": "renew",
+    "en": "Renew every year",
+    "ar": "التجديد السنوي",
+    "items": [
+     "cr-renew",
+     "cl-renew",
+     "est-renew",
+     "chamber-renew",
+     "tax-return",
+     "fleet-renew"
+    ]
+   },
+   {
+    "id": "grow",
+    "en": "Grow and change",
+    "ar": "النمو والتعديل",
+    "items": [
+     "cr-activity",
+     "cr-partner",
+     "cr-capital",
+     "cr-address",
+     "cr-name",
+     "cr-manager",
+     "cr-branch",
+     "import-export",
+     "agency",
+     "industrial"
+    ]
+   },
+   {
+    "id": "close",
+    "en": "Close",
+    "ar": "الإغلاق",
+    "items": [
+     "liquidation"
+    ]
+   }
+  ],
+  "employee": [
+   {
+    "id": "recruit",
+    "en": "Recruit",
+    "ar": "الاستقدام",
+    "items": [
+     "recruit",
+     "work-visa",
+     "contract-auth"
+    ]
+   },
+   {
+    "id": "arrive",
+    "en": "Arrive and settle",
+    "ar": "الوصول والاستقرار",
+    "items": [
+     "medical-fit",
+     "rp-new",
+     "hc-new",
+     "wps",
+     "ejari"
+    ]
+   },
+   {
+    "id": "renew",
+    "en": "Renew",
+    "ar": "التجديد",
+    "items": [
+     "rp-renew",
+     "hc-renew",
+     "contract-amend",
+     "rp-passport",
+     "dl-renew"
+    ]
+   },
+   {
+    "id": "move",
+    "en": "Change",
+    "ar": "التغيير والنقل",
+    "items": [
+     "transfer",
+     "noc",
+     "rp-transfer",
+     "rp-profession",
+     "family-visa"
+    ]
+   },
+   {
+    "id": "exit",
+    "en": "Exit",
+    "ar": "إنهاء الخدمة",
+    "items": [
+     "cancel-wp",
+     "rp-cancel",
+     "eosb",
+     "exit-permit",
+     "labour-case"
+    ]
+   }
+  ]
+ },
+ "modules": [
+  {
+   "id": "catalogue",
+   "icon": "file",
+   "en": "Service catalogue",
+   "ar": "كتالوج الخدمات",
+   "text": {
+    "en": "100+ services with fees, timings, required documents and workflows.",
+    "ar": "أكثر من 100 خدمة برسومها ومددها ومستنداتها وسير عملها."
+   }
+  },
+  {
+   "id": "workflow",
+   "icon": "flag",
+   "en": "Request workflow engine",
+   "ar": "محرك سير الطلبات",
+   "text": {
+    "en": "Six-stage tracking, checklists, SLA timers, escalations and bulk updates.",
+    "ar": "تتبّع من ست مراحل وقوائم تحقق ومؤقتات اتفاقية الخدمة وتصعيد وتحديث جماعي."
+   }
+  },
+  {
+   "id": "vault",
+   "icon": "lock",
+   "en": "Document vault and OCR",
+   "ar": "خزنة المستندات والقراءة الآلية",
+   "text": {
+    "en": "Encrypted storage, auto-filled forms from ID photos, version history.",
+    "ar": "تخزين مشفّر وتعبئة تلقائية من صور الهوية وسجل للإصدارات."
+   }
+  },
+  {
+   "id": "employees",
+   "icon": "users",
+   "en": "Employee lifecycle",
+   "ar": "دورة حياة الموظف",
+   "text": {
+    "en": "From recruitment to exit: every permit, card and contract in one profile.",
+    "ar": "من الاستقدام حتى إنهاء الخدمة: كل تصريح وبطاقة وعقد في ملف واحد."
+   }
+  },
+  {
+   "id": "radar",
+   "icon": "bell",
+   "en": "Expiry radar",
+   "ar": "رادار انتهاء الصلاحية",
+   "text": {
+    "en": "Automatic 90/60/30/7-day alerts and one-click renewals.",
+    "ar": "تنبيهات تلقائية قبل 90/60/30/7 أيام وتجديد بنقرة."
+   }
+  },
+  {
+   "id": "finance",
+   "icon": "wallet",
+   "en": "Finance and fee ledger",
+   "ar": "المالية وسجل الرسوم",
+   "text": {
+    "en": "Invoices, prepaid wallet, government fees at cost with receipts.",
+    "ar": "فواتير ومحفظة مسبقة الدفع ورسوم حكومية بالتكلفة مع الإيصالات."
+   }
+  },
+  {
+   "id": "comms",
+   "icon": "chat",
+   "en": "Communications",
+   "ar": "التواصل",
+   "text": {
+    "en": "WhatsApp, e-mail and SMS updates, chat with the officer, templates.",
+    "ar": "تحديثات واتساب وبريد ورسائل ومحادثة مع المعقّب وقوالب جاهزة."
+   }
+  },
+  {
+   "id": "team",
+   "icon": "shield",
+   "en": "Teams, roles and approvals",
+   "ar": "الفرق والصلاحيات والموافقات",
+   "text": {
+    "en": "HR requests, manager approves, finance pays; full audit log.",
+    "ar": "الموارد البشرية تطلب، المدير يعتمد، المالية تدفع، مع سجل تدقيق كامل."
+   }
+  },
+  {
+   "id": "reports",
+   "icon": "chart",
+   "en": "Reports and analytics",
+   "ar": "التقارير والتحليلات",
+   "text": {
+    "en": "Compliance score, cost per employee, revenue, SLA and satisfaction.",
+    "ar": "درجة الامتثال وتكلفة الموظف والإيرادات واتفاقية الخدمة والرضا."
+   }
+  },
+  {
+   "id": "partners",
+   "icon": "link",
+   "en": "Partners and referrals",
+   "ar": "الشركاء والإحالات",
+   "text": {
+    "en": "Accountants, law firms and landlords refer clients and earn commission.",
+    "ar": "المحاسبون والمكاتب القانونية والملاك يحيلون العملاء ويكسبون عمولة."
+   }
+  }
+ ],
+ "stages": [
+  {
+   "id": 1,
+   "en": "Request received",
+   "ar": "تم استلام الطلب"
+  },
+  {
+   "id": 2,
+   "en": "Documents check",
+   "ar": "مراجعة المستندات"
+  },
+  {
+   "id": 3,
+   "en": "Submitted to authority",
+   "ar": "تم التقديم للجهة"
+  },
+  {
+   "id": 4,
+   "en": "In process at authority",
+   "ar": "قيد المعالجة"
+  },
+  {
+   "id": 5,
+   "en": "Approved and ready",
+   "ar": "جاهز ومعتمد"
+  },
+  {
+   "id": 6,
+   "en": "Delivered and closed",
+   "ar": "تم التسليم"
+  }
+ ],
+ "statuses": {
+  "needs-docs": {
+   "en": "Documents needed",
+   "ar": "مطلوب مستندات",
+   "tone": "warn"
+  },
+  "in-progress": {
+   "en": "In progress",
+   "ar": "قيد التنفيذ",
+   "tone": "info"
+  },
+  "waiting": {
+   "en": "Waiting for authority",
+   "ar": "بانتظار الجهة",
+   "tone": "info"
+  },
+  "ready": {
+   "en": "Ready for collection",
+   "ar": "جاهز للاستلام",
+   "tone": "ok"
+  },
+  "done": {
+   "en": "Completed",
+   "ar": "مكتمل",
+   "tone": "ok"
+  },
+  "on-hold": {
+   "en": "On hold",
+   "ar": "معلّق",
+   "tone": "bad"
+  }
+ }
+}

@@ -1,0 +1,600 @@
+{
+  "demoDir": "C:/hope/pro-qatar-design",
+  "reactBase": "http://127.0.0.1:3301",
+  "accounts": {
+    "individual": {
+      "identifier": "noura@example.test",
+      "password": "Demo#2026"
+    },
+    "company": {
+      "identifier": "owner@example.test",
+      "password": "Demo#2026"
+    },
+    "staff": {
+      "identifier": "staff@example.test",
+      "password": "Demo#2026"
+    }
+  },
+  "views": [
+    {
+      "id": "website-home",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "website-services",
+      "demo": "index.html#services",
+      "react": "/services",
+      "account": null,
+      "demoSel": "#services",
+      "reactSel": "main"
+    },
+    {
+      "id": "website-track",
+      "demo": "index.html#track",
+      "react": "/track",
+      "account": null,
+      "demoSel": "#track",
+      "reactSel": "main"
+    },
+    {
+      "id": "website-sec-top",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#top",
+      "reactSel": "section.hero"
+    },
+    {
+      "id": "website-sec-track",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#track",
+      "reactSel": "#track"
+    },
+    {
+      "id": "website-sec-updates",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#updates",
+      "reactSel": "#updates"
+    },
+    {
+      "id": "website-sec-services",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#services",
+      "reactSel": "#services"
+    },
+    {
+      "id": "website-sec-bundles",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#bundles",
+      "reactSel": "#bundles"
+    },
+    {
+      "id": "website-sec-journeys",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#journeys",
+      "reactSel": "#journeys"
+    },
+    {
+      "id": "website-sec-estimator",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#estimator",
+      "reactSel": "#estimator"
+    },
+    {
+      "id": "website-sec-platform",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#platform",
+      "reactSel": "#platform"
+    },
+    {
+      "id": "website-sec-radar",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#radar",
+      "reactSel": "#radar"
+    },
+    {
+      "id": "website-sec-tour",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#tour",
+      "reactSel": "#tour"
+    },
+    {
+      "id": "website-sec-how",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#how",
+      "reactSel": "#how"
+    },
+    {
+      "id": "website-sec-plans",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#plans",
+      "reactSel": "#plans"
+    },
+    {
+      "id": "website-sec-trust",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#trust",
+      "reactSel": "#trust"
+    },
+    {
+      "id": "website-sec-partners",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#partners",
+      "reactSel": "#partners"
+    },
+    {
+      "id": "website-sec-faq",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#faq",
+      "reactSel": "#faq"
+    },
+    {
+      "id": "website-sec-contact",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#contact",
+      "reactSel": "#contact"
+    },
+    {
+      "id": "website-sec-signin",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#signin",
+      "reactSel": "#signin"
+    },
+    {
+      "id": "website-footer",
+      "demo": "index.html",
+      "react": "/",
+      "account": null,
+      "demoSel": "#ftr",
+      "reactSel": "footer.site-footer"
+    },
+    {
+      "id": "personal-home",
+      "demo": "personal.html#/",
+      "react": "/me/home",
+      "account": "individual"
+    },
+    {
+      "id": "personal-apply",
+      "demo": "personal.html#/apply",
+      "react": "/me/apply",
+      "account": "individual"
+    },
+    {
+      "id": "personal-applications",
+      "demo": "personal.html#/applications",
+      "react": "/me/applications",
+      "account": "individual"
+    },
+    {
+      "id": "personal-documents",
+      "demo": "personal.html#/documents",
+      "react": "/me/documents",
+      "account": "individual"
+    },
+    {
+      "id": "company-overview",
+      "demo": "client.html#/overview",
+      "react": "/company/overview",
+      "account": "company"
+    },
+    {
+      "id": "company-requests",
+      "demo": "client.html#/requests",
+      "react": "/company/requests",
+      "account": "company"
+    },
+    {
+      "id": "company-requests-new",
+      "demo": "client.html#/requests/new",
+      "react": "/company/requests/new",
+      "account": "company"
+    },
+    {
+      "id": "company-services",
+      "demo": "client.html#/services",
+      "react": "/company/services",
+      "account": "company"
+    },
+    {
+      "id": "company-documents",
+      "demo": "client.html#/documents",
+      "react": "/company/documents",
+      "account": "company"
+    },
+    {
+      "id": "company-renewals",
+      "demo": "client.html#/renewals",
+      "react": "/company/renewals",
+      "account": "company"
+    },
+    {
+      "id": "company-billing",
+      "demo": "client.html#/billing",
+      "react": "/company/billing",
+      "account": "company"
+    },
+    {
+      "id": "company-messages",
+      "demo": "client.html#/messages",
+      "react": "/company/messages",
+      "account": "company"
+    },
+    {
+      "id": "company-reports",
+      "demo": "client.html#/reports",
+      "react": "/company/reports",
+      "account": "company"
+    },
+    {
+      "id": "company-team",
+      "demo": "client.html#/team",
+      "react": "/company/team",
+      "account": "company"
+    },
+    {
+      "id": "company-settings",
+      "demo": "client.html#/settings",
+      "react": "/company/settings",
+      "account": "company"
+    },
+    {
+      "id": "company-updates",
+      "demo": "client.html#/updates",
+      "react": "/company/updates",
+      "account": "company"
+    },
+    {
+      "id": "company-requested",
+      "demo": "client.html#/requested",
+      "react": "/company/requested-documents",
+      "account": "company"
+    },
+    {
+      "id": "company-employees",
+      "demo": "client.html#/employees",
+      "react": "/company/employees",
+      "account": "company"
+    },
+    {
+      "id": "staff-overview",
+      "demo": "admin.html#/overview",
+      "react": "/staff/overview",
+      "account": "staff"
+    },
+    {
+      "id": "staff-queue",
+      "demo": "admin.html#/queue",
+      "react": "/staff/work-queue",
+      "account": "staff"
+    },
+    {
+      "id": "staff-companies",
+      "demo": "admin.html#/companies",
+      "react": "/staff/companies",
+      "account": "staff"
+    },
+    {
+      "id": "staff-radar",
+      "demo": "admin.html#/radar",
+      "react": "/staff/expiry-radar",
+      "account": "staff"
+    },
+    {
+      "id": "staff-ledger",
+      "demo": "admin.html#/ledger",
+      "react": "/staff/fee-ledger",
+      "account": "staff"
+    },
+    {
+      "id": "staff-services",
+      "demo": "admin.html#/services",
+      "react": "/staff/services",
+      "account": "staff"
+    },
+    {
+      "id": "staff-govupdates",
+      "demo": "admin.html#/govupdates",
+      "react": "/staff/updates",
+      "account": "staff"
+    },
+    {
+      "id": "staff-team",
+      "demo": "admin.html#/team",
+      "react": "/staff/team",
+      "account": "staff"
+    },
+    {
+      "id": "staff-audit",
+      "demo": "admin.html#/audit",
+      "react": "/staff/audit",
+      "account": "staff"
+    },
+    {
+      "id": "staff-upsell",
+      "demo": "admin.html#/upsell",
+      "react": "/staff/upsell",
+      "account": "staff"
+    },
+    {
+      "id": "staff-partners",
+      "demo": "admin.html#/partners",
+      "react": "/staff/partners",
+      "account": "staff"
+    },
+    {
+      "id": "site-hero",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-track",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-updates",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-services",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-packs",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-journeys",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-estimator",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-platform",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-radar",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-tour",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-how",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-pricing",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-trust",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-partners",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-faq",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-contact",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-signin",
+      "demo": "index.html",
+      "react": "/",
+      "account": null
+    },
+    {
+      "id": "site-route-services",
+      "demo": "index.html",
+      "react": "/services",
+      "account": null
+    },
+    {
+      "id": "site-route-packs",
+      "demo": "index.html",
+      "react": "/packs",
+      "account": null
+    },
+    {
+      "id": "site-route-journeys",
+      "demo": "index.html",
+      "react": "/journeys",
+      "account": null
+    },
+    {
+      "id": "site-route-estimator",
+      "demo": "index.html",
+      "react": "/estimator",
+      "account": null
+    },
+    {
+      "id": "site-route-track",
+      "demo": "index.html",
+      "react": "/track",
+      "account": null
+    },
+    {
+      "id": "site-route-updates",
+      "demo": "index.html",
+      "react": "/updates",
+      "account": null
+    },
+    {
+      "id": "site-route-pricing",
+      "demo": "index.html",
+      "react": "/pricing",
+      "account": null
+    },
+    {
+      "id": "site-route-trust",
+      "demo": "index.html",
+      "react": "/trust",
+      "account": null
+    },
+    {
+      "id": "site-route-partners",
+      "demo": "index.html",
+      "react": "/partners",
+      "account": null
+    },
+    {
+      "id": "site-route-faq",
+      "demo": "index.html",
+      "react": "/faq",
+      "account": null
+    },
+    {
+      "id": "site-route-contact",
+      "demo": "index.html",
+      "react": "/contact",
+      "account": null
+    },
+    {
+      "id": "staff-lifecycle",
+      "demo": "admin.html#/lifecycle",
+      "react": "/staff/services?tab=lifecycle",
+      "account": "staff"
+    },
+    {
+      "id": "staff-modules",
+      "demo": "admin.html#/modules",
+      "react": "/staff/services?tab=modules",
+      "account": "staff"
+    },
+    {
+      "id": "staff-request",
+      "demo": "admin.html#/request/PQ-24817",
+      "react": "/staff/requests/PQ-90001",
+      "account": "staff"
+    },
+    {
+      "id": "staff-company",
+      "demo": "admin.html#/company/c-001",
+      "react": "/staff/companies/1",
+      "account": "staff"
+    },
+    {
+      "id": "staff-govupdate",
+      "demo": "admin.html#/govupdates/g1",
+      "react": "/staff/updates/1",
+      "account": "staff"
+    },
+    {
+      "id": "personal-requests",
+      "demo": "personal.html#/requests",
+      "react": "/me/requested-documents",
+      "account": "individual"
+    },
+    {
+      "id": "personal-updates",
+      "demo": "personal.html#/updates",
+      "react": "/me/updates",
+      "account": "individual"
+    },
+    {
+      "id": "personal-family",
+      "demo": "personal.html#/family",
+      "react": "/me/family",
+      "account": "individual"
+    },
+    {
+      "id": "personal-payments",
+      "demo": "personal.html#/payments",
+      "react": "/me/payments",
+      "account": "individual"
+    },
+    {
+      "id": "personal-messages",
+      "demo": "personal.html#/messages",
+      "react": "/me/messages",
+      "account": "individual"
+    },
+    {
+      "id": "personal-profile",
+      "demo": "personal.html#/profile",
+      "react": "/me/profile",
+      "account": "individual"
+    },
+    {
+      "id": "personal-apply-details",
+      "demo": "personal.html#/apply/hc-renew",
+      "react": "/me/apply?service=hc-renew",
+      "account": "individual"
+    }
+  ]
+}

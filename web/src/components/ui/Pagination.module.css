@@ -1,0 +1,9 @@
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 12px; }
+.pages { display: flex; gap: 4px; align-items: center; }
+.pg { min-width: 40px; min-height: 40px; padding: 0 8px; border-radius: var(--r-sm); border: 1px solid transparent; background: transparent; cursor: pointer; font-weight: 650; font-variant-numeric: tabular-nums; color: var(--ink-2); }
+.pg:hover:not([disabled]) { background: var(--bg-2); }
+.pg[aria-current="page"] { background: var(--ink); color: var(--bg); }
+.pg[disabled] { opacity: .4; cursor: default; }
+.gap { padding: 0 4px; color: var(--ink-3); }
+.prev svg { transform: scaleX(-1); }
+[dir="rtl"] .prev svg { transform: none; }

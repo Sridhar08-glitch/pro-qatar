@@ -1,0 +1,5 @@
+.avatar { --h: 340; display: inline-grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; font-size: 13px; font-weight: 700; color: hsl(var(--h) 55% 26%); background: hsl(var(--h) 70% 90%); flex: none; user-select: none; }
+:global([data-theme="dark"]) .avatar { color: hsl(var(--h) 70% 85%); background: hsl(var(--h) 35% 24%); }
+.sm { width: 28px; height: 28px; font-size: 11px; }
+.lg { width: 56px; height: 56px; font-size: 18px; }
+.avatar[data-initials]::before { content: attr(data-initials); }

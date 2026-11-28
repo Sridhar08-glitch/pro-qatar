@@ -1,0 +1,9 @@
+.list { display: inline-flex; gap: 4px; padding: 4px; background: var(--bg-2); border-radius: var(--r-pill); max-width: 100%; overflow-x: auto; scrollbar-width: none; }
+.list::-webkit-scrollbar { display: none; }
+.tab { border: 0; background: transparent; min-height: 36px; padding: 0 16px; border-radius: var(--r-pill); font-weight: 650; font-size: 13px; color: var(--ink-2); cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
+.tab[aria-selected="true"] { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-1); }
+.tab:hover:not([aria-selected="true"]) { color: var(--ink); }
+.count { font-size: 11px; background: var(--line); border-radius: var(--r-pill); padding: 0 7px; font-variant-numeric: tabular-nums; }
+.underline { background: none; padding: 0; border-bottom: 1px solid var(--line); border-radius: 0; gap: 16px; display: flex; }
+.underline .tab { border-radius: 0; padding: 0 2px; min-height: 44px; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.underline .tab[aria-selected="true"] { background: none; box-shadow: none; border-bottom-color: var(--accent); color: var(--accent-text); }

@@ -1,0 +1,284 @@
+{
+ "document_types": [
+  {
+   "code": "health-card",
+   "en": "Health card",
+   "ar": "البطاقة الصحية",
+   "scope": "person",
+   "has_expiry": true
+  },
+  {
+   "code": "work-permit",
+   "en": "Work permit",
+   "ar": "تصريح العمل",
+   "scope": "person",
+   "has_expiry": true
+  },
+  {
+   "code": "commercial-licence",
+   "en": "Commercial licence",
+   "ar": "الرخصة التجارية",
+   "scope": "company",
+   "has_expiry": true
+  },
+  {
+   "code": "tax-card",
+   "en": "Tax card",
+   "ar": "البطاقة الضريبية",
+   "scope": "company",
+   "has_expiry": true
+  },
+  {
+   "code": "chamber-cert",
+   "en": "Qatar Chamber certificate",
+   "ar": "شهادة غرفة قطر",
+   "scope": "company",
+   "has_expiry": true
+  },
+  {
+   "code": "visa-copy",
+   "en": "Visa / residence slip",
+   "ar": "التأشيرة / ورقة الإقامة",
+   "scope": "person",
+   "has_expiry": true
+  }
+ ],
+ "document_type_meta": {
+  "passport": {
+   "scope": "person",
+   "has_expiry": true,
+   "ocr": "passport"
+  },
+  "qid": {
+   "scope": "person",
+   "has_expiry": true,
+   "ocr": "qid"
+  },
+  "photo": {
+   "scope": "person",
+   "accepted": "jpg,png"
+  },
+  "form": {
+   "scope": "any"
+  },
+  "cr": {
+   "scope": "company",
+   "has_expiry": true
+  },
+  "est": {
+   "scope": "company",
+   "has_expiry": true
+  },
+  "signatory": {
+   "scope": "company",
+   "has_expiry": true
+  },
+  "lease": {
+   "scope": "company",
+   "has_expiry": true
+  },
+  "poa": {
+   "scope": "company",
+   "has_expiry": true
+  },
+  "contract": {
+   "scope": "person"
+  },
+  "offer": {
+   "scope": "person"
+  },
+  "cert": {
+   "scope": "person"
+  },
+  "medical": {
+   "scope": "person",
+   "has_expiry": true
+  },
+  "entry": {
+   "scope": "person"
+  },
+  "nameopts": {
+   "scope": "company"
+  },
+  "activity": {
+   "scope": "company"
+  },
+  "owner": {
+   "scope": "company"
+  },
+  "moa": {
+   "scope": "company"
+  },
+  "floor": {
+   "scope": "company"
+  },
+  "insurance": {
+   "scope": "any",
+   "has_expiry": true
+  },
+  "istimara": {
+   "scope": "any",
+   "has_expiry": true,
+   "ocr": "istimara"
+  },
+  "inspection": {
+   "scope": "any",
+   "has_expiry": true
+  },
+  "eye": {
+   "scope": "person",
+   "has_expiry": true
+  },
+  "licence": {
+   "scope": "person",
+   "has_expiry": true,
+   "ocr": "licence"
+  },
+  "marriage": {
+   "scope": "person"
+  },
+  "birth": {
+   "scope": "person"
+  },
+  "salary": {
+   "scope": "person"
+  },
+  "original": {
+   "scope": "any"
+  },
+  "payroll": {
+   "scope": "company"
+  },
+  "fin": {
+   "scope": "company"
+  },
+  "invite": {
+   "scope": "any"
+  },
+  "noc": {
+   "scope": "person"
+  },
+  "settle": {
+   "scope": "person"
+  },
+  "bank": {
+   "scope": "company"
+  },
+  "police": {
+   "scope": "person"
+  },
+  "plan": {
+   "scope": "company"
+  },
+  "parents": {
+   "scope": "person"
+  },
+  "utility": {
+   "scope": "any"
+  }
+ },
+ "renewal_services": {
+  "qid": "rp-renew",
+  "passport": "rp-passport",
+  "health-card": "hc-renew",
+  "work-permit": "contract-amend",
+  "cr": "cr-renew",
+  "commercial-licence": "cl-renew",
+  "est": "est-renew",
+  "tax-card": "tax-return",
+  "chamber-cert": "chamber-renew",
+  "licence": "dl-renew",
+  "istimara": "veh-renew",
+  "poa": "poa",
+  "lease": "ejari",
+  "signatory": "cr-manager",
+  "visa-copy": "visa-extend"
+ },
+ "rejection_reasons": [
+  {
+   "code": "blur",
+   "en": "Image is blurred or cut off",
+   "ar": "الصورة غير واضحة أو مقصوصة"
+  },
+  {
+   "code": "expired",
+   "en": "Document has expired",
+   "ar": "المستند منتهي الصلاحية"
+  },
+  {
+   "code": "wrong",
+   "en": "Wrong document uploaded",
+   "ar": "تم رفع مستند خاطئ"
+  },
+  {
+   "code": "mismatch",
+   "en": "Name does not match the passport",
+   "ar": "الاسم لا يطابق الجواز"
+  },
+  {
+   "code": "other",
+   "en": "Other (see note)",
+   "ar": "سبب آخر (انظر الملاحظة)"
+  }
+ ],
+ "canned_replies": [
+  {
+   "key": "exp30",
+   "en": "Renewal reminder (30 days)",
+   "ar": "تذكير بالتجديد (30 يوماً)",
+   "body_en": "Hello {name}, your {doc} expires in {days}. Reply YES and we will renew it for you. Government fees are charged at cost, with the receipt.",
+   "body_ar": "مرحباً {name}، تنتهي صلاحية {doc} خلال {days}. أرسل «نعم» وسنجدّدها لك. الرسوم الحكومية بالتكلفة الفعلية مع الإيصال."
+  },
+  {
+   "key": "exp7",
+   "en": "Urgent renewal (7 days)",
+   "ar": "تجديد عاجل (7 أيام)",
+   "body_en": "Hello {name}, your {doc} expires in {days}. To avoid a fine we should start today. Shall we proceed?",
+   "body_ar": "مرحباً {name}، تنتهي صلاحية {doc} خلال {days}. لتفادي الغرامة يجب أن نبدأ اليوم. هل نتابع؟"
+  },
+  {
+   "key": "expired",
+   "en": "Expired document",
+   "ar": "مستند منتهي",
+   "body_en": "Hello {name}, your {doc} has expired. Fines grow every day, so please let us renew it now. We only need a clear photo of the passport.",
+   "body_ar": "مرحباً {name}، انتهت صلاحية {doc}. الغرامات تتزايد يومياً، فدعنا نجدّدها الآن. نحتاج فقط صورة واضحة من الجواز."
+  },
+  {
+   "key": "docs",
+   "en": "Documents needed",
+   "ar": "مستندات مطلوبة",
+   "body_en": "Hello {name}, to continue request {ref} we need a clear copy of: {doc}. You can reply here with a photo.",
+   "body_ar": "مرحباً {name}، لمتابعة الطلب {ref} نحتاج نسخة واضحة من: {doc}. يمكنك الرد هنا بصورة."
+  },
+  {
+   "key": "ready",
+   "en": "Ready for delivery",
+   "ar": "جاهز للتسليم",
+   "body_en": "Good news {name}: request {ref} is approved and ready. We will deliver it to your office tomorrow morning.",
+   "body_ar": "خبر سار يا {name}: الطلب {ref} معتمد وجاهز. سنوصله إلى مكتبك صباح الغد."
+  },
+  {
+   "key": "gov",
+   "en": "Government update",
+   "ar": "تحديث حكومي",
+   "body_en": "Hello {name}, {auth} has updated a requirement ({ref}). Please upload: {doc} by {days}. Reply here with a photo or use your dashboard.",
+   "body_ar": "مرحباً {name}، حدّثت {auth} أحد المتطلبات ({ref}). يرجى رفع: {doc} قبل {days}. يمكنك الرد هنا بصورة أو استخدام لوحتك."
+  },
+  {
+   "key": "receipt",
+   "en": "Government fee receipt",
+   "ar": "إيصال الرسم الحكومي",
+   "body_en": "Hello {name}, the government fee for {ref} was paid at cost. The receipt is attached to your account.",
+   "body_ar": "مرحباً {name}، سُدّد الرسم الحكومي للطلب {ref} بالتكلفة الفعلية. الإيصال مرفق في حسابك."
+  }
+ ],
+ "flow_rules": {
+  "default": {
+   "docs_required_before_stage": 3,
+   "payment_required_before_stage": 3,
+   "payment_required_before_stage_credit": 6,
+   "receipts_required_before_stage": 6,
+   "approval_required_before_stage": 2
+  }
+ }
+}

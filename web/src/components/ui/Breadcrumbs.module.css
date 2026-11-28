@@ -1,0 +1,6 @@
+.list { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; font-size: 13px; color: var(--ink-3); }
+.list li { display: inline-flex; align-items: center; gap: 8px; }
+.list li + li::before { content: "/"; opacity: .5; }
+[dir="rtl"] .list li + li::before { content: "\\"; }
+.list a { color: var(--ink-2); }
+.list [aria-current="page"] { color: var(--ink); font-weight: 650; }

@@ -1,0 +1,19 @@
+{
+  "inbox": {
+    "updates": {
+      "dismiss": "Dismiss",
+      "restore": "Restore",
+      "dismissFor": "Dismiss {title}",
+      "restoreFor": "Restore {title}",
+      "dismissFailed": "Could not update this notice",
+      "dismissedMsg": "Dismissed: {title}. It no longer shows in your feed.",
+      "restoredMsg": "Restored: {title}.",
+      "undo": "Undo",
+      "view": "Show",
+      "viewActive": "Active",
+      "viewDismissed": "Dismissed",
+      "dismissedEmptyTitle": "Nothing dismissed",
+      "dismissedEmptyText": "Updates you dismiss appear here, so you can bring them back."
+    }
+  }
+}

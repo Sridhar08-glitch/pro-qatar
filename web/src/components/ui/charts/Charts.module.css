@@ -1,0 +1,16 @@
+.chart { position: relative; width: 100%; }
+.svg { display: block; width: 100%; height: auto; overflow: visible; }
+.axis { stroke: var(--line); stroke-width: 1; }
+.grid { stroke: var(--line); stroke-width: 1; stroke-dasharray: 3 4; }
+.tick { fill: var(--ink-3); font-size: 11px; font-variant-numeric: tabular-nums; font-family: var(--font-ui); }
+.bar { fill: var(--accent); transition: opacity var(--t-fast); cursor: default; }
+.bar:hover, .bar:focus { opacity: .8; outline: none; }
+.barAlt { fill: var(--gold-500); }
+.line { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+.area { fill: var(--accent); opacity: .08; }
+.pt { fill: var(--surface); stroke: var(--accent); stroke-width: 2; cursor: default; }
+.pt:focus { outline: none; stroke-width: 4; }
+.tip { position: absolute; z-index: 5; transform: translate(-50%, -110%); background: var(--ink); color: var(--bg); padding: 6px 10px; border-radius: var(--r-xs); font-size: 12px; font-weight: 600; pointer-events: none; white-space: nowrap; box-shadow: var(--shadow-2); }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 8px; font-size: 12px; color: var(--ink-2); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-inline-end: 6px; }
+.spark { display: inline-block; vertical-align: middle; }

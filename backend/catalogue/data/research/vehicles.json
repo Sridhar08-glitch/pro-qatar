@@ -1,0 +1,1124 @@
+{
+ "category": "vehicles",
+ "retrieved_on": "2026-11-26",
+ "services": [
+  {
+   "id": "dl-new",
+   "official_name": {
+    "en": "Issue a driving licence",
+    "ar": "إصدار رخصة قيادة"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Ministry of Interior - General Directorate of Traffic",
+    "ar": "وزارة الداخلية - الإدارة العامة للمرور"
+   },
+   "status": "active",
+   "channel": "Metrash app / MOI portal / traffic dept with an approved driving school",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Learner's permit (3 months)",
+     "amount_qar": 150,
+     "unit": "per permit",
+     "conditions": "Renewal also 150 (secondary)",
+     "source": 1
+    },
+    {
+     "label": "Driving test",
+     "amount_qar": 50,
+     "unit": "per attempt",
+     "conditions": "",
+     "source": 1
+    },
+    {
+     "label": "Light-vehicle licence, non-Qatari",
+     "amount_qar": 250,
+     "unit": "5 years",
+     "conditions": "Qataris pay 500 for 10 years",
+     "source": 1
+    },
+    {
+     "label": "Heavy vehicle / equipment licence, non-Qatari",
+     "amount_qar": 300,
+     "unit": "5 years",
+     "conditions": "",
+     "source": 1
+    },
+    {
+     "label": "Motorcycle licence, non-Qatari",
+     "amount_qar": 150,
+     "unit": "5 years",
+     "conditions": "",
+     "source": 1
+    },
+    {
+     "label": "Qatar Post delivery",
+     "amount_qar": 20,
+     "unit": "per delivery",
+     "conditions": "Optional (secondary)",
+     "source": 7
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Driving school package",
+     "amount_qar": null,
+     "notes": "Private, varies widely",
+     "source": 4
+    },
+    {
+     "label": "Eye test",
+     "amount_qar": null,
+     "notes": "Reported about 25-50",
+     "source": 6
+    }
+   ],
+   "validity": "5 years non-Qatari, 10 years Qatari",
+   "processing_time": {
+    "official": "Not stated",
+    "typical_days": [
+     4,
+     12
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "qid",
+     "name_en": "Qatar ID",
+     "name_ar": "بطاقة الهوية",
+     "notes": "",
+     "mandatory": true,
+     "source": 4
+    },
+    {
+     "key": "passport",
+     "name_en": "Original passport",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 4
+    },
+    {
+     "key": "sponsor",
+     "name_en": "Sponsor/employer approval letter stating licence type",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 4
+    },
+    {
+     "key": "photo",
+     "name_en": "Colour photos",
+     "name_ar": "",
+     "notes": "Three (secondary)",
+     "mandatory": true,
+     "source": 4
+    },
+    {
+     "key": "eye",
+     "name_en": "Eye test / medical",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 5
+    }
+   ],
+   "steps": [
+    "Enrol at an approved driving school",
+    "Eye test",
+    "Learner permit",
+    "Theory and practical tests",
+    "Licence issue"
+   ],
+   "conditions_and_exceptions": [
+    "Minimum age 18 (light, motorcycle), 21 (heavy, public transport)"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://portal.moi.gov.qa/wps/portal/MOIInternet/departmentcommittees/gatraffic/!ut/p/z1/jY_NDoIwEIQfqdOCpBxrNfwUbQytwF5MT4ZE0YPx-SXEq5U9zSbfzGQYsZ7RFN7jNbzGxxRu8z9QdjnmUDy3MNapWe6Ls9epFMgF6xagUjItObiRJSRU62q3tVoAnNEaP36cwjp_BKB4fMdoQepyVyFpYYomS-YFzUELfQLk5gvEJv4red697zFWH0zJlfc!/?1dmy=&urile=wcm:path:/wcmlib-internet-en/sa-departmentcommittee/generaladministrationoftraffic/c17530",
+     "type": "official",
+     "title": "MOI General Directorate of Traffic - traffic fee schedule (undated page)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 4,
+     "url": "https://www.qatarliving.com/en/article/qatar-driving-license-eligibility-test-costs",
+     "type": "secondary",
+     "title": "Qatar Living - Driving licence 2026 eligibility, tests, costs",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 5,
+     "url": "https://www.zawya.com/en/world/driving-license-in-qatar-list-of-requirements-conditions-and-fees-1116632",
+     "type": "secondary",
+     "title": "Zawya/Peninsula - Driving licence requirements and fees (undated)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 6,
+     "url": "https://www.qatarliving.com/en/article/transfer-driving-licence-home-country-to-qatar",
+     "type": "secondary",
+     "title": "Qatar Living - Transferring a driving licence to Qatar",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Fee schedule is on an official MOI page (undated); process and documents are secondary.",
+   "needs_human_verification": [
+    "Current process and school requirements",
+    "Sponsor letter requirement"
+   ],
+   "changes_vs_catalogue": "Catalogue fee 350 vs official 250 licence + 150 learner permit + 50 per test attempt (about 450 minimum, secondary). Documents: add passport and sponsor letter."
+  },
+  {
+   "id": "dl-renew",
+   "official_name": {
+    "en": "Renew a driving licence",
+    "ar": "تجديد رخصة القيادة"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Ministry of Interior - General Directorate of Traffic",
+    "ar": "وزارة الداخلية - الإدارة العامة للمرور"
+   },
+   "status": "active",
+   "channel": "Metrash / MOI portal / Hukoomi",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Light vehicle, non-Qatari",
+     "amount_qar": 250,
+     "unit": "5 years",
+     "conditions": "Qatari 500 for 10 years",
+     "source": 1
+    },
+    {
+     "label": "Heavy vehicle, non-Qatari",
+     "amount_qar": 300,
+     "unit": "5 years",
+     "conditions": "",
+     "source": 1
+    },
+    {
+     "label": "Motorcycle, non-Qatari",
+     "amount_qar": 150,
+     "unit": "5 years",
+     "conditions": "",
+     "source": 1
+    },
+    {
+     "label": "Public transport permit",
+     "amount_qar": 250,
+     "unit": "per year",
+     "conditions": "Secondary figure",
+     "source": 5
+    },
+    {
+     "label": "Qatar Post delivery",
+     "amount_qar": 20,
+     "unit": "per delivery",
+     "conditions": "",
+     "source": 7
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "5 years non-Qatari",
+   "processing_time": {
+    "official": "Immediate online (typical)",
+    "typical_days": [
+     1,
+     3
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "qid",
+     "name_en": "Qatar ID",
+     "name_ar": "بطاقة الهوية",
+     "notes": "",
+     "mandatory": true,
+     "source": 4
+    },
+    {
+     "key": "licence",
+     "name_en": "Existing licence on record",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 7
+    }
+   ],
+   "steps": [
+    "Log in to Metrash/MOI portal",
+    "Traffic Services - Renew driving licence",
+    "Choose delivery",
+    "Pay"
+   ],
+   "conditions_and_exceptions": [
+    "Renewable from 6 months before expiry or on expiry; civilian light-vehicle licences online"
+   ],
+   "penalties_for_late_renewal": "Not found: confirm grace period and fine",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://portal.moi.gov.qa/wps/portal/MOIInternet/departmentcommittees/gatraffic/!ut/p/z1/jY_NDoIwEIQfqdOCpBxrNfwUbQytwF5MT4ZE0YPx-SXEq5U9zSbfzGQYsZ7RFN7jNbzGxxRu8z9QdjnmUDy3MNapWe6Ls9epFMgF6xagUjItObiRJSRU62q3tVoAnNEaP36cwjp_BKB4fMdoQepyVyFpYYomS-YFzUELfQLk5gvEJv4red697zFWH0zJlfc!/?1dmy=&urile=wcm:path:/wcmlib-internet-en/sa-departmentcommittee/generaladministrationoftraffic/c17530",
+     "type": "official",
+     "title": "MOI General Directorate of Traffic - traffic fee schedule (undated page)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 7,
+     "url": "https://www.qatarliving.com/en/article/how-renew-driving-license-online-qatar",
+     "type": "secondary",
+     "title": "Qatar Living - Renew driving licence online",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Fee is on the official MOI page; process is secondary.",
+   "needs_human_verification": [
+    "Late-renewal penalty",
+    "Eye-test requirement"
+   ],
+   "changes_vs_catalogue": "Catalogue 200 vs official 250. Eye test not confirmed as required for renewal."
+  },
+  {
+   "id": "dl-convert",
+   "official_name": {
+    "en": "Convert a foreign driving licence",
+    "ar": "استبدال رخصة قيادة أجنبية"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Ministry of Interior - General Directorate of Traffic",
+    "ar": "وزارة الداخلية - الإدارة العامة للمرور"
+   },
+   "status": "active",
+   "channel": "MOI e-services / traffic dept",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Licence issue, non-Qatari",
+     "amount_qar": 250,
+     "unit": "5 years",
+     "conditions": "",
+     "source": 1
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Eye test",
+     "amount_qar": null,
+     "notes": "About 25-50 reported",
+     "source": 6
+    },
+    {
+     "label": "Certified translation",
+     "amount_qar": null,
+     "notes": "If licence not in Arabic/English",
+     "source": 6
+    }
+   ],
+   "validity": "5 years",
+   "processing_time": {
+    "official": "Same visit reported",
+    "typical_days": [
+     1,
+     3
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "qid",
+     "name_en": "Qatar ID",
+     "name_ar": "بطاقة الهوية",
+     "notes": "",
+     "mandatory": true,
+     "source": 4
+    },
+    {
+     "key": "licence",
+     "name_en": "Valid foreign licence",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 6
+    },
+    {
+     "key": "eye",
+     "name_en": "Eye test certificate",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 6
+    },
+    {
+     "key": "photo",
+     "name_en": "Photos and passport copy",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 6
+    }
+   ],
+   "steps": [
+    "Check country eligibility",
+    "Submit",
+    "Road test if requested",
+    "Pay and collect"
+   ],
+   "conditions_and_exceptions": [
+    "Direct exchange only for MOI-approved countries; some GCC holders may be tested"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://portal.moi.gov.qa/wps/portal/MOIInternet/departmentcommittees/gatraffic/!ut/p/z1/jY_NDoIwEIQfqdOCpBxrNfwUbQytwF5MT4ZE0YPx-SXEq5U9zSbfzGQYsZ7RFN7jNbzGxxRu8z9QdjnmUDy3MNapWe6Ls9epFMgF6xagUjItObiRJSRU62q3tVoAnNEaP36cwjp_BKB4fMdoQepyVyFpYYomS-YFzUELfQLk5gvEJv4red697zFWH0zJlfc!/?1dmy=&urile=wcm:path:/wcmlib-internet-en/sa-departmentcommittee/generaladministrationoftraffic/c17530",
+     "type": "official",
+     "title": "MOI General Directorate of Traffic - traffic fee schedule (undated page)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 6,
+     "url": "https://www.qatarliving.com/en/article/transfer-driving-licence-home-country-to-qatar",
+     "type": "secondary",
+     "title": "Qatar Living - Transferring a driving licence to Qatar",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Process is secondary only.",
+   "needs_human_verification": [
+    "Approved country list",
+    "Documents"
+   ],
+   "changes_vs_catalogue": "Catalogue 400 vs official 250 issue fee."
+  },
+  {
+   "id": "dl-replace",
+   "official_name": {
+    "en": "Replace a lost or damaged driving licence",
+    "ar": "بدل فاقد/تالف لرخصة القيادة"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Ministry of Interior - General Directorate of Traffic",
+    "ar": "وزارة الداخلية - الإدارة العامة للمرور"
+   },
+   "status": "active",
+   "channel": "Metrash / MOI portal",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Replacement, non-Qatari (5-year licence)",
+     "amount_qar": 250,
+     "unit": "per licence",
+     "conditions": "Secondary; the official fee page is not explicit",
+     "source": 4
+    },
+    {
+     "label": "Qatar Post delivery",
+     "amount_qar": 20,
+     "unit": "per delivery",
+     "conditions": "",
+     "source": 7
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "5 years",
+   "processing_time": {
+    "official": "Not stated",
+    "typical_days": [
+     1,
+     3
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "qid",
+     "name_en": "Qatar ID",
+     "name_ar": "بطاقة الهوية",
+     "notes": "",
+     "mandatory": true,
+     "source": 4
+    }
+   ],
+   "steps": [
+    "Request via Metrash"
+   ],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 4,
+     "url": "https://www.qatarliving.com/en/article/qatar-driving-license-eligibility-test-costs",
+     "type": "secondary",
+     "title": "Qatar Living - Driving licence 2026 eligibility, tests, costs",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 7,
+     "url": "https://www.qatarliving.com/en/article/how-renew-driving-license-online-qatar",
+     "type": "secondary",
+     "title": "Qatar Living - Renew driving licence online",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Secondary only.",
+   "needs_human_verification": [
+    "Official replacement fee"
+   ],
+   "changes_vs_catalogue": "Catalogue 200 vs reported 250."
+  },
+  {
+   "id": "veh-new",
+   "official_name": {
+    "en": "New vehicle registration",
+    "ar": "تسجيل مركبة جديدة"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Ministry of Interior - General Directorate of Traffic",
+    "ar": "وزارة الداخلية - الإدارة العامة للمرور"
+   },
+   "status": "active",
+   "channel": "Metrash / MOI portal / traffic dept / dealer",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Vehicle registration / permit",
+     "amount_qar": 100,
+     "unit": "per registration",
+     "conditions": "",
+     "source": 1
+    },
+    {
+     "label": "Metal number plate",
+     "amount_qar": 100,
+     "unit": "per plate",
+     "conditions": "Two plates normally issued (assumption to confirm)",
+     "source": 1
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Motor insurance",
+     "amount_qar": null,
+     "notes": "Required before registration",
+     "source": 3
+    },
+    {
+     "label": "Customs / dealer charges",
+     "amount_qar": null,
+     "notes": "Not researched",
+     "source": null
+    }
+   ],
+   "validity": "1 year (new private vehicles may get longer at first, secondary)",
+   "processing_time": {
+    "official": "Not stated",
+    "typical_days": [
+     2,
+     5
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "qid",
+     "name_en": "Qatar ID",
+     "name_ar": "بطاقة الهوية",
+     "notes": "",
+     "mandatory": true,
+     "source": 4
+    },
+    {
+     "key": "insurance",
+     "name_en": "Valid insurance",
+     "name_ar": "شهادة التأمين",
+     "notes": "",
+     "mandatory": true,
+     "source": 3
+    },
+    {
+     "key": "purchase",
+     "name_en": "Purchase invoice / customs documents",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 3
+    }
+   ],
+   "steps": [
+    "Insure",
+    "Register via dealer or traffic dept",
+    "Receive registration card and plates"
+   ],
+   "conditions_and_exceptions": [
+    "New private cars are exempt from Fahes for 3 years"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://portal.moi.gov.qa/wps/portal/MOIInternet/departmentcommittees/gatraffic/!ut/p/z1/jY_NDoIwEIQfqdOCpBxrNfwUbQytwF5MT4ZE0YPx-SXEq5U9zSbfzGQYsZ7RFN7jNbzGxxRu8z9QdjnmUDy3MNapWe6Ls9epFMgF6xagUjItObiRJSRU62q3tVoAnNEaP36cwjp_BKB4fMdoQepyVyFpYYomS-YFzUELfQLk5gvEJv4red697zFWH0zJlfc!/?1dmy=&urile=wcm:path:/wcmlib-internet-en/sa-departmentcommittee/generaladministrationoftraffic/c17530",
+     "type": "official",
+     "title": "MOI General Directorate of Traffic - traffic fee schedule (undated page)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 3,
+     "url": "https://www.qatarliving.com/en/article/car-registration-mulkiya-qatar-expats",
+     "type": "secondary",
+     "title": "Qatar Living - Car registration (Mulkiya) 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Official MOI fee page; documents secondary.",
+   "needs_human_verification": [
+    "Plate fees per vehicle type"
+   ],
+   "changes_vs_catalogue": "Catalogue 300 vs official 100 registration + 100 per plate."
+  },
+  {
+   "id": "veh-renew",
+   "official_name": {
+    "en": "Renew vehicle registration (istimara)",
+    "ar": "تجديد استمارة المركبة"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Ministry of Interior - General Directorate of Traffic",
+    "ar": "وزارة الداخلية - الإدارة العامة للمرور"
+   },
+   "status": "active",
+   "channel": "Metrash app / MOI portal / Hukoomi",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Registration fee, private light vehicle",
+     "amount_qar": 100,
+     "unit": "per year",
+     "conditions": "Secondary; Hukoomi says the service itself has no fee and fees differ by vehicle type",
+     "source": 3
+    },
+    {
+     "label": "Qatar Post delivery of the card",
+     "amount_qar": 20,
+     "unit": "per delivery",
+     "conditions": "Hukoomi excerpt",
+     "source": 2
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Fahes inspection",
+     "amount_qar": 150,
+     "notes": "Private car, after the exemption period",
+     "source": 8
+    },
+    {
+     "label": "Motor insurance",
+     "amount_qar": null,
+     "notes": "At least one year",
+     "source": 2
+    }
+   ],
+   "validity": "1 year",
+   "processing_time": {
+    "official": "Immediate online",
+    "typical_days": [
+     1,
+     2
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "fahes",
+     "name_en": "Passed Fahes inspection",
+     "name_ar": "",
+     "notes": "If vehicle is older than 3 years",
+     "mandatory": true,
+     "source": 2
+    },
+    {
+     "key": "insurance",
+     "name_en": "Insurance valid at least one year",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 2
+    },
+    {
+     "key": "fines",
+     "name_en": "No outstanding fines",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 13
+    }
+   ],
+   "steps": [
+    "Inspect",
+    "Insure",
+    "Renew via Metrash",
+    "Pay"
+   ],
+   "conditions_and_exceptions": [
+    "Renewable within 30 days of expiry (secondary); must not be driven when expired"
+   ],
+   "penalties_for_late_renewal": "Not found",
+   "sources": [
+    {
+     "n": 2,
+     "url": "https://hukoomi.gov.qa/en/services/request-to-renew-vehicle-registration",
+     "type": "official",
+     "title": "Hukoomi - Request to renew vehicle registration (HTTP 403 on fetch; content seen in a search excerpt)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 3,
+     "url": "https://www.qatarliving.com/en/article/car-registration-mulkiya-qatar-expats",
+     "type": "secondary",
+     "title": "Qatar Living - Car registration (Mulkiya) 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Documents from an official Hukoomi excerpt; fee secondary.",
+   "needs_human_verification": [
+    "Exact annual fee per category",
+    "Late fine"
+   ],
+   "changes_vs_catalogue": "Catalogue 150 vs 100 plus insurance and inspection."
+  },
+  {
+   "id": "veh-transfer",
+   "official_name": {
+    "en": "Vehicle ownership transfer",
+    "ar": "نقل ملكية مركبة"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Ministry of Interior - General Directorate of Traffic",
+    "ar": "وزارة الداخلية - الإدارة العامة للمرور"
+   },
+   "status": "online_only",
+   "channel": "Metrash app (seller initiates, buyer accepts) / traffic dept",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Ownership transfer",
+     "amount_qar": 100,
+     "unit": "per transfer",
+     "conditions": "MOI fee page; secondary reports 150-200",
+     "source": 1
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Insurance in buyer's name",
+     "amount_qar": null,
+     "notes": "",
+     "source": 12
+    }
+   ],
+   "validity": "New registration issued",
+   "processing_time": {
+    "official": "Same day",
+    "typical_days": [
+     1,
+     3
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "qid",
+     "name_en": "Qatar ID",
+     "name_ar": "بطاقة الهوية",
+     "notes": "",
+     "mandatory": true,
+     "source": 4
+    },
+    {
+     "key": "istimara",
+     "name_en": "Registration card",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 12
+    },
+    {
+     "key": "insurance",
+     "name_en": "Buyer insurance",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 12
+    },
+    {
+     "key": "fahes",
+     "name_en": "Valid Fahes if due",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": false,
+     "source": 12
+    }
+   ],
+   "steps": [
+    "Seller submits request in Metrash",
+    "Buyer accepts and pays",
+    "New registration issued electronically"
+   ],
+   "conditions_and_exceptions": [
+    "Blocked if fines unpaid or registration expired"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://portal.moi.gov.qa/wps/portal/MOIInternet/departmentcommittees/gatraffic/!ut/p/z1/jY_NDoIwEIQfqdOCpBxrNfwUbQytwF5MT4ZE0YPx-SXEq5U9zSbfzGQYsZ7RFN7jNbzGxxRu8z9QdjnmUDy3MNapWe6Ls9epFMgF6xagUjItObiRJSRU62q3tVoAnNEaP36cwjp_BKB4fMdoQepyVyFpYYomS-YFzUELfQLk5gvEJv4red697zFWH0zJlfc!/?1dmy=&urile=wcm:path:/wcmlib-internet-en/sa-departmentcommittee/generaladministrationoftraffic/c17530",
+     "type": "official",
+     "title": "MOI General Directorate of Traffic - traffic fee schedule (undated page)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 11,
+     "url": "https://thepeninsulaqatar.com/article/30/07/2025/metrash-enhances-vehicle-ownership-transfer-with-faster-process",
+     "type": "secondary",
+     "title": "The Peninsula - Metrash ownership transfer (30 Jul 2025)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 12,
+     "url": "https://www.qatarliving.com/en/article/qatar-vehicle-ownership-transfer-buyers-sellers",
+     "type": "secondary",
+     "title": "Qatar Living - Vehicle ownership transfer",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Official fee; process from 2025 press.",
+   "needs_human_verification": [
+    "Whether 100 is still current"
+   ],
+   "changes_vs_catalogue": "Catalogue 250 vs official 100."
+  },
+  {
+   "id": "veh-inspect",
+   "official_name": {
+    "en": "Technical vehicle inspection (Fahes)",
+    "ar": "الفحص الفني للمركبات (فحص)"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Ministry of Interior - General Directorate of Traffic",
+    "ar": "وزارة الداخلية - الإدارة العامة للمرور"
+   },
+   "status": "active",
+   "channel": "Fahes stations (Woqod Vehicle Inspection); booking via Woqod app at 3 stations",
+   "applicant": "individual",
+   "government_fees": [],
+   "third_party_fees": [
+    {
+     "label": "Private passenger car",
+     "amount_qar": 150,
+     "notes": "Secondary 2025-26; doubled from 75 on 1 Jul 2018",
+     "source": 8
+    },
+    {
+     "label": "Light vehicle (taxi/transport up to 3t)",
+     "amount_qar": 160,
+     "notes": "",
+     "source": 8
+    },
+    {
+     "label": "Motorcycle",
+     "amount_qar": 100,
+     "notes": "",
+     "source": 8
+    },
+    {
+     "label": "Heavy vehicle over 3t",
+     "amount_qar": 250,
+     "notes": "",
+     "source": 8
+    },
+    {
+     "label": "Trailer / equipment",
+     "amount_qar": 300,
+     "notes": "",
+     "source": 8
+    }
+   ],
+   "validity": "Report valid 30 days",
+   "processing_time": {
+    "official": "On the day",
+    "typical_days": [
+     1,
+     1
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "istimara",
+     "name_en": "Registration card",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 8
+    },
+    {
+     "key": "card",
+     "name_en": "Debit/credit card; cash not accepted",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 8
+    }
+   ],
+   "steps": [
+    "Book if at Mesaimeer, Wadi Al Banat or Al Wakra",
+    "Inspect",
+    "Retest if failed"
+   ],
+   "conditions_and_exceptions": [
+    "First retest free (secondary)",
+    "New private cars exempt for 3 years"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 8,
+     "url": "https://www.dohaguides.com/fahes-vehicle-inspection-in-qatar",
+     "type": "secondary",
+     "title": "Doha Guides - Fahes inspection guide (2025)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 9,
+     "url": "https://www.qatarliving.com/en/article/qatar-vehicle-inspection-fihris",
+     "type": "secondary",
+     "title": "Qatar Living - Fahes inspection 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 10,
+     "url": "https://qatar-tribune.com/article/130422/FIRSTPAGE/Fahes-doubles-vehicle-inspection-fee-from-July-1",
+     "type": "secondary",
+     "title": "Qatar Tribune - Fahes fee doubled to 150 from 1 Jul 2018",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Fee consistent across three secondary sources; no official Fahes/MOI fee page found.",
+   "needs_human_verification": [
+    "Official fee list",
+    "Booking process"
+   ],
+   "changes_vs_catalogue": "Fee is paid to the inspection operator, not MOI. Catalogue 80 vs 150."
+  },
+  {
+   "id": "fines",
+   "official_name": {
+    "en": "Traffic fines inquiry and payment",
+    "ar": "الاستعلام عن المخالفات وسدادها"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Ministry of Interior - General Directorate of Traffic",
+    "ar": "وزارة الداخلية - الإدارة العامة للمرور"
+   },
+   "status": "active",
+   "channel": "Metrash / MOI portal / traffic dept",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Fine amount per violation",
+     "amount_qar": null,
+     "unit": "per violation",
+     "conditions": "Shown in the MOI system; examples 500 seat belt, 1,000 disabled parking (secondary)",
+     "source": 13
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Not applicable",
+   "processing_time": {
+    "official": "Immediate",
+    "typical_days": [
+     1,
+     1
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "qid",
+     "name_en": "Qatar ID",
+     "name_ar": "بطاقة الهوية",
+     "notes": "",
+     "mandatory": true,
+     "source": 4
+    }
+   ],
+   "steps": [
+    "Log in to Metrash",
+    "Traffic Services - Violations",
+    "Pay"
+   ],
+   "conditions_and_exceptions": [
+    "50% discount on selected violations paid within one month",
+    "Unpaid over 12 months may go to prosecution (MOI, July 2026, press)"
+   ],
+   "penalties_for_late_renewal": "See conditions",
+   "sources": [
+    {
+     "n": 13,
+     "url": "https://www.qatarliving.com/en/article/traffic-fines-qatar-violations-costs-payment",
+     "type": "secondary",
+     "title": "Qatar Living - Traffic fines in Qatar",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 15,
+     "url": "https://www.thepeninsulaqatar.com/article/09/07/2026/moi-urges-timely-payment-of-traffic-fines-to-avoid-legal-action",
+     "type": "secondary",
+     "title": "The Peninsula - MOI urges timely payment of fines (9 Jul 2026; seen via search list only)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Secondary and press only.",
+   "needs_human_verification": [
+    "Which violations get the discount"
+   ],
+   "changes_vs_catalogue": "No government service fee beyond the fine."
+  },
+  {
+   "id": "fleet-renew",
+   "official_name": {
+    "en": "Company fleet registration renewal (per vehicle)",
+    "ar": "تجديد استمارات مركبات الشركة"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Ministry of Interior - General Directorate of Traffic",
+    "ar": "وزارة الداخلية - الإدارة العامة للمرور"
+   },
+   "status": "active",
+   "channel": "Metrash business / MOI portal",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Registration per vehicle (check category)",
+     "amount_qar": null,
+     "unit": "per vehicle",
+     "conditions": "Private 100 (secondary)",
+     "source": 3
+    },
+    {
+     "label": "Commercial number plates",
+     "amount_qar": 500,
+     "unit": "per year",
+     "conditions": "MOI fee page",
+     "source": 1
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Fahes inspection",
+     "amount_qar": null,
+     "notes": "By category, see veh-inspect",
+     "source": 8
+    }
+   ],
+   "validity": "1 year",
+   "processing_time": {
+    "official": "Not stated",
+    "typical_days": [
+     2,
+     6
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "fahes",
+     "name_en": "Inspection",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 2
+    },
+    {
+     "key": "insurance",
+     "name_en": "Insurance",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 2
+    }
+   ],
+   "steps": [
+    "Renew per vehicle"
+   ],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://portal.moi.gov.qa/wps/portal/MOIInternet/departmentcommittees/gatraffic/!ut/p/z1/jY_NDoIwEIQfqdOCpBxrNfwUbQytwF5MT4ZE0YPx-SXEq5U9zSbfzGQYsZ7RFN7jNbzGxxRu8z9QdjnmUDy3MNapWe6Ls9epFMgF6xagUjItObiRJSRU62q3tVoAnNEaP36cwjp_BKB4fMdoQepyVyFpYYomS-YFzUELfQLk5gvEJv4red697zFWH0zJlfc!/?1dmy=&urile=wcm:path:/wcmlib-internet-en/sa-departmentcommittee/generaladministrationoftraffic/c17530",
+     "type": "official",
+     "title": "MOI General Directorate of Traffic - traffic fee schedule (undated page)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://hukoomi.gov.qa/en/services/request-to-renew-vehicle-registration",
+     "type": "official",
+     "title": "Hukoomi - Request to renew vehicle registration (HTTP 403 on fetch; content seen in a search excerpt)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Combination of one official fee and generic renewal rules.",
+   "needs_human_verification": [
+    "Company route and per-category fees"
+   ],
+   "changes_vs_catalogue": "Fee depends on category; no bulk rate found."
+  }
+ ],
+ "missing_services": [],
+ "catalogue_corrections": [
+  "Metrash2 was replaced by the redesigned Metrash app (secondary)",
+  "Fahes fees are paid to the inspection operator",
+  "Official MOI fees are lower than catalogue samples"
+ ]
+}

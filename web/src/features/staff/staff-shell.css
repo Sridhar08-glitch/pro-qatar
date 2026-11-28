@@ -1,0 +1,20 @@
+/* Staff console shell fit: the demo's admin density (232px rail, 54px top bar, 24px content gutter, 13.5px base) on top of the shared DashboardShell.
+   Scoped by the shell's data-area attribute, so no other app is affected. Logical properties only. */
+[data-area="staff"] { --sidebar-w: 232px; --topbar-h: 54px; font-size: 13.5px; line-height: 1.45; }
+[data-area="staff"] > aside { padding: 14px 10px 12px; }
+[data-area="staff"] > div > header { padding-inline: 20px; gap: 8px; }
+[data-area="staff"] > div > main { max-width: 1680px; padding: 20px 24px 28px; }
+@media (pointer: fine) {
+  [data-area="staff"] > aside nav a { min-height: 34px; border-radius: 9px; font-size: 13.5px; font-weight: 550; padding-inline: 10px; }
+  [data-area="staff"] > div > header > button[type="button"]:not(:first-child) { min-height: 36px; border-radius: 10px; max-width: 420px; }
+}
+@media (max-width: 1100px) { [data-area="staff"] > div > main { padding: 16px 14px 24px; } }
+
+/* dark: the demo keeps the maroon rail */
+:root[data-theme="dark"] [data-area="staff"] > aside { background: linear-gradient(180deg, #2a0612, #3b0b1b); border-inline-end-color: rgba(255, 255, 255, .1); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) [data-area="staff"] > aside { background: linear-gradient(180deg, #2a0612, #3b0b1b); border-inline-end-color: rgba(255, 255, 255, .1); } }
+:root[data-theme="dark"] [data-area="staff"] > aside nav a, :root[data-theme="dark"] [data-area="staff"] > aside nav h2, :root[data-theme="dark"] [data-area="staff"] > aside nav div { color: #e6d6dc; }
+/* the hidden-on-desktop menu button must not take space in the top bar */
+@media (min-width: 1024px) { [data-area="staff"] > div > header > button:first-child { display: none; } }
+/* demo density for row actions with a mouse (touch keeps the 44px targets) */
+@media (pointer: fine) { [data-area="staff"] td button, [data-area="staff"] td [role="button"] { min-height: 30px; } }

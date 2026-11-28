@@ -1,0 +1,746 @@
+{
+ "category": "tax",
+ "retrieved_on": "2026-11-26",
+ "access_note": "Dhareeba requires login, and Hukoomi returned 403 to automated fetch. Tax rules are largely cross-checked from firm alerts.",
+ "services": [
+  {
+   "id": "tax-reg",
+   "official_name": {
+    "en": "Tax registration and tax card (Dhareeba self-registration)",
+    "ar": "التسجيل الضريبي والبطاقة الضريبية"
+   },
+   "authority": "GTA",
+   "authority_current_name": {
+    "en": "General Tax Authority",
+    "ar": "الهيئة العامة للضرائب"
+   },
+   "status": "online_only",
+   "channel": "Dhareeba portal (dhareeba.gov.qa); not available through Metrash2 or Hukoomi",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Tax registration / tax card",
+     "amount_qar": null,
+     "unit": "-",
+     "conditions": "No fee found; not stated as free either",
+     "source": 2
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Tax card kept active while the entity operates (renewal not found)",
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration",
+     "name_ar": "السجل التجاري",
+     "notes": null,
+     "mandatory": true,
+     "source": 2
+    },
+    {
+     "key": "licence",
+     "name_en": "Commercial licence(s)",
+     "name_ar": "الرخصة التجارية",
+     "notes": null,
+     "mandatory": true,
+     "source": 2
+    },
+    {
+     "key": "contracts",
+     "name_en": "Contracts proving activity and location",
+     "name_ar": "عقود تثبت النشاط والموقع",
+     "notes": null,
+     "mandatory": true,
+     "source": 2
+    },
+    {
+     "key": "address",
+     "name_en": "Establishment address documents",
+     "name_ar": "مستندات العنوان",
+     "notes": null,
+     "mandatory": true,
+     "source": 2
+    }
+   ],
+   "steps": [
+    "Log in to Dhareeba through the National Authentication System with QID",
+    "Choose Self-Registration and complete establishment, activity, address, contact, tax and accounting-period data",
+    "Upload supporting documents",
+    "Submit for GTA approval; TIN and tax card issued after approval"
+   ],
+   "conditions_and_exceptions": [
+    "Secondary guide: register within 60 days of CR/licence or first taxable income, and apply for the tax card within 30 days; unresolved",
+    "Drafts can be saved and resumed"
+   ],
+   "penalties_for_late_renewal": "Fixed penalties under Income Tax Law No. 24 of 2018 for late registration; amounts not verified. The GTA 100% penalty exemption initiative ran 1 Mar 2025 to 31 Dec 2025 and is no longer open as far as found",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://gta.gov.qa/en",
+     "type": "official",
+     "title": "General Tax Authority home page (tax types, Dhareeba portal, call centre 16565)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://www.qatarliving.com/en/article/dhareeba-tax-portal-qatar-registration-filing-guide",
+     "type": "secondary",
+     "title": "Qatar Living: Dhareeba registration and filing guide (steps, 60/30-day deadlines, no Dhareeba service in Metrash2/Hukoomi)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 8,
+     "url": "https://thepeninsulaqatar.com/article/01/09/2025/general-tax-authority-extends-deadline-for-financial-penalty-exemption-initiative-until-dec-31",
+     "type": "secondary",
+     "title": "The Peninsula: GTA extends penalty exemption initiative to 31 Dec 2025",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "GTA home page confirms Dhareeba and authority; registration steps and deadlines come from a secondary guide. Dhareeba is a login-only portal, so fee and form details cannot be seen without an account.",
+   "needs_human_verification": [
+    "Official document list on Dhareeba",
+    "Registration deadline: guide gives both 60 days and 30 days (apply) - confirm which applies",
+    "Whether any fee applies (none found)"
+   ],
+   "changes_vs_catalogue": "No government fee found, unlike the catalogue's implied paid step; the work is document upload and approval. Late registration carries penalties (waiver initiative ended 31 Dec 2025)."
+  },
+  {
+   "id": "tax-return",
+   "official_name": {
+    "en": "Annual income tax return filing (Dhareeba)",
+    "ar": "الإقرار الضريبي السنوي"
+   },
+   "authority": "GTA",
+   "authority_current_name": {
+    "en": "General Tax Authority",
+    "ar": "الهيئة العامة للضرائب"
+   },
+   "status": "online_only",
+   "channel": "Dhareeba portal",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Filing of annual tax return",
+     "amount_qar": null,
+     "unit": "per return",
+     "conditions": "No fee found; tax payable is a tax, not a service fee, due on the filing date",
+     "source": 3
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Annual",
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "fin",
+     "name_en": "Financial statements (audited when thresholds met; prepared in Arabic, IFRS)",
+     "name_ar": "القوائم المالية",
+     "notes": "Audit if capital over QR200,000, income over QR500,000, or head office outside Qatar",
+     "mandatory": true,
+     "source": 3
+    },
+    {
+     "key": "cr",
+     "name_en": "Commercial registration / tax card details",
+     "name_ar": "السجل التجاري",
+     "notes": null,
+     "mandatory": true,
+     "source": 3
+    }
+   ],
+   "steps": [
+    "Prepare financial statements (audited if thresholds met)",
+    "File the return on Dhareeba within four months of year-end (30 April for December year-end)",
+    "Pay tax by the same date"
+   ],
+   "conditions_and_exceptions": [
+    "FY2025 deadline extended from 30 April to 30 June 2026 (petroleum and petrochemical companies excluded); applies to tax-exempt, GCC-owned and charitable entities too",
+    "Records kept in Qatar for ten years",
+    "GTA preparing XBRL submission of audited statements (secondary)",
+    "Pillar Two (global minimum tax) registration opened on Dhareeba in Aug 2026 for in-scope groups"
+   ],
+   "penalties_for_late_renewal": "Late filing and late payment penalties under the Income Tax Law; amounts not verified",
+   "sources": [
+    {
+     "n": 3,
+     "url": "https://taxsummaries.pwc.com/Qatar/Corporate/Tax-administration",
+     "type": "secondary",
+     "title": "PwC Tax Summaries: Qatar tax administration (4-month return, audit thresholds, 10-year records)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 4,
+     "url": "https://qna.org.qa/en/News-Area/News/2026-4/22/gta-extends-2025-tax-return-submission-deadline-until-june-30",
+     "type": "official",
+     "title": "QNA (state news agency), 22 Apr 2026: GTA extends FY2025 return deadline to 30 June 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 5,
+     "url": "https://www.deloitte.com/middle-east/en/services/tax/perspectives/qatar-gta-extends-tax-filing-deadline-to-30-june-2026.html",
+     "type": "secondary",
+     "title": "Deloitte: GTA extends tax filing deadline to 30 June 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 9,
+     "url": "https://www.pwc.com/m1/en/tax/documents/2026/gta-xbrl-financial-statements.pdf",
+     "type": "secondary",
+     "title": "PwC (2026): GTA XBRL requirement for audited financial statements",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 16,
+     "url": "https://www.ey.com/en_gl/tax-alerts/qatar-enacts-new-income-tax-law",
+     "type": "secondary",
+     "title": "EY: Qatar enacts new income tax law (Law 24 of 2018), penalties background",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "FY2025 extension to 30 June 2026 reported by QNA (state agency) and Deloitte; four-month rule and audit thresholds from PwC. GTA page not opened for return rules.",
+   "needs_human_verification": [
+    "Normal filing deadline for FY2026 (expected 30 April 2027 unless announced otherwise)",
+    "Late-filing penalty amount (a business listing says QR500/day up to QR180,000: not reliable)",
+    "XBRL requirement for audited statements"
+   ],
+   "changes_vs_catalogue": "No government filing fee found. Deadline details and audit rule added; the catalogue's 3-10 days is the service time, not the legal deadline."
+  },
+  {
+   "id": "wht",
+   "official_name": {
+    "en": "Withholding tax declaration (Dhareeba)",
+    "ar": "إقرار الضريبة المقتطعة"
+   },
+   "authority": "GTA",
+   "authority_current_name": {
+    "en": "General Tax Authority",
+    "ar": "الهيئة العامة للضرائب"
+   },
+   "status": "online_only",
+   "channel": "Dhareeba portal",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Withholding tax declaration filing",
+     "amount_qar": null,
+     "unit": "per declaration",
+     "conditions": "No filing fee found; the tax itself is 5% on qualifying payments to non-residents (secondary)",
+     "source": 7
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": "Same-day online submission (not stated officially)",
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "fin",
+     "name_en": "Payment/contract details and contract acknowledgment reference from Dhareeba",
+     "name_ar": "بيانات العقد",
+     "notes": null,
+     "mandatory": true,
+     "source": 6
+    }
+   ],
+   "steps": [
+    "Report the contract on Dhareeba (contract reporting section)",
+    "File the declaration with the contract references and pay by the 16th of the month after payment"
+   ],
+   "conditions_and_exceptions": [
+    "Applies when paying non-resident suppliers for services used in Qatar, royalties and similar (secondary)"
+   ],
+   "penalties_for_late_renewal": "Late payment 2% per month up to 100% of tax, per a secondary source: unverified",
+   "sources": [
+    {
+     "n": 6,
+     "url": "https://kpmg.com/us/en/taxnewsflash/news/2025/11/tnf-qatar-change-to-withholding-tax-declaration-process-via-tax-portal.html",
+     "type": "secondary",
+     "title": "KPMG (Nov 2025): WHT declarations must be linked to contracts reported on Dhareeba",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 7,
+     "url": "https://taxsummaries.pwc.com/qatar/corporate/withholding-taxes",
+     "type": "secondary",
+     "title": "PwC Tax Summaries: Qatar withholding taxes (5%; due 16th of following month)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Rate, 16th-of-month deadline and the Nov 2025 contract-linking change come from PwC and KPMG; GTA page not opened.",
+   "needs_human_verification": [
+    "Whether the 16th-of-next-month deadline is unchanged in 2026",
+    "Current rate list (5% unified per PwC; older 7% reportedly removed)",
+    "Contract reporting steps on Dhareeba"
+   ],
+   "changes_vs_catalogue": "Add: since Nov 2025 each WHT declaration must reference the contract already reported on Dhareeba (contract acknowledgment reference plus own contract reference)."
+  },
+  {
+   "id": "audit",
+   "official_name": {
+    "en": "Audited financial statements (licensed external auditor)",
+    "ar": "القوائم المالية المدققة"
+   },
+   "authority": "PRO",
+   "authority_current_name": {
+    "en": "Private auditor (no government fee); GTA receives the statements via Dhareeba",
+    "ar": "مدقق حسابات مرخص"
+   },
+   "status": "active",
+   "channel": "Private audit firm; filed on Dhareeba",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Government fee",
+     "amount_qar": 0,
+     "unit": "-",
+     "conditions": "None; third-party audit fee set by the auditor",
+     "source": 3
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "fin",
+     "name_en": "Trial balance and books of account",
+     "name_ar": "ميزان المراجعة والدفاتر",
+     "notes": "Practice",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "bank",
+     "name_en": "Bank statements and confirmations",
+     "name_ar": "كشوف حساب",
+     "notes": "Practice",
+     "mandatory": true,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Appoint a licensed auditor",
+    "Audit under IFRS, report in Arabic",
+    "Upload with the tax return"
+   ],
+   "conditions_and_exceptions": [
+    "Audit required if capital exceeds QR200,000, total income exceeds QR500,000, or head office is abroad (PwC)"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 3,
+     "url": "https://taxsummaries.pwc.com/Qatar/Corporate/Tax-administration",
+     "type": "secondary",
+     "title": "PwC Tax Summaries: Qatar tax administration (4-month return, audit thresholds, 10-year records)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 9,
+     "url": "https://www.pwc.com/m1/en/tax/documents/2026/gta-xbrl-financial-statements.pdf",
+     "type": "secondary",
+     "title": "PwC (2026): GTA XBRL requirement for audited financial statements",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Audit thresholds are from PwC; auditor fees are private and not researched.",
+   "needs_human_verification": [
+    "Current audit thresholds and the foreign-shareholder rule (QR1m capital or QR5m income per a secondary snippet)",
+    "GTA XBRL format deadline"
+   ],
+   "changes_vs_catalogue": "Not a government service; no government fee. Add legal triggers and XBRL note."
+  },
+  {
+   "id": "grsia",
+   "official_name": {
+    "en": "Social insurance registration and contributions for Qatari employees (GRSIA, brand Daman)",
+    "ar": "التسجيل في التأمينات الاجتماعية للموظفين القطريين"
+   },
+   "authority": "GRSIA",
+   "authority_current_name": {
+    "en": "General Retirement and Social Insurance Authority, now branded Daman",
+    "ar": "الهيئة العامة للتقاعد والتأمينات الاجتماعية (ضمان)"
+   },
+   "status": "renamed",
+   "channel": "Daman / GRSIA e-services (daman.gov.qa); Basher service on Hukoomi for registering national workforce",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Registration of employer / Qatari employee",
+     "amount_qar": null,
+     "unit": "-",
+     "conditions": "No fee found",
+     "source": 12
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration",
+     "name_ar": "السجل التجاري",
+     "notes": "Assumed from catalogue; not verified on official page",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "contract",
+     "name_en": "Employment contract with monthly wage",
+     "name_ar": "عقد العمل",
+     "notes": "Private-sector contracts must show monthly wage plus allowances (Daman excerpt)",
+     "mandatory": true,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Employer registers via GRSIA/Daman and the Basher service",
+    "Register Qatari employees with wage-based contributions",
+    "Pay monthly contributions (employer 14%, employee 7% per secondary source) and update data within 30 days of changes"
+   ],
+   "conditions_and_exceptions": [
+    "Qatari nationals only; expatriate workers not covered",
+    "Contribution wage reported capped at QR100,000 (secondary)"
+   ],
+   "penalties_for_late_renewal": "Late contribution penalties are calculated by the authority; rate not found",
+   "sources": [
+    {
+     "n": 10,
+     "url": "https://qna.org.qa/en/News-Area/News/2025-11/30/grsia-unveils-new-corporate-identity-daman-to-empower-retirees-enhance-social-insurance-services",
+     "type": "official",
+     "title": "QNA, 30 Nov 2025: GRSIA unveils new corporate identity 'Daman'",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 11,
+     "url": "https://www.grsia.gov.qa/en",
+     "type": "official",
+     "title": "grsia.gov.qa: returns HTTP 301 redirect to daman.gov.qa (observed 26 Nov 2026)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 12,
+     "url": "https://hukoomi.gov.qa/en/services/service-of-registering-procedures-for-employing-national-workforce-in-the-private-sector-basher",
+     "type": "official",
+     "title": "Hukoomi: Basher service, registering procedures for employing national workforce in the private sector (title only, from search)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 13,
+     "url": "https://www.zoho.com/en-qa/payroll/help/employer/social-security/grsia.html",
+     "type": "secondary",
+     "title": "Zoho Payroll Qatar: GRSIA contributions (employer 14%, employee 7%)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Rebranding confirmed by QNA (state news) and a live 301 redirect from grsia.gov.qa to daman.gov.qa; contribution rates only from secondary payroll sources; the Daman page /en returned 404 so the employer pages were not read.",
+   "needs_human_verification": [
+    "Official employer registration steps and forms on daman.gov.qa",
+    "Contribution rates (14% employer, 7% employee per Zoho) and wage cap QR100,000",
+    "Whether the legal name changed or only the brand"
+   ],
+   "changes_vs_catalogue": "Authority is now presented as Daman (30 Nov 2025) with grsia.gov.qa redirecting. Registration applies only to Qatari staff; expatriates are not covered."
+  },
+  {
+   "id": "bank-intro",
+   "official_name": {
+    "en": "Company bank account opening support",
+    "ar": "دعم فتح حساب بنكي للشركة"
+   },
+   "authority": "PRO",
+   "authority_current_name": {
+    "en": "Commercial bank (regulated by Qatar Central Bank)",
+    "ar": "بنك تجاري"
+   },
+   "status": "active",
+   "channel": "Bank branch / bank digital onboarding",
+   "applicant": "company",
+   "government_fees": [],
+   "third_party_fees": [
+    {
+     "label": "Minimum opening deposit (QNB SME, secondary)",
+     "amount_qar": 30000,
+     "unit": "deposit, not a fee",
+     "conditions": "Bank-specific",
+     "source": 15
+    }
+   ],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration (Arabic) and English trade name proof",
+     "name_ar": "السجل التجاري",
+     "notes": null,
+     "mandatory": true,
+     "source": 14
+    },
+    {
+     "key": "moa",
+     "name_en": "Articles / memorandum of association",
+     "name_ar": "عقد التأسيس",
+     "notes": null,
+     "mandatory": true,
+     "source": 15
+    },
+    {
+     "key": "owner",
+     "name_en": "QID and passports of owners, directors, signatories",
+     "name_ar": "هويات وجوازات المفوضين",
+     "notes": null,
+     "mandatory": true,
+     "source": 15
+    },
+    {
+     "key": "resolution",
+     "name_en": "Board resolution on account and signatories",
+     "name_ar": "قرار مجلس الإدارة",
+     "notes": null,
+     "mandatory": false,
+     "source": 15
+    },
+    {
+     "key": "forms",
+     "name_en": "Tax residency self-certification and FATCA forms, signature cards",
+     "name_ar": "نماذج الامتثال",
+     "notes": null,
+     "mandatory": true,
+     "source": 14
+    }
+   ],
+   "steps": [
+    "Submit KYC pack to the bank",
+    "Bank due diligence",
+    "Account activation"
+   ],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 14,
+     "url": "https://qnb.com/sites/qnb/qnbqatar/page/en/encorporateaccount.html",
+     "type": "official",
+     "title": "QNB corporate account page (bank, not government; document basics)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 15,
+     "url": "https://www.qatarliving.com/en/article/corporate-banking-startups-qatar-account-types-minimum-balances",
+     "type": "secondary",
+     "title": "Qatar Living: corporate banking for startups (QNB SME minimum deposit QR30,000)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Only generic bank requirements seen; no government fee exists; bank rules vary and were not individually verified.",
+   "needs_human_verification": [
+    "Each bank's current document list",
+    "Minimum deposit and monthly fees",
+    "Whether tax card is requested"
+   ],
+   "changes_vs_catalogue": "Not a government service; no government fee. Typical documents added below."
+  }
+ ],
+ "missing_services": [
+  {
+   "id": "pillar-two-registration",
+   "note": "GTA opened Pillar Two / global minimum tax registration and notification on Dhareeba in Aug 2026 (Deloitte, EY, PwC, KPMG alerts). In-scope multinational groups must act within roughly three months.",
+   "source": null
+  },
+  {
+   "id": "contract-reporting",
+   "note": "Dhareeba contract reporting (needed for withholding tax declarations since Nov 2025).",
+   "source": 6
+  },
+  {
+   "id": "penalty-waiver",
+   "note": "GTA 100% penalty exemption initiative ran 1 Mar-31 Dec 2025; ended unless re-announced.",
+   "source": 8
+  },
+  {
+   "id": "xbrl-filing",
+   "note": "XBRL submission of audited statements on a dedicated platform via Dhareeba is planned.",
+   "source": 9
+  }
+ ],
+ "catalogue_corrections": [
+  "GTA site: gta.gov.qa; return and registration portal: dhareeba.gov.qa. Dhareeba is not available in Metrash2 or Hukoomi (secondary guide).",
+  "GRSIA now trades as Daman (30 Nov 2025); grsia.gov.qa redirects to daman.gov.qa. Rename catalogue label to 'GRSIA (Daman)'.",
+  "'audit' and 'bank-intro' carry authority 'PRO' in the catalogue; neither has a government fee.",
+  "FY2025 return deadline was extended to 30 June 2026; the base rule is four months after year-end.",
+  "WHT declarations must now carry contract reference numbers (Nov 2025)."
+ ],
+ "sources_index": [
+  {
+   "n": 1,
+   "url": "https://gta.gov.qa/en",
+   "type": "official",
+   "title": "General Tax Authority home page (tax types, Dhareeba portal, call centre 16565)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 2,
+   "url": "https://www.qatarliving.com/en/article/dhareeba-tax-portal-qatar-registration-filing-guide",
+   "type": "secondary",
+   "title": "Qatar Living: Dhareeba registration and filing guide (steps, 60/30-day deadlines, no Dhareeba service in Metrash2/Hukoomi)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 3,
+   "url": "https://taxsummaries.pwc.com/Qatar/Corporate/Tax-administration",
+   "type": "secondary",
+   "title": "PwC Tax Summaries: Qatar tax administration (4-month return, audit thresholds, 10-year records)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 4,
+   "url": "https://qna.org.qa/en/News-Area/News/2026-4/22/gta-extends-2025-tax-return-submission-deadline-until-june-30",
+   "type": "official",
+   "title": "QNA (state news agency), 22 Apr 2026: GTA extends FY2025 return deadline to 30 June 2026",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 5,
+   "url": "https://www.deloitte.com/middle-east/en/services/tax/perspectives/qatar-gta-extends-tax-filing-deadline-to-30-june-2026.html",
+   "type": "secondary",
+   "title": "Deloitte: GTA extends tax filing deadline to 30 June 2026",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 6,
+   "url": "https://kpmg.com/us/en/taxnewsflash/news/2025/11/tnf-qatar-change-to-withholding-tax-declaration-process-via-tax-portal.html",
+   "type": "secondary",
+   "title": "KPMG (Nov 2025): WHT declarations must be linked to contracts reported on Dhareeba",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 7,
+   "url": "https://taxsummaries.pwc.com/qatar/corporate/withholding-taxes",
+   "type": "secondary",
+   "title": "PwC Tax Summaries: Qatar withholding taxes (5%; due 16th of following month)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 8,
+   "url": "https://thepeninsulaqatar.com/article/01/09/2025/general-tax-authority-extends-deadline-for-financial-penalty-exemption-initiative-until-dec-31",
+   "type": "secondary",
+   "title": "The Peninsula: GTA extends penalty exemption initiative to 31 Dec 2025",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 9,
+   "url": "https://www.pwc.com/m1/en/tax/documents/2026/gta-xbrl-financial-statements.pdf",
+   "type": "secondary",
+   "title": "PwC (2026): GTA XBRL requirement for audited financial statements",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 10,
+   "url": "https://qna.org.qa/en/News-Area/News/2025-11/30/grsia-unveils-new-corporate-identity-daman-to-empower-retirees-enhance-social-insurance-services",
+   "type": "official",
+   "title": "QNA, 30 Nov 2025: GRSIA unveils new corporate identity 'Daman'",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 11,
+   "url": "https://www.grsia.gov.qa/en",
+   "type": "official",
+   "title": "grsia.gov.qa: returns HTTP 301 redirect to daman.gov.qa (observed 26 Nov 2026)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 12,
+   "url": "https://hukoomi.gov.qa/en/services/service-of-registering-procedures-for-employing-national-workforce-in-the-private-sector-basher",
+   "type": "official",
+   "title": "Hukoomi: Basher service, registering procedures for employing national workforce in the private sector (title only, from search)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 13,
+   "url": "https://www.zoho.com/en-qa/payroll/help/employer/social-security/grsia.html",
+   "type": "secondary",
+   "title": "Zoho Payroll Qatar: GRSIA contributions (employer 14%, employee 7%)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 14,
+   "url": "https://qnb.com/sites/qnb/qnbqatar/page/en/encorporateaccount.html",
+   "type": "official",
+   "title": "QNB corporate account page (bank, not government; document basics)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 15,
+   "url": "https://www.qatarliving.com/en/article/corporate-banking-startups-qatar-account-types-minimum-balances",
+   "type": "secondary",
+   "title": "Qatar Living: corporate banking for startups (QNB SME minimum deposit QR30,000)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 16,
+   "url": "https://www.ey.com/en_gl/tax-alerts/qatar-enacts-new-income-tax-law",
+   "type": "secondary",
+   "title": "EY: Qatar enacts new income tax law (Law 24 of 2018), penalties background",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  }
+ ]
+}

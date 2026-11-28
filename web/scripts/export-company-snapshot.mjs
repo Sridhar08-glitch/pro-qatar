@@ -1,0 +1,34 @@
+// Snapshots the company-side API answers of a running seeded backend (owner demo login) into src/mocks/data/company.json for the mock layer.
+// Usage: node scripts/export-company-snapshot.mjs [apiBase=http://127.0.0.1:8312/api/v1]
+import fs from "node:fs";
+const B = process.argv[2] || "http://127.0.0.1:8312/api/v1";
+const login = await (await fetch(`${B}/auth/login/`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ identifier: "hamad.demo@example.com", password: "Demo-Pass-2026!" }) })).json();
+const me = await (await fetch(`${B}/auth/me/`, { headers: { Authorization: `Bearer ${login.access}` } })).json();
+const H = { Authorization: `Bearer ${login.access}`, "X-Company-Id": String(me.memberships[0].company.id) };
+const get = async (p) => { const r = await fetch(`${B}${p}`, { headers: H }); return r.ok ? r.json() : null; };
+const list = async (p) => { const j = await get(`${p}${p.includes("?") ? "&" : "?"}page_size=200`); return j ? (j.results ?? j) : []; };
+const out = { me, company: await get("/company/"), compliance: await get("/compliance/"), radar: await get("/radar/?within_days=365") };
+out.employees = await list("/employees/");
+out.employeeDetail = Object.fromEntries(await Promise.all(out.employees.map(async (e) => [e.id, await get(`/employees/${e.id}/`)])));
+out.requests = await list("/requests/");
+out.requestDetail = Object.fromEntries(await Promise.all(out.requests.map(async (r) => [r.ref, await get(`/requests/${r.ref}/`)])));
+out.requestMessages = Object.fromEntries(await Promise.all(out.requests.map(async (r) => [r.ref, await list(`/requests/${r.ref}/messages/`)])));
+out.documents = await list("/documents/");
+out.documentRequests = await list("/document-requests/");
+out.updates = await list("/updates/");
+out.updateDetail = Object.fromEntries(await Promise.all(out.updates.map(async (u) => [u.id, await get(`/updates/${u.id}/`)])));
+out.invoices = await list("/invoices/");
+out.invoiceDetail = Object.fromEntries(await Promise.all(out.invoices.map(async (i) => [i.number, await get(`/invoices/${i.number}/`)])));
+out.wallet = await get("/wallet/");
+out.walletTransactions = await list("/wallet/transactions/");
+out.walletTopups = await list("/wallet/topups/");
+out.payments = await list("/payments/");
+out.teamMembers = await list("/team/members/");
+out.teamInvitations = await list("/team/invitations/");
+out.notificationPrefs = await get("/notification-preferences/");
+out.notifications = await list("/notifications/");
+out.reports = { compliance: await get("/reports/compliance/"), cost: await get("/reports/cost-per-employee/"), perMonth: await get("/reports/requests-per-month/") };
+out.rejectionReasons = await get("/rejection-reasons/");
+out.paymentMethods = await get("/integrations/payment-methods/");
+fs.writeFileSync("src/mocks/data/company.json", JSON.stringify(out));
+console.warn("written", Object.keys(out).length, "keys", fs.statSync("src/mocks/data/company.json").size, "bytes");

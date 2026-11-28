@@ -1,0 +1,69 @@
+/* Hand-written additions to the generated personal.css (all scoped under .pe). */
+.pe { display: block; color: var(--ink); }
+.pe a.btn, .pe a.btn:hover, .pe a.nv, .pe a.nv:hover, .pe a.acard, .pe a.tile, .pe a.cat, .pe a.rcpt { text-decoration: none; }
+.pe a.btn.primary, .pe a.btn.primary:hover { color: #fff; }
+.pe .btn.primary { color: #fff; }
+.pe .btn.whatsapp { color: #fff; }
+.pe .btn.ghost { color: var(--ink); }
+.pe .btn.soft { color: var(--brand-text); }
+.pe .btn[disabled], .pe .btn[aria-disabled="true"] { opacity: .5; pointer-events: none; }
+.pe .btn.sm { padding: 0 14px; }
+.pe .skip { position: absolute; inset-inline-start: -999px; top: 8px; z-index: 100; }
+.pe .skip:focus { inset-inline-start: 12px; background: var(--surface); padding: 10px 14px; border-radius: var(--r-sm); box-shadow: var(--ring); }
+.pe .view > h1:first-child, .pe .page-h h1 { letter-spacing: -.02em; }
+.pe .seg a, .pe .seg button { font-family: inherit; }
+.pe .acard { text-decoration: none; }
+.pe .acard .meta .chip { flex: none; }
+.pe .ico svg, .pe .btn svg, .pe .chip svg { flex: none; }
+.pe .card.pad { padding: 18px; }
+.pe .card.empty { padding: 36px 20px; }
+.pe .field > span { font-size: 13px; font-weight: 600; color: var(--ink-2); }
+.pe .field .err { color: var(--bad); font-size: 12.5px; font-weight: 600; }
+.pe .input[disabled] { background: var(--bg-2); color: var(--ink-3); }
+.pe textarea.input { min-height: 88px; resize: vertical; }
+.pe .rail { z-index: 20; }
+.pe .rail a.nv { border: 0; }
+.pe .tabbar a, .pe .tabbar button.tb { text-decoration: none; }
+.pe .sheet-b .btn.block { width: 100%; }
+.pe .sheet { color: var(--ink); }
+.pe .stack-lg { display: grid; gap: 16px; }
+.pe .chat-b .msg a { color: inherit; text-decoration: underline; }
+.pe .tile { text-decoration: none; }
+.pe .pack .t, .pe .pack .s { color: var(--ink); }
+.pe .pack .s { color: var(--ink-3); }
+.pe .linkish { color: var(--brand-text); text-align: start; }
+.pe .qid-hint { color: var(--ink-3); font-size: 12.5px; }
+.pe .wiz-foot { z-index: 6; }
+.pe .tl .ts { overflow-wrap: anywhere; }
+.pe .hint-list { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: 13.5px; color: var(--ink-2); }
+.pe .kv { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; }
+.pe .kv span:first-child { color: var(--ink-3); }
+.pe .rail-help-note { font-size: 12px; color: var(--ink-3); }
+.pe .rq-actions .btn { flex: 1; min-width: 140px; }
+.pe .upl[data-state="error"] { border-color: color-mix(in srgb, var(--bad) 45%, transparent); background: var(--bad-bg); }
+.pe .twocol { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+.pe .tag-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.pe .photo-preview { max-width: 100%; max-height: 220px; border-radius: 12px; border: 1px solid var(--line); object-fit: contain; background: var(--bg-2); }
+.pe .skeleton-line { height: 14px; border-radius: 7px; }
+@media (max-width: 899px) { .pe .view { padding-bottom: calc(var(--tab-h) + var(--safe-b) + 40px); } }
+
+/* dark mode: the generated polish block pins --ink-3 for light; restore the dark token so muted text keeps 4.5:1 */
+:root[data-theme="dark"] .pe { --ink-3: #b3a5ac; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .pe { --ink-3: #b3a5ac; } }
+
+/* Heading metrics of the demo theme (theme.css): 1.12 Latin, 1.35 Arabic. */
+.pe :is(h1, h2, h3, h4) { line-height: 1.12; }
+html[lang="ar"] .pe :is(h1, h2, h3, h4) { line-height: 1.35; }
+
+/* E-signature: reading area, drawing pad, reminder controls and the readiness trend */
+.pe .sig-text { max-height: 220px; overflow: auto; white-space: pre-wrap; padding: 12px 14px; border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: var(--surface-2); font-size: 14px; line-height: 1.6; }
+.pe .sig-text:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.pe .sigpad-wrap { display: grid; gap: 6px; }
+.pe .sigpad { width: 100%; height: auto; aspect-ratio: 3 / 1; touch-action: none; border-radius: 12px; border: 1px dashed var(--line-strong); background: #fff; cursor: crosshair; display: block; }
+.pe .rem-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; margin-bottom: 6px; }
+.pe .rem-row .small { font-weight: 600; }
+.pe .rem-row .linkish { min-height: 32px; font-size: 13px; font-weight: 650; }
+.pe .trend-svg { width: 100%; height: 72px; display: block; }
+.pe .trend-svg .ln { fill: none; stroke: var(--brand); stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+.pe .trend-svg .ar { fill: color-mix(in srgb, var(--brand) 12%, transparent); stroke: none; }
+.pe .trend-svg .dot { fill: var(--brand); }

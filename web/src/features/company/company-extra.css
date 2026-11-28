@@ -1,0 +1,23 @@
+/* Corrections on top of the scoped demo CSS: 44 px touch targets (checkboxes, calendar cells). */
+.cd input[type="checkbox"].cb, .cd .ep input[type="checkbox"], .cd .dn-i input[type="checkbox"], .cd td input[type="checkbox"] { width: 24px; height: 24px; margin: 10px; flex: none; }
+.cd .cal .d { min-height: 44px; }
+.cd .cal.big .d { min-height: 64px; min-width: 44px; }
+.cd .seg-f button, .cd .linkbtn, .cd .rail button, .cd .stars button, .cd .btn.sm { min-height: 44px; }
+.cd .btn.icon, .cd .btn.sm.icon { min-width: 44px; }
+/* Shell geometry as in the demo (client.css): 272 px sidebar, 28 px page padding, 1360 px page width, 42 px top-bar controls. */
+[data-area="company"] { --sidebar-w: 272px; }
+[data-area="company"] > div > main { padding: 28px 28px 40px; max-width: 1360px; }
+[data-area="company"] > div > header { padding-inline: 28px; gap: 12px; }
+[data-area="company"] > div > header > div:last-child { gap: 8px; }
+@media (max-width: 1023px) { [data-area="company"] > div > header { padding-inline: 16px; } [data-area="company"] > div > main { padding: 20px 16px 36px; } }
+/* sidebar as in the demo (white variant): spacing, headings, active item with a gold marker */
+[data-area="company"] > aside { gap: 14px; padding: 16px 12px 14px; }
+[data-area="company"] > aside nav { gap: 0; }
+[data-area="company"] > aside nav > div > div:first-child { padding: 12px 12px 4px; }
+[data-area="company"] > aside nav a { border-radius: 10px; }
+[data-area="company"] > aside nav a[aria-current="page"] { background: var(--maroon-50); color: var(--maroon-700); }
+[data-area="company"] > aside nav a[aria-current="page"]::before { top: 9px; bottom: 9px; width: 4px; background: var(--gold-500); border-radius: 0 4px 4px 0; }
+html[dir="rtl"] [data-area="company"] > aside nav a[aria-current="page"]::before { border-radius: 4px 0 0 4px; }
+[data-area="company"] > aside nav a[aria-current="page"] svg { color: var(--maroon-700); }
+[data-area="company"] > aside .cd { background: var(--surface-2); }
+[data-area="company"] > aside .cd .avatar { border-radius: 10px; width: 34px; height: 34px; background: #f8efd8; color: #4a0a1f; }

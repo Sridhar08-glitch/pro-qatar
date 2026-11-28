@@ -1,0 +1,10 @@
+export * from "./types";
+export * from "./errors";
+export { api, apiMode, apiBase } from "./client";
+export * as authApi from "./endpoints/auth";
+export * as catalogueApi from "./endpoints/catalogue";
+export * as requestsApi from "./endpoints/requests";
+export * as documentsApi from "./endpoints/documents";
+export * as notificationsApi from "./endpoints/notifications";
+export * as systemApi from "./endpoints/system";
+export * as staffApi from "./endpoints/staff";

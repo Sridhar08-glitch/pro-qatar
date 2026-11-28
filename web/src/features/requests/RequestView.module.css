@@ -1,0 +1,15 @@
+.page { display: grid; gap: 20px; max-width: 980px; margin-inline: auto; }
+.head { display: flex; gap: 12px; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; }
+.head h1 { font-size: 26px; }
+.ref { font-family: var(--font-mono); color: var(--ink-3); font-size: 14px; }
+.list { display: grid; gap: 12px; }
+.card { display: grid; gap: 10px; padding: 16px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow-1); color: var(--ink); text-decoration: none; }
+.card:hover { border-color: var(--line-strong); box-shadow: var(--shadow-2); text-decoration: none; }
+.row { display: flex; gap: 12px; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+.name { font-weight: 650; font-size: 16px; }
+.meta { color: var(--ink-3); font-size: 13px; display: flex; gap: 6px 14px; flex-wrap: wrap; }
+.sec { display: grid; gap: 12px; }
+.sec h2 { font-size: 18px; }
+.docs { display: grid; gap: 12px; }
+.invoice { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 14px 16px; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface-2); align-items: center; }
+.action { display: flex; gap: 10px; padding: 12px 14px; border-radius: var(--r-md); background: var(--warn-bg); color: var(--warn); font-weight: 600; font-size: 14px; align-items: flex-start; }

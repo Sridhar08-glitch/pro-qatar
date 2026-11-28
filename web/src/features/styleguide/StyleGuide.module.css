@@ -1,0 +1,11 @@
+.page { max-width: 1100px; margin-inline: auto; padding: 32px 20px 80px; display: grid; gap: 40px; }
+.head h1 { font-size: 34px; }
+.head p { color: var(--ink-3); margin-top: 8px; max-width: 70ch; }
+.section { display: grid; gap: 16px; scroll-margin-top: 90px; }
+.section > h2 { font-size: 20px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.grid2 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.swatches { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+.sw { border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; font-size: 12px; }
+.sw i { display: block; height: 40px; }
+.sw span { display: block; padding: 6px 8px; font-family: var(--font-mono); }

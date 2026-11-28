@@ -1,0 +1,44 @@
+.field { display: grid; gap: 6px; min-width: 0; }
+.label { font-size: 13px; font-weight: 650; color: var(--ink-2); display: flex; gap: 6px; align-items: baseline; }
+.req { color: var(--bad); }
+.opt { font-weight: 500; color: var(--ink-3); font-size: 12px; }
+.hint { font-size: 12px; color: var(--ink-3); }
+.error { font-size: 13px; color: var(--bad); font-weight: 600; display: flex; gap: 6px; align-items: flex-start; }
+.input { width: 100%; min-height: var(--target); padding: 10px 14px; border-radius: var(--r-sm); border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); font: inherit; transition: border-color var(--t-fast), box-shadow var(--t-fast); }
+.input::placeholder { color: var(--ink-3); }
+.input:focus { outline: none; border-color: var(--accent); box-shadow: var(--ring); }
+.input[aria-invalid="true"] { border-color: var(--bad); }
+.input:disabled { background: var(--bg-2); color: var(--ink-3); cursor: not-allowed; }
+textarea.input { min-height: 96px; resize: vertical; line-height: 1.5; }
+select.input { appearance: none; padding-inline-end: 38px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%236b6b77' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; }
+[dir="rtl"] select.input { background-position: left 12px center; }
+.affix { position: relative; }
+.affix > svg { position: absolute; inset-inline-start: 12px; top: 50%; translate: 0 -50%; color: var(--ink-3); pointer-events: none; }
+.affix .input { padding-inline-start: 40px; }
+.check { display: flex; gap: 12px; align-items: flex-start; min-height: var(--target); padding: 8px 0; cursor: pointer; }
+.check input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--accent); flex: none; }
+.check .t { display: grid; gap: 2px; }
+.check .t b { font-weight: 600; font-size: 14px; }
+.switch { display: flex; gap: 12px; align-items: center; justify-content: space-between; min-height: var(--target); cursor: pointer; }
+.track { position: relative; width: 44px; height: 26px; border-radius: 999px; background: var(--line-strong); transition: background var(--t-fast); flex: none; }
+.track::after { content: ""; position: absolute; top: 3px; inset-inline-start: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: var(--shadow-1); transition: transform var(--t-fast); }
+.sw:checked + .track { background: var(--accent); }
+.sw:checked + .track::after { transform: translateX(18px); }
+[dir="rtl"] .sw:checked + .track::after { transform: translateX(-18px); }
+.sw:focus-visible + .track { box-shadow: var(--ring); }
+.sw { position: absolute; opacity: 0; width: 44px; height: 26px; margin: 0; }
+.swwrap { position: relative; display: inline-flex; }
+.radios { display: grid; gap: 8px; border: 0; padding: 0; margin: 0; min-width: 0; }
+.radio { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border: 1px solid var(--line-strong); border-radius: var(--r-md); cursor: pointer; background: var(--surface); }
+.radio:has(input:checked) { border-color: var(--accent); background: var(--accent-soft); }
+.radio:has(input:focus-visible) { box-shadow: var(--ring); }
+.radio input { margin: 3px 0 0; accent-color: var(--accent); width: 18px; height: 18px; }
+.radio .t { display: grid; gap: 2px; }
+.radio .t b { font-size: 14px; }
+.legend { font-size: 13px; font-weight: 650; color: var(--ink-2); padding: 0; margin-bottom: 6px; }
+.combo { position: relative; }
+.list { position: absolute; z-index: var(--z-popover); inset-inline: 0; top: calc(100% + 6px); max-height: 280px; overflow: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-md); box-shadow: var(--shadow-3); padding: 6px; }
+.opt2 { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 10px 12px; border-radius: var(--r-sm); cursor: pointer; min-height: 40px; }
+.opt2[aria-selected="true"] { background: var(--bg-2); }
+.opt2 .hint2 { color: var(--ink-3); font-size: 12px; }
+.none { padding: 12px; color: var(--ink-3); font-size: 14px; }

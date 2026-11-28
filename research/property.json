@@ -1,0 +1,248 @@
+{
+ "category": "property",
+ "retrieved_on": "2026-11-26",
+ "services": [
+  {
+   "id": "ejari",
+   "official_name": {
+    "en": "Registration of real estate lease contracts (Qatar has no 'Ejari'; that name is Dubai's)",
+    "ar": "تسجيل عقود الإيجار العقارية"
+   },
+   "authority": "MOM",
+   "authority_current_name": {
+    "en": "Ministry of Municipality, Real Estate Lease Registration Office",
+    "ar": "وزارة البلدية - مكتب تسجيل عقود الإيجار العقارية"
+   },
+   "status": "active",
+   "channel": "Ministry of Municipality lease registration office / e-service",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Lease registration (flat)",
+     "amount_qar": 250,
+     "unit": "per residential, commercial or other unit in the transaction",
+     "conditions": "Law 8 of 2026 amending Law 4 of 2008 (Official Gazette issue 13 of 2026); amendable by Council of Ministers decision. Beneficiaries of State property leasing to third parties: exempt from the fee but must register within 2 months",
+     "source": 1
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Per lease term",
+   "processing_time": {
+    "official": "Not stated",
+    "typical_days": [
+     1,
+     3
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "lease",
+     "name_en": "Tenancy contract",
+     "name_ar": "عقد الإيجار",
+     "notes": "",
+     "mandatory": true,
+     "source": 2
+    },
+    {
+     "key": "id",
+     "name_en": "Landlord and tenant ID (QID)",
+     "name_ar": "",
+     "notes": "Not confirmed in sources",
+     "mandatory": false,
+     "source": null
+    },
+    {
+     "key": "deed",
+     "name_en": "Title deed / ownership proof",
+     "name_ar": "",
+     "notes": "Not confirmed in sources",
+     "mandatory": false,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Landlord and tenant submit the lease to the Real Estate Lease Registration Office or online",
+    "Pay QAR 250 per unit",
+    "Registered contract is used for Kahramaa, residence and other services"
+   ],
+   "conditions_and_exceptions": [
+    "Before the 2026 amendment the fee was 0.5 percent of annual rent (min 250, max 2,500)",
+    "Violations: fines up to QAR 10,000; minister may settle at one-tenth",
+    "A specialised committee has exclusive jurisdiction over rental disputes before court"
+   ],
+   "penalties_for_late_renewal": "Fine up to QAR 10,000; settlement at one-tenth (about QAR 1,000) plus fees",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.zawya.com/en/business/qatar-amends-tenancy-law-introduces-qr250-lease-registration-fee-and-new-rental-dispute-procedures-419423",
+     "type": "secondary",
+     "title": "Zawya: Qatar amends tenancy law, QAR 250 lease registration fee",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://www.qatar-tribune.com/article/248422/nation/lower-fee-to-encourage-rental-contract-registration",
+     "type": "secondary",
+     "title": "Qatar Tribune, 12 Aug 2026: lower fee to encourage rental contract registration",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 3,
+     "url": "https://qna.org.qa/en/News-Area/News/2026-8/11/municipality-ministry-real-estate-lease-law-amendments-boost-sector-streamline-procedures-and-protect-rights",
+     "type": "secondary",
+     "title": "QNA, Aug 2026: Ministry of Municipality on lease law amendments (seen in search result only)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Two secondary reports of the law text agree on the fee; a search summary gave an effective date of 3 Sep 2026 which is not confirmed in the pages read.",
+   "needs_human_verification": [
+    "Effective date of Law 8 of 2026",
+    "Required documents",
+    "Channel (portal or office)"
+   ],
+   "changes_vs_catalogue": "Catalogue name 'Ejari' is not Qatar's name: use lease registration. Catalogue fee 200 is our price; government fee is now a flat QAR 250 per unit (was 0.5 percent, 250 to 2,500)."
+  },
+  {
+   "id": "kahramaa",
+   "official_name": {
+    "en": "Electricity and water connection / move to new premises (Kahramaa)",
+    "ar": "توصيل الكهرباء والماء / الانتقال إلى موقع جديد"
+   },
+   "authority": "KM",
+   "authority_current_name": {
+    "en": "Qatar General Electricity and Water Corporation (Kahramaa)",
+    "ar": "المؤسسة العامة القطرية للكهرباء والماء (كهرماء)"
+   },
+   "status": "active",
+   "channel": "Kahramaa online Move to New Premises, Smart Registration after lease registration, service centres",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Security deposit, non-Qatari postpaid residential (refundable)",
+     "amount_qar": 2000,
+     "unit": "per account (electricity 1,200 plus water 800)",
+     "conditions": "May be added to first bill under Smart Registration; one source says confirm current amount",
+     "source": 4
+    },
+    {
+     "label": "New meter connection, single-phase",
+     "amount_qar": 200,
+     "unit": "per connection",
+     "conditions": "Only for new meters, not tenant moves",
+     "source": 5
+    },
+    {
+     "label": "New meter connection, three-phase",
+     "amount_qar": 400,
+     "unit": "per connection",
+     "conditions": "",
+     "source": 5
+    },
+    {
+     "label": "Prepaid meter rental",
+     "amount_qar": 5,
+     "unit": "per month",
+     "conditions": "No deposit",
+     "source": 5
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Ongoing account",
+   "processing_time": {
+    "official": "Up to 48 hours (one guide); a few working days (another)",
+    "typical_days": [
+     2,
+     5
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "qid",
+     "name_en": "Valid QID",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": true,
+     "source": 5
+    },
+    {
+     "key": "lease",
+     "name_en": "Municipality-authenticated rental agreement",
+     "name_ar": "",
+     "notes": "Registration number where applicable",
+     "mandatory": true,
+     "source": 5
+    },
+    {
+     "key": "elec",
+     "name_en": "Property electricity number",
+     "name_ar": "",
+     "notes": "On meter or door frame",
+     "mandatory": true,
+     "source": 5
+    },
+    {
+     "key": "owner",
+     "name_en": "Owner ID",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": false,
+     "source": 5
+    },
+    {
+     "key": "readings",
+     "name_en": "Current meter readings",
+     "name_ar": "",
+     "notes": "",
+     "mandatory": false,
+     "source": 4
+    }
+   ],
+   "steps": [
+    "Register lease with the Ministry of Municipality",
+    "Apply online via Move to New Premises or at a Kahramaa centre",
+    "Pay deposit or have it billed",
+    "Connection activated"
+   ],
+   "conditions_and_exceptions": [
+    "Deposit and fees vary by category (Qatari, commercial)",
+    "An older guide mentions an employer letter and sponsor-signed form, likely outdated"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 4,
+     "url": "https://www.qatarliving.com/en/article/applying-electricity-water-connection-qatar",
+     "type": "secondary",
+     "title": "Qatar Living: applying for electricity and water connection (possibly dated)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 5,
+     "url": "https://www.qatarliving.com/en/article/setting-up-kahramaa-utilities-when-you-move",
+     "type": "secondary",
+     "title": "Qatar Living: setting up Kahramaa utilities when you move",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Secondary only; Kahramaa fee PDF could not be read.",
+   "needs_human_verification": [
+    "Current deposit and connection fees on km.qa",
+    "Commercial deposits",
+    "Documents for new building connection"
+   ],
+   "changes_vs_catalogue": "Catalogue fee 300 is our price; add the QAR 2,000 refundable deposit as a customer-paid item."
+  }
+ ],
+ "missing_services": [],
+ "catalogue_corrections": [
+  "Rename 'Ejari' to lease registration (Ministry of Municipality); Ejari is Dubai's system.",
+  "Government fee flat QAR 250 per unit since Law 8 of 2026."
+ ]
+}

@@ -1,0 +1,9 @@
+.card { display: grid; gap: 12px; padding: 16px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow-1); }
+.head { display: flex; gap: 12px; align-items: flex-start; }
+.ic { width: 40px; height: 40px; border-radius: var(--r-md); background: var(--accent-soft); color: var(--accent-text); display: grid; place-items: center; flex: none; }
+.main { flex: 1; min-width: 0; }
+.name { font-weight: 650; font-size: 15px; }
+.meta { color: var(--ink-3); font-size: 13px; margin-top: 2px; display: flex; gap: 6px 12px; flex-wrap: wrap; }
+.reject { display: flex; gap: 8px; padding: 10px 12px; border-radius: var(--r-md); background: var(--bad-bg); color: var(--bad); font-size: 13px; font-weight: 600; }
+.files { display: grid; gap: 6px; font-size: 13px; color: var(--ink-2); }
+.files li { display: flex; gap: 8px; align-items: center; }

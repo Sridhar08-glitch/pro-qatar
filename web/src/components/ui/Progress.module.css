@@ -1,0 +1,8 @@
+.bar { height: 8px; border-radius: var(--r-pill); background: var(--bg-2); overflow: hidden; }
+.bar > i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--maroon-700), var(--maroon-500)); transition: width var(--t-med) var(--ease); }
+.ok > i { background: linear-gradient(90deg, #1d7a4e, #34a874); }
+.warn > i { background: linear-gradient(90deg, #c98a00, #e5b13f); }
+.bad > i { background: linear-gradient(90deg, #b3261e, #e0554c); }
+.ring { position: relative; display: inline-grid; place-items: center; }
+.ring svg { transform: rotate(-90deg); }
+.ringval { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; font-weight: 750; font-variant-numeric: tabular-nums; }

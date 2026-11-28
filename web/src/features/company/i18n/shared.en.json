@@ -1,0 +1,11 @@
+{
+  "shell": { "workspace": "Company workspace", "switchCompany": "Switch company", "searchEmployees": "Employee", "searchRequests": "Request", "searchDocuments": "Document" },
+  "fmt": {
+    "days": "{count, plural, one {# day} other {# days}}",
+    "expired": "Expired",
+    "expiredAgo": "Expired {count, plural, one {# day} other {# days}} ago",
+    "expiresToday": "Expires today",
+    "inDays": "In {count, plural, one {# day} other {# days}}"
+  },
+  "state": { "errorTitle": "Something went wrong", "errorText": "We could not load this. Check your connection and try again.", "retry": "Try again", "loading": "Loading" }
+}

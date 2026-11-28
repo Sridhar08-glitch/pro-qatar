@@ -1,0 +1,116 @@
+{
+ "demoDir": "C:/hope/pro-qatar-design",
+ "reactBase": "http://127.0.0.1:3314",
+ "accounts": {
+  "individual": {
+   "identifier": "noura@example.test",
+   "password": "Demo#2026"
+  },
+  "company": {
+   "identifier": "owner@example.test",
+   "password": "Demo#2026"
+  },
+  "staff": {
+   "identifier": "admin@example.test",
+   "password": "Demo#2026"
+  }
+ },
+ "views": [
+  {
+   "id": "staff-overview",
+   "demo": "admin.html#/overview",
+   "react": "/staff/overview",
+   "account": "staff"
+  },
+  {
+   "id": "staff-queue",
+   "demo": "admin.html#/queue",
+   "react": "/staff/work-queue",
+   "account": "staff"
+  },
+  {
+   "id": "staff-companies",
+   "demo": "admin.html#/companies",
+   "react": "/staff/companies",
+   "account": "staff"
+  },
+  {
+   "id": "staff-radar",
+   "demo": "admin.html#/radar",
+   "react": "/staff/expiry-radar",
+   "account": "staff"
+  },
+  {
+   "id": "staff-ledger",
+   "demo": "admin.html#/ledger",
+   "react": "/staff/fee-ledger",
+   "account": "staff"
+  },
+  {
+   "id": "staff-services",
+   "demo": "admin.html#/services",
+   "react": "/staff/services",
+   "account": "staff"
+  },
+  {
+   "id": "staff-govupdates",
+   "demo": "admin.html#/govupdates",
+   "react": "/staff/updates",
+   "account": "staff"
+  },
+  {
+   "id": "staff-team",
+   "demo": "admin.html#/team",
+   "react": "/staff/team",
+   "account": "staff"
+  },
+  {
+   "id": "staff-audit",
+   "demo": "admin.html#/audit",
+   "react": "/staff/audit",
+   "account": "staff"
+  },
+  {
+   "id": "staff-upsell",
+   "demo": "admin.html#/upsell",
+   "react": "/staff/upsell",
+   "account": "staff"
+  },
+  {
+   "id": "staff-partners",
+   "demo": "admin.html#/partners",
+   "react": "/staff/partners",
+   "account": "staff"
+  },
+  {
+   "id": "staff-lifecycle",
+   "demo": "admin.html#/lifecycle",
+   "react": "/staff/services?tab=lifecycle",
+   "account": "staff"
+  },
+  {
+   "id": "staff-modules",
+   "demo": "admin.html#/modules",
+   "react": "/staff/services?tab=modules",
+   "account": "staff"
+  },
+  {
+   "id": "staff-request",
+   "demo": "admin.html#/request/PQ-24817",
+   "react": "/staff/requests/PQ-90001",
+   "account": "staff"
+  },
+  {
+   "id": "staff-company",
+   "demo": "admin.html#/company/c-001",
+   "react": "/staff/companies/1",
+   "account": "staff"
+  },
+  {
+   "id": "staff-govupdate",
+   "demo": "admin.html#/govupdates/g1",
+   "react": "/staff/updates/1",
+   "account": "staff"
+  }
+ ]
+}

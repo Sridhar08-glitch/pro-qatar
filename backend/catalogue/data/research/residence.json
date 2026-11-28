@@ -1,0 +1,1561 @@
+{
+  "category": "residence",
+  "retrieved_on": "2026-11-26",
+  "services": [
+    {
+      "id": "rp-new",
+      "official_name": {
+        "en": "Issue / reactivate residence permit by visa number (expatriate)",
+        "ar": "إصدار أو تفعيل تصريح إقامة برقم التأشيرة"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "employer (company or personal sponsor) for workers; sponsor for family",
+      "government_fees": [
+        {
+          "label": "Residence permit fee, company/institution-sponsored worker",
+          "amount_qar": 1000,
+          "unit": "per year",
+          "conditions": "Official Hukoomi summary and secondary list agree",
+          "source": 2
+        },
+        {
+          "label": "Residence permit fee, personal sponsorship, domestic workers, farmers, sailors",
+          "amount_qar": 300,
+          "unit": "per year",
+          "conditions": "",
+          "source": 2
+        },
+        {
+          "label": "Residence permit, family member / dependant (obtain or renew)",
+          "amount_qar": 400,
+          "unit": "per person (period not stated)",
+          "conditions": "Secondary only; period of the 400 not stated",
+          "source": 1
+        },
+        {
+          "label": "Work permit fee (Ministry of Labour, workers)",
+          "amount_qar": 100,
+          "unit": "per year",
+          "conditions": "Charged alongside RP for workers; secondary",
+          "source": 1
+        },
+        {
+          "label": "QID card fee",
+          "amount_qar": 100,
+          "unit": "per card, for the validity period chosen",
+          "conditions": "Secondary",
+          "source": 1
+        }
+      ],
+      "third_party_fees": [
+        {
+          "label": "Medical fitness examination (Medical Commission)",
+          "amount_qar": 100,
+          "notes": "Card payment only; secondary",
+          "source": 1
+        }
+      ],
+      "validity": "Set by sponsor and category; 1 or 3 years typical for workers; longer routes exist (investor, permanent). Exact options not confirmed on an official page",
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [
+        {
+          "key": "entry",
+          "name_en": "Entry visa / approved work-entry visa",
+          "name_ar": "تأشيرة الدخول",
+          "notes": null,
+          "mandatory": true,
+          "source": 13
+        },
+        {
+          "key": "passport",
+          "name_en": "Valid passport",
+          "name_ar": "جواز سفر ساري",
+          "notes": null,
+          "mandatory": true,
+          "source": 13
+        },
+        {
+          "key": "medical",
+          "name_en": "Medical fitness result",
+          "name_ar": "نتيجة الفحص الطبي",
+          "notes": "Results flow electronically to MOI, allow up to 72 hours",
+          "mandatory": true,
+          "source": 13
+        },
+        {
+          "key": "contract",
+          "name_en": "Authenticated employment contract",
+          "name_ar": "عقد العمل الموثق",
+          "notes": "For workers",
+          "mandatory": true,
+          "source": 13
+        },
+        {
+          "key": "photo",
+          "name_en": "Personal photo / fingerprints",
+          "name_ar": "صورة وبصمة",
+          "notes": "Biometrics taken at the centre",
+          "mandatory": true,
+          "source": 13
+        }
+      ],
+      "steps": [
+        "Worker enters on residence/work entry visa",
+        "Medical examination within 30 days of arrival, fingerprints",
+        "Employer or individual submits the RP application on Metrash2/MOI portal using the visa number",
+        "Pay fees by card; QID issued and delivered (Q-Post fee applies)"
+      ],
+      "conditions_and_exceptions": [
+        "RP procedures must be completed within 30 days of entry or a fine applies (MOI advisory 8 Jul 2024)",
+        "Some nationalities need an extra confirmatory medical in Qatar (Filipinos since 20 Aug 2025)"
+      ],
+      "penalties_for_late_renewal": "QAR 10,000 fine, or reconciliation at QAR 10 per day capped at QAR 6,000, for not finishing RP within 30 days of entry (secondary report of MOI advisory)",
+      "sources": [
+        {
+          "n": 1,
+          "url": "https://www.qatarliving.com/en/article/qatar-government-services-resident-fees",
+          "type": "secondary",
+          "title": "Qatar Government Fees for New Residents 2026 (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Fee table 2026; cites MOI/MOL/MOPH"
+        },
+        {
+          "n": 2,
+          "url": "https://hukoomi.gov.qa/en/categories/citizenship-and-residency/renew-residence-permit-for-expatriates",
+          "type": "official",
+          "title": "Renew Residence Permit for Expatriates (Hukoomi) - search summary only",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Page not fetchable (403). Content known only from a search-engine summary of the official page: QAR 1000 company-sponsored, QAR 300 personal/domestic, 20% discount for 3-year renewal"
+        },
+        {
+          "n": 7,
+          "url": "https://gulf-times.com/article/686255/qatar/failure-to-complete-residence-permit-procedures-within-30-days-may-draw-fine-moi/amp",
+          "type": "secondary",
+          "title": "Gulf Times: failure to complete RP procedures within 30 days",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "MOI advisory 8 July 2024: complete RP procedures within 30 days of entry; QAR 10,000 fine or QAR 10/day reconciliation max QAR 6,000"
+        },
+        {
+          "n": 13,
+          "url": "https://www.qatarliving.com/en/article/how-to-apply-qatar-residency-permit-rp",
+          "type": "secondary",
+          "title": "How to Apply for Qatar Residency Permit (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "RP application guide 2026: documents, fees, 30-day medical"
+        }
+      ],
+      "confidence": "medium",
+      "confidence_reason": "RP fee (1000/300) stated by an official Hukoomi page (seen only via a search summary) and agrees with secondary lists; QID and medical fee only secondary; validity and processing time not established.",
+      "needs_human_verification": [
+        "Read the official Hukoomi/Metrash2 service page (fee table, document list, duration); automated access was blocked",
+        "Whether the QAR 400 family RP fee is per year or per period",
+        "QID fee tiers by validity",
+        "Official processing time"
+      ],
+      "changes_vs_catalogue": "Catalogue docs (entry, medical, passport, photo) are consistent; add authenticated contract. Work permit part belongs to the Ministry of Labour. Catalogue 5-10 day duration is not official."
+    },
+    {
+      "id": "rp-renew",
+      "official_name": {
+        "en": "Renew residence permit for expatriates",
+        "ar": "تجديد تصريح إقامة للوافدين"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "employer or individual sponsor",
+      "government_fees": [
+        {
+          "label": "Residence permit renewal, company/institution sponsored",
+          "amount_qar": 1000,
+          "unit": "per year",
+          "conditions": "",
+          "source": 2
+        },
+        {
+          "label": "Residence permit renewal, personal sponsorship, domestic workers, farmers, sailors",
+          "amount_qar": 300,
+          "unit": "per year",
+          "conditions": "",
+          "source": 2
+        },
+        {
+          "label": "Three-year renewal discount (personal sponsorship, companies, wife, children, family sponsorship)",
+          "amount_qar": null,
+          "unit": "20% off the fee",
+          "conditions": "Percentage per official summary; 3-year option",
+          "source": 2
+        },
+        {
+          "label": "QID card fee",
+          "amount_qar": 100,
+          "unit": "per validity period",
+          "conditions": "Secondary",
+          "source": 1
+        },
+        {
+          "label": "Work permit fee (workers)",
+          "amount_qar": 100,
+          "unit": "per year",
+          "conditions": "Secondary",
+          "source": 1
+        }
+      ],
+      "third_party_fees": [
+        {
+          "label": "Qatar Post delivery of QID (optional)",
+          "amount_qar": 20,
+          "notes": "Official summary confirms a delivery fee; amount from secondary",
+          "source": 9
+        }
+      ],
+      "validity": "1 year or 3 years (3-year option has 20% fee reduction)",
+      "processing_time": {
+        "official": null,
+        "typical_days": [
+          1,
+          4
+        ]
+      },
+      "required_documents": [
+        {
+          "key": "qid",
+          "name_en": "QID",
+          "name_ar": "بطاقة الهوية",
+          "notes": null,
+          "mandatory": true,
+          "source": 2
+        },
+        {
+          "key": "passport",
+          "name_en": "Passport copy",
+          "name_ar": "جواز السفر",
+          "notes": "Update passport details first if the passport was renewed",
+          "mandatory": true,
+          "source": 2
+        },
+        {
+          "key": "employer_id",
+          "name_en": "Employer ID (personal sponsor) or Establishment ID (company)",
+          "name_ar": "بطاقة صاحب العمل / بطاقة المنشأة",
+          "notes": "Named in official summary",
+          "mandatory": true,
+          "source": 2
+        }
+      ],
+      "steps": [
+        "Employer/sponsor logs into Metrash2 or MOI portal",
+        "Select renewal, choose 1 or 3 years",
+        "Pay by card (plus delivery if wanted)",
+        "New QID delivered"
+      ],
+      "conditions_and_exceptions": [
+        "Hukoomi also lists a Qatar Post renewal request service"
+      ],
+      "penalties_for_late_renewal": "After expiry or cancellation the stay grace period is now 14 days (reduced from 30, announced 15 Jun 2026) with QAR 10 per day overstay fine. Per-day fine for an expired RP while in Qatar not confirmed",
+      "sources": [
+        {
+          "n": 1,
+          "url": "https://www.qatarliving.com/en/article/qatar-government-services-resident-fees",
+          "type": "secondary",
+          "title": "Qatar Government Fees for New Residents 2026 (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Fee table 2026; cites MOI/MOL/MOPH"
+        },
+        {
+          "n": 2,
+          "url": "https://hukoomi.gov.qa/en/categories/citizenship-and-residency/renew-residence-permit-for-expatriates",
+          "type": "official",
+          "title": "Renew Residence Permit for Expatriates (Hukoomi) - search summary only",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Page not fetchable (403). Content known only from a search-engine summary of the official page: QAR 1000 company-sponsored, QAR 300 personal/domestic, 20% discount for 3-year renewal"
+        },
+        {
+          "n": 6,
+          "url": "https://www.fragomen.com/insights/qatar-reduced-grace-period-following-residence-permit-cancellation-or-expiry.html",
+          "type": "secondary",
+          "title": "Fragomen: reduced grace period (also Deloitte, EY, KPMG, Gulf News alerts)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Grace period after cancellation/expiry cut from 30 to 14 days (announced 15 June 2026), QAR 10/day overstay fine"
+        },
+        {
+          "n": 8,
+          "url": "https://www.qatarliving.com/en/article/qatar-government-services-online-changes",
+          "type": "secondary",
+          "title": "Qatar Government Services 2026: What Changed (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "2026 changes: new Metrash, 20% three-year renewal reduction, QVC employer services April 2026"
+        }
+      ],
+      "confidence": "medium",
+      "confidence_reason": "Core fee and 3-year discount from an official summary; no readable official page for documents or time.",
+      "needs_human_verification": [
+        "Read the official Hukoomi/Metrash2 service page (fee table, document list, duration); automated access was blocked",
+        "Late renewal fine for an expired RP",
+        "Whether the 14-day grace is permanent (Fragomen says unclear)"
+      ],
+      "changes_vs_catalogue": "Catalogue docs fine; add employer/establishment ID. 1-4 day duration is not official."
+    },
+    {
+      "id": "rp-cancel",
+      "official_name": {
+        "en": "Cancel residence permit",
+        "ar": "إلغاء تصريح الإقامة"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "employer or sponsor",
+      "government_fees": [
+        {
+          "label": "Cancellation fee",
+          "amount_qar": null,
+          "unit": null,
+          "conditions": "No official fee found",
+          "source": null
+        }
+      ],
+      "third_party_fees": [],
+      "validity": "n/a",
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [
+        {
+          "key": "qid",
+          "name_en": "QID of the worker",
+          "name_ar": "بطاقة الهوية",
+          "notes": null,
+          "mandatory": true,
+          "source": null
+        },
+        {
+          "key": "passport",
+          "name_en": "Passport",
+          "name_ar": "جواز السفر",
+          "notes": "May be needed in some cases; unconfirmed",
+          "mandatory": false,
+          "source": null
+        }
+      ],
+      "steps": [
+        "Sponsor submits cancellation on Metrash2/MOI portal",
+        "Person leaves or regularises within 14 days of cancellation"
+      ],
+      "conditions_and_exceptions": [
+        "Since June 2026 the post-cancellation stay is 14 days instead of 30",
+        "The Ministry of Labour work permit also needs handling; workers may change employer without NOC (Law 18/2020)"
+      ],
+      "penalties_for_late_renewal": "QAR 10 per day beyond 14 days after cancellation",
+      "sources": [
+        {
+          "n": 6,
+          "url": "https://www.fragomen.com/insights/qatar-reduced-grace-period-following-residence-permit-cancellation-or-expiry.html",
+          "type": "secondary",
+          "title": "Fragomen: reduced grace period (also Deloitte, EY, KPMG, Gulf News alerts)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Grace period after cancellation/expiry cut from 30 to 14 days (announced 15 June 2026), QAR 10/day overstay fine"
+        },
+        {
+          "n": 16,
+          "url": "https://www.ilo.org/resource/news/labour-market-mobility-qatar",
+          "type": "secondary",
+          "title": "ILO: labour market mobility in Qatar (plus Wego/Peninsula guides)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Job change without NOC (Law 18/2020); no MOL fee and free new QID per a secondary guide"
+        }
+      ],
+      "confidence": "low",
+      "confidence_reason": "Only the grace-period rule found (secondary); no fee or document list located.",
+      "needs_human_verification": [
+        "Read the official Hukoomi/Metrash2 service page (fee table, document list, duration); automated access was blocked",
+        "Whether any cancellation fee exists",
+        "Document list"
+      ],
+      "changes_vs_catalogue": "Add the 14-day grace rule."
+    },
+    {
+      "id": "rp-transfer",
+      "official_name": {
+        "en": "Change of employer / transfer of residence to a new sponsor",
+        "ar": "تغيير صاحب العمل / نقل الإقامة"
+      },
+      "authority": "MOL/MOI",
+      "authority_current_name": {
+        "en": "Ministry of Labour with Ministry of Interior",
+        "ar": "وزارة العمل ووزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Ministry of Labour portal, then Metrash2/MOI",
+      "applicant": "employee and new employer",
+      "government_fees": [
+        {
+          "label": "Ministry of Labour employer-change service",
+          "amount_qar": 0,
+          "unit": "per application",
+          "conditions": "Secondary report: no fee charged",
+          "source": 16
+        },
+        {
+          "label": "New residence permit under new employer",
+          "amount_qar": null,
+          "unit": null,
+          "conditions": "Normal RP fees of the new sponsor category apply (see rp-renew); one secondary guide says the new QID is free, unconfirmed",
+          "source": 16
+        }
+      ],
+      "third_party_fees": [],
+      "validity": null,
+      "processing_time": {
+        "official": "New employer has up to 3 months after the notice period to authenticate the contract and update residency (secondary)",
+        "typical_days": null
+      },
+      "required_documents": [
+        {
+          "key": "contract",
+          "name_en": "New authenticated contract",
+          "name_ar": "عقد العمل الجديد",
+          "notes": null,
+          "mandatory": true,
+          "source": 16
+        },
+        {
+          "key": "qid",
+          "name_en": "QID",
+          "name_ar": "بطاقة الهوية",
+          "notes": null,
+          "mandatory": true,
+          "source": 16
+        },
+        {
+          "key": "passport",
+          "name_en": "Passport",
+          "name_ar": "جواز السفر",
+          "notes": null,
+          "mandatory": true,
+          "source": 16
+        }
+      ],
+      "steps": [
+        "Employee requests change on the Ministry of Labour service (notice 1 month if under 2 years service, 2 months otherwise)",
+        "New employer authenticates the contract",
+        "Residence permit updated at MOI"
+      ],
+      "conditions_and_exceptions": [
+        "NOC no longer required (Law 18/2020)"
+      ],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 16,
+          "url": "https://www.ilo.org/resource/news/labour-market-mobility-qatar",
+          "type": "secondary",
+          "title": "ILO: labour market mobility in Qatar (plus Wego/Peninsula guides)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Job change without NOC (Law 18/2020); no MOL fee and free new QID per a secondary guide"
+        }
+      ],
+      "confidence": "low",
+      "confidence_reason": "Secondary summaries only; official MOL page not read.",
+      "needs_human_verification": [
+        "MOL service page fees and documents",
+        "Whether MOI charges a transfer fee"
+      ],
+      "changes_vs_catalogue": "Catalogue lists MOI only; the process starts at the Ministry of Labour."
+    },
+    {
+      "id": "rp-profession",
+      "official_name": {
+        "en": "Amend profession on residence permit",
+        "ar": "تعديل المهنة في الإقامة"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "unclear",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "employer",
+      "government_fees": [
+        {
+          "label": "Profession amendment fee",
+          "amount_qar": null,
+          "unit": null,
+          "conditions": "Not found",
+          "source": null
+        }
+      ],
+      "third_party_fees": [],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [],
+      "steps": [],
+      "conditions_and_exceptions": [],
+      "penalties_for_late_renewal": null,
+      "sources": [],
+      "confidence": "unverified",
+      "confidence_reason": "No source found for a standalone service or fee; profession changes generally follow a Ministry of Labour contract amendment.",
+      "needs_human_verification": [
+        "Does a dedicated Metrash2/MOL service exist; fee; documents"
+      ],
+      "changes_vs_catalogue": "Cannot confirm the service exists as described."
+    },
+    {
+      "id": "rp-replace",
+      "official_name": {
+        "en": "Replace lost or damaged QID",
+        "ar": "بدل فاقد / تالف لبطاقة الهوية"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "individual or sponsor",
+      "government_fees": [
+        {
+          "label": "Lost/damaged QID replacement",
+          "amount_qar": 200,
+          "unit": "per card",
+          "conditions": "Inside Qatar via Metrash2 'Replace Damaged/Lost ID'",
+          "source": 9
+        },
+        {
+          "label": "Return permit if QID lost abroad and away more than 6 months",
+          "amount_qar": 500,
+          "unit": "per permit",
+          "conditions": "Under 6 months the fee is 200",
+          "source": 9
+        }
+      ],
+      "third_party_fees": [
+        {
+          "label": "Q-Post delivery",
+          "amount_qar": 20,
+          "notes": "optional",
+          "source": 9
+        }
+      ],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [
+        {
+          "key": "passport",
+          "name_en": "Passport",
+          "name_ar": "جواز السفر",
+          "notes": "For verification",
+          "mandatory": true,
+          "source": 9
+        },
+        {
+          "key": "form",
+          "name_en": "Lost-ID report form (Metrash2)",
+          "name_ar": "نموذج بلاغ فقدان",
+          "notes": null,
+          "mandatory": true,
+          "source": 9
+        },
+        {
+          "key": "photo",
+          "name_en": "Photo",
+          "name_ar": "صورة",
+          "notes": "May be required in person",
+          "mandatory": false,
+          "source": 9
+        }
+      ],
+      "steps": [
+        "Metrash2 > Residency > Replace Damaged/Lost ID",
+        "Pay by card",
+        "Receive the card"
+      ],
+      "conditions_and_exceptions": [],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 9,
+          "url": "https://www.qatarliving.com/en/article/what-do-if-you-lose-your-residency-card-qatar-id",
+          "type": "secondary",
+          "title": "What to do if you lose your Qatar ID (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Lost QID: QAR 200 (QAR 20 Q-Post delivery); lost abroad: QAR 200 if away under 6 months, QAR 500 return permit if over 6 months. Seen via search summary"
+        }
+      ],
+      "confidence": "low",
+      "confidence_reason": "Secondary source only, from a search summary.",
+      "needs_human_verification": [
+        "Read the official Hukoomi/Metrash2 service page (fee table, document list, duration); automated access was blocked"
+      ],
+      "changes_vs_catalogue": "Fee data added (200). Catalogue docs ok."
+    },
+    {
+      "id": "rp-passport",
+      "official_name": {
+        "en": "Update passport data on residence permit",
+        "ar": "تحديث بيانات الجواز"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "individual or sponsor",
+      "government_fees": [
+        {
+          "label": "Passport data update",
+          "amount_qar": null,
+          "unit": null,
+          "conditions": "No fee found",
+          "source": null
+        }
+      ],
+      "third_party_fees": [],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [],
+      "steps": [],
+      "conditions_and_exceptions": [],
+      "penalties_for_late_renewal": null,
+      "sources": [],
+      "confidence": "unverified",
+      "confidence_reason": "No source retrieved for this service.",
+      "needs_human_verification": [
+        "Fee, documents and the Metrash2 service name"
+      ],
+      "changes_vs_catalogue": "Unconfirmed."
+    },
+    {
+      "id": "family-visa",
+      "official_name": {
+        "en": "Family residence visa (entry visa for family members)",
+        "ar": "تأشيرة إقامة عائلية"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "sponsor (resident)",
+      "government_fees": [
+        {
+          "label": "Family residence entry visa",
+          "amount_qar": 200,
+          "unit": "per person",
+          "conditions": "Payable on Metrash2 or at the immigration office after approval",
+          "source": 1
+        },
+        {
+          "label": "Family residence permit",
+          "amount_qar": 400,
+          "unit": "per person (period unclear)",
+          "conditions": "Secondary only",
+          "source": 1
+        }
+      ],
+      "third_party_fees": [
+        {
+          "label": "Medical fitness exam for each family member",
+          "amount_qar": 100,
+          "notes": "",
+          "source": 1
+        }
+      ],
+      "validity": "Residence permit period set at issue; tied to the sponsor",
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [
+        {
+          "key": "salary",
+          "name_en": "Authenticated employment contract showing salary and family housing where relevant",
+          "name_ar": "عقد عمل يبين الراتب والسكن",
+          "notes": "Entry rules are linked to the e-contract",
+          "mandatory": true,
+          "source": 3
+        },
+        {
+          "key": "marriage",
+          "name_en": "Attested marriage certificate",
+          "name_ar": "عقد الزواج مصدق",
+          "notes": null,
+          "mandatory": true,
+          "source": 13
+        },
+        {
+          "key": "birth",
+          "name_en": "Attested birth certificates for children",
+          "name_ar": "شهادة الميلاد",
+          "notes": null,
+          "mandatory": true,
+          "source": 13
+        },
+        {
+          "key": "passport",
+          "name_en": "Passports of family members",
+          "name_ar": "جوازات السفر",
+          "notes": null,
+          "mandatory": true,
+          "source": 13
+        },
+        {
+          "key": "school",
+          "name_en": "School enrolment for children aged 6-18",
+          "name_ar": "قيد الأبناء بالمدارس",
+          "notes": "Local licensed school or proof of enrolment elsewhere via the Education Ministry platform",
+          "mandatory": true,
+          "source": 3
+        }
+      ],
+      "steps": [
+        "Sponsor applies on Metrash2 or the MOI website",
+        "After approval pay the visa fee",
+        "Family enters; medical and fingerprints; RP issued"
+      ],
+      "conditions_and_exceptions": [
+        "Government/semi-government: employer-provided family housing, or salary of at least QAR 10,000",
+        "Private sector: technical/specialised occupation with salary at least QAR 10,000, or QAR 6,000 with verified employer family housing stated in the contract",
+        "Housing must be accredited"
+      ],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 1,
+          "url": "https://www.qatarliving.com/en/article/qatar-government-services-resident-fees",
+          "type": "secondary",
+          "title": "Qatar Government Fees for New Residents 2026 (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Fee table 2026; cites MOI/MOL/MOPH"
+        },
+        {
+          "n": 3,
+          "url": "https://www.qna.org.qa/en/News-Area/News/2023-12/03/0044-moi-announces-revised-regulations-for-family-visit,-residence-visas",
+          "type": "official",
+          "title": "MoI Announces Revised Regulations for Family Visit, Residence Visas (QNA)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "MOI announcement of family visit/residence rules, Dec 2023"
+        },
+        {
+          "n": 4,
+          "url": "https://www.fragomen.com/insights/qatar-revised-family-residency-and-visit-visa-requirements-for-sponsoring-principals.html",
+          "type": "secondary",
+          "title": "Fragomen: Qatar revised family residency and visit visa requirements",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Family residency and visit thresholds"
+        },
+        {
+          "n": 13,
+          "url": "https://www.qatarliving.com/en/article/how-to-apply-qatar-residency-permit-rp",
+          "type": "secondary",
+          "title": "How to Apply for Qatar Residency Permit (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "RP application guide 2026: documents, fees, 30-day medical"
+        }
+      ],
+      "confidence": "medium",
+      "confidence_reason": "Salary conditions from an official MOI announcement (QNA, Dec 2023), agreeing with a law-firm summary; fees only secondary; changes after 2023 not verified.",
+      "needs_human_verification": [
+        "Current salary thresholds on Metrash2",
+        "Family RP fee QAR 400: per year or per period",
+        "Any 2025-2026 changes"
+      ],
+      "changes_vs_catalogue": "Add school enrolment for children aged 6-18 and housing proof; salary condition is QAR 10,000, or QAR 6,000 with housing."
+    },
+    {
+      "id": "parents-visa",
+      "official_name": {
+        "en": "Residence for parents (family residence category)",
+        "ar": "إقامة الوالدين"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "unclear",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "sponsor",
+      "government_fees": [
+        {
+          "label": "Parents residence fee",
+          "amount_qar": null,
+          "unit": null,
+          "conditions": "Not established",
+          "source": null
+        }
+      ],
+      "third_party_fees": [],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [],
+      "steps": [],
+      "conditions_and_exceptions": [
+        "Metrash lists a Family RP option for parents but secondary reports say applications are often sent to a committee",
+        "Parents are eligible for family visit visas (extendable)",
+        "An older QAR 15,000 threshold applied until 2023 and was reportedly relaxed"
+      ],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 3,
+          "url": "https://www.qna.org.qa/en/News-Area/News/2023-12/03/0044-moi-announces-revised-regulations-for-family-visit,-residence-visas",
+          "type": "official",
+          "title": "MoI Announces Revised Regulations for Family Visit, Residence Visas (QNA)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "MOI announcement of family visit/residence rules, Dec 2023"
+        },
+        {
+          "n": 11,
+          "url": "https://www.dohaguides.com/qatar-family-visit-visa-requirements",
+          "type": "secondary",
+          "title": "Doha Guides: family visit visa requirements",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Family visit visa: QAR 200 per 30 days, extensions, QAR 100 medical, thresholds"
+        }
+      ],
+      "confidence": "low",
+      "confidence_reason": "Secondary hints only; no official statement of a parents long-stay rule, threshold or fee.",
+      "needs_human_verification": [
+        "Whether parents residence is granted now, threshold, fee, committee rules"
+      ],
+      "changes_vs_catalogue": "Catalogue assumes a straightforward service; reality is committee-based and unconfirmed."
+    },
+    {
+      "id": "family-renew",
+      "official_name": {
+        "en": "Renew family residence permit",
+        "ar": "تجديد الإقامة العائلية"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "sponsor",
+      "government_fees": [
+        {
+          "label": "Family RP renewal (wife, children)",
+          "amount_qar": 400,
+          "unit": "per person (period not stated)",
+          "conditions": "Secondary",
+          "source": 1
+        },
+        {
+          "label": "3-year renewal discount",
+          "amount_qar": null,
+          "unit": "20% off",
+          "conditions": "Official summary lists wife, children and family sponsorship",
+          "source": 2
+        }
+      ],
+      "third_party_fees": [],
+      "validity": "1 or 3 years",
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [
+        {
+          "key": "qid",
+          "name_en": "QID of family member",
+          "name_ar": "بطاقة الهوية",
+          "notes": null,
+          "mandatory": true,
+          "source": 2
+        },
+        {
+          "key": "passport",
+          "name_en": "Passport",
+          "name_ar": "جواز السفر",
+          "notes": null,
+          "mandatory": true,
+          "source": 2
+        }
+      ],
+      "steps": [],
+      "conditions_and_exceptions": [],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 1,
+          "url": "https://www.qatarliving.com/en/article/qatar-government-services-resident-fees",
+          "type": "secondary",
+          "title": "Qatar Government Fees for New Residents 2026 (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Fee table 2026; cites MOI/MOL/MOPH"
+        },
+        {
+          "n": 2,
+          "url": "https://hukoomi.gov.qa/en/categories/citizenship-and-residency/renew-residence-permit-for-expatriates",
+          "type": "official",
+          "title": "Renew Residence Permit for Expatriates (Hukoomi) - search summary only",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Page not fetchable (403). Content known only from a search-engine summary of the official page: QAR 1000 company-sponsored, QAR 300 personal/domestic, 20% discount for 3-year renewal"
+        }
+      ],
+      "confidence": "low",
+      "confidence_reason": "Fee only secondary; discount from an official summary.",
+      "needs_human_verification": [
+        "Read the official Hukoomi/Metrash2 service page (fee table, document list, duration); automated access was blocked",
+        "Whether salary/housing is rechecked at renewal"
+      ],
+      "changes_vs_catalogue": "Add the 20% three-year discount."
+    },
+    {
+      "id": "domestic-visa",
+      "official_name": {
+        "en": "Domestic worker entry visa and residence",
+        "ar": "تأشيرة وإقامة عاملة منزلية"
+      },
+      "authority": "MOL/MOI",
+      "authority_current_name": {
+        "en": "Ministry of Labour / Ministry of Interior",
+        "ar": "وزارة العمل / وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "resident sponsor",
+      "government_fees": [
+        {
+          "label": "Domestic worker work-entry visa",
+          "amount_qar": 300,
+          "unit": "per visa",
+          "conditions": "Secondary",
+          "source": 15
+        },
+        {
+          "label": "Domestic worker residence permit",
+          "amount_qar": 300,
+          "unit": "per year",
+          "conditions": "Personal sponsorship rate; secondary",
+          "source": 15
+        }
+      ],
+      "third_party_fees": [
+        {
+          "label": "Medical examination",
+          "amount_qar": 100,
+          "notes": "",
+          "source": 15
+        }
+      ],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [],
+      "steps": [],
+      "conditions_and_exceptions": [
+        "Request is submitted on Metrash; Qatar Visa Centre procedures may apply before travel depending on origin",
+        "No universal minimum sponsor salary published on the official page, per Qatar Living"
+      ],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 1,
+          "url": "https://www.qatarliving.com/en/article/qatar-government-services-resident-fees",
+          "type": "secondary",
+          "title": "Qatar Government Fees for New Residents 2026 (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Fee table 2026; cites MOI/MOL/MOPH"
+        },
+        {
+          "n": 15,
+          "url": "https://www.qatarliving.com/en/article/hiring-maid-domestic-helper-qatar-costs-agencies-legal",
+          "type": "secondary",
+          "title": "Hiring a Maid or Domestic Helper in Qatar 2026 (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Domestic worker fees: visa QAR 300, RP QAR 300/year"
+        }
+      ],
+      "confidence": "low",
+      "confidence_reason": "Secondary only.",
+      "needs_human_verification": [
+        "Sponsor eligibility, recruitment agency rules, official document list"
+      ],
+      "changes_vs_catalogue": "Overlaps catalogue 'domestic' (labour); fee data added."
+    },
+    {
+      "id": "visit-family",
+      "official_name": {
+        "en": "Family visit visa",
+        "ar": "تأشيرة زيارة عائلية"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "sponsor (resident)",
+      "government_fees": [
+        {
+          "label": "Family visit visa (30 days)",
+          "amount_qar": 200,
+          "unit": "per person",
+          "conditions": "Secondary",
+          "source": 11
+        },
+        {
+          "label": "Extension",
+          "amount_qar": 200,
+          "unit": "per additional month",
+          "conditions": "Secondary",
+          "source": 11
+        }
+      ],
+      "third_party_fees": [
+        {
+          "label": "Medical check for extension",
+          "amount_qar": 100,
+          "notes": "",
+          "source": 11
+        },
+        {
+          "label": "Mandatory health insurance for the visitor",
+          "amount_qar": null,
+          "notes": "Reported from about QAR 50 per month; unverified",
+          "source": 11
+        }
+      ],
+      "validity": "30 days; extension up to 5 more months for spouse/children (6 months total), 2 more months for other relatives",
+      "processing_time": {
+        "official": null,
+        "typical_days": [
+          3,
+          7
+        ]
+      },
+      "required_documents": [
+        {
+          "key": "passport",
+          "name_en": "Visitor passport (6+ months validity)",
+          "name_ar": "جواز السفر",
+          "notes": null,
+          "mandatory": true,
+          "source": 11
+        },
+        {
+          "key": "qid",
+          "name_en": "Sponsor QID",
+          "name_ar": "بطاقة الهوية",
+          "notes": null,
+          "mandatory": true,
+          "source": 12
+        },
+        {
+          "key": "relationship",
+          "name_en": "Proof of relationship",
+          "name_ar": "إثبات صلة القرابة",
+          "notes": "Attested marriage certificate for spouses",
+          "mandatory": true,
+          "source": 11
+        },
+        {
+          "key": "salary",
+          "name_en": "Sponsor contract with salary",
+          "name_ar": "عقد عمل",
+          "notes": null,
+          "mandatory": true,
+          "source": 3
+        },
+        {
+          "key": "insurance",
+          "name_en": "Health insurance for the whole stay",
+          "name_ar": "تأمين صحي",
+          "notes": "Required for all family visit applicants under the 2023 rules",
+          "mandatory": true,
+          "source": 4
+        }
+      ],
+      "steps": [
+        "Metrash2 > Visa > Issue Visa > Family Visit",
+        "After approval pay the fee and buy insurance",
+        "Visitor enters; extension with medical check"
+      ],
+      "conditions_and_exceptions": [
+        "Sponsor in a non-labour (specialised/technical) profession with at least QAR 5,000 salary and verified family housing; one secondary source says QAR 10,000 for relatives other than spouse/children (unconfirmed)"
+      ],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 3,
+          "url": "https://www.qna.org.qa/en/News-Area/News/2023-12/03/0044-moi-announces-revised-regulations-for-family-visit,-residence-visas",
+          "type": "official",
+          "title": "MoI Announces Revised Regulations for Family Visit, Residence Visas (QNA)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "MOI announcement of family visit/residence rules, Dec 2023"
+        },
+        {
+          "n": 4,
+          "url": "https://www.fragomen.com/insights/qatar-revised-family-residency-and-visit-visa-requirements-for-sponsoring-principals.html",
+          "type": "secondary",
+          "title": "Fragomen: Qatar revised family residency and visit visa requirements",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Family residency and visit thresholds"
+        },
+        {
+          "n": 11,
+          "url": "https://www.dohaguides.com/qatar-family-visit-visa-requirements",
+          "type": "secondary",
+          "title": "Doha Guides: family visit visa requirements",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Family visit visa: QAR 200 per 30 days, extensions, QAR 100 medical, thresholds"
+        },
+        {
+          "n": 12,
+          "url": "https://www.qatarliving.com/en/article/how-apply-qatar-family-visit-visa-online",
+          "type": "secondary",
+          "title": "How to apply for Qatar family visit visa online (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Family visit application steps (article dated 2021, partly outdated)"
+        }
+      ],
+      "confidence": "medium",
+      "confidence_reason": "Eligibility from an official MOI announcement and a law firm; fees only secondary.",
+      "needs_human_verification": [
+        "Current fee table on Metrash2",
+        "Whether QAR 10,000 applies to other relatives",
+        "Insurance rules",
+        "Impact of extension rules resuming 7 June 2026"
+      ],
+      "changes_vs_catalogue": "Add insurance, QAR 5,000 threshold, 30-day validity, extension fee."
+    },
+    {
+      "id": "visit-business",
+      "official_name": {
+        "en": "Business visit visa (via company sponsor)",
+        "ar": "تأشيرة زيارة عمل"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "company",
+      "government_fees": [
+        {
+          "label": "Business visit visa",
+          "amount_qar": null,
+          "unit": null,
+          "conditions": "Secondary sources conflict (about QAR 100 per month; QAR 200; QAR 50 for 72 hours); not reliable",
+          "source": 17
+        }
+      ],
+      "third_party_fees": [],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [
+        {
+          "key": "cr",
+          "name_en": "Company commercial registration and Establishment ID",
+          "name_ar": "السجل التجاري وبطاقة المنشأة",
+          "notes": null,
+          "mandatory": true,
+          "source": 17
+        },
+        {
+          "key": "passport",
+          "name_en": "Visitor passport",
+          "name_ar": "جواز السفر",
+          "notes": null,
+          "mandatory": true,
+          "source": 17
+        },
+        {
+          "key": "invite",
+          "name_en": "Invitation letter",
+          "name_ar": "خطاب دعوة",
+          "notes": null,
+          "mandatory": true,
+          "source": 17
+        }
+      ],
+      "steps": [],
+      "conditions_and_exceptions": [
+        "Citizens of 102+ countries enter visa-free; others use Hayya (tourist e-visa A1, QAR 100) or a company-sponsored visa"
+      ],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 14,
+          "url": "https://visitqatar.com/intl-en/plan-your-trip/visas/visa-details",
+          "type": "official",
+          "title": "Visit Qatar visa details",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Official tourism site: visa-free for 102+ nationalities, Hayya e-visa A1 QAR 100"
+        },
+        {
+          "n": 17,
+          "url": "https://blog.wego.com/qatar-business-visa/",
+          "type": "secondary",
+          "title": "Wego: Qatar business visa",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Business visa fees inconsistent across secondary text"
+        }
+      ],
+      "confidence": "low",
+      "confidence_reason": "Official source covers only the tourist visa; business fees are secondary and inconsistent.",
+      "needs_human_verification": [
+        "Fee and channel (Metrash2 company visa vs Hayya)"
+      ],
+      "changes_vs_catalogue": "Hayya handles many entries; confirm what the client needs."
+    },
+    {
+      "id": "visa-extend",
+      "official_name": {
+        "en": "Extend visit visa",
+        "ar": "تمديد تأشيرة الزيارة"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "sponsor or visitor",
+      "government_fees": [
+        {
+          "label": "Visit visa extension",
+          "amount_qar": 200,
+          "unit": "per additional month",
+          "conditions": "Family visit; secondary",
+          "source": 11
+        }
+      ],
+      "third_party_fees": [
+        {
+          "label": "Medical check for extension",
+          "amount_qar": 100,
+          "notes": "",
+          "source": 11
+        }
+      ],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [],
+      "steps": [],
+      "conditions_and_exceptions": [
+        "A free automatic one-month extension introduced 28 Feb 2026 ended on 7 June 2026; standard rules and fees apply again",
+        "Return ticket and passport needed"
+      ],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 5,
+          "url": "https://taxnews.ey.com/news/2026-1189-qatar-announces-suspension-of-entry-visa-extension-measures-and-resumption-of-standard-visa-regulations",
+          "type": "secondary",
+          "title": "EY Tax Alert 4 June 2026",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "MOI announcement of 28 May 2026 as reported by EY: free automatic one-month extension (from 28 Feb 2026) ended, standard rules resume 7 June 2026"
+        },
+        {
+          "n": 11,
+          "url": "https://www.dohaguides.com/qatar-family-visit-visa-requirements",
+          "type": "secondary",
+          "title": "Doha Guides: family visit visa requirements",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Family visit visa: QAR 200 per 30 days, extensions, QAR 100 medical, thresholds"
+        }
+      ],
+      "confidence": "low",
+      "confidence_reason": "Rule change from an MOI announcement via EY (secondary); fees secondary.",
+      "needs_human_verification": [
+        "Current extension fee and eligible categories on Metrash2"
+      ],
+      "changes_vs_catalogue": "Mention the 7 June 2026 resumption."
+    },
+    {
+      "id": "reentry",
+      "official_name": {
+        "en": "Return (re-entry) permit for residents",
+        "ar": "تصريح عودة للمقيم"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "resident or sponsor",
+      "government_fees": [
+        {
+          "label": "Return permit (QID lost abroad, away more than 6 months)",
+          "amount_qar": 500,
+          "unit": "per permit",
+          "conditions": "Secondary",
+          "source": 9
+        }
+      ],
+      "third_party_fees": [],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [],
+      "steps": [],
+      "conditions_and_exceptions": [
+        "Returning residents with a valid QID generally need no permit; it applies in expired or lost-card cases (Hukoomi lists 'Request to issue return permit for resident')"
+      ],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 9,
+          "url": "https://www.qatarliving.com/en/article/what-do-if-you-lose-your-residency-card-qatar-id",
+          "type": "secondary",
+          "title": "What to do if you lose your Qatar ID (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Lost QID: QAR 200 (QAR 20 Q-Post delivery); lost abroad: QAR 200 if away under 6 months, QAR 500 return permit if over 6 months. Seen via search summary"
+        }
+      ],
+      "confidence": "low",
+      "confidence_reason": "Secondary only.",
+      "needs_human_verification": [
+        "Who needs a return permit today; fee; documents"
+      ],
+      "changes_vs_catalogue": "Official term is return permit and applies to specific cases only."
+    },
+    {
+      "id": "exit-permit",
+      "official_name": {
+        "en": "Exit permit (limited categories)",
+        "ar": "تصريح الخروج"
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "unclear",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "employer",
+      "government_fees": [
+        {
+          "label": "Exit permit",
+          "amount_qar": null,
+          "unit": null,
+          "conditions": "No fee found",
+          "source": null
+        }
+      ],
+      "third_party_fees": [],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [],
+      "steps": [],
+      "conditions_and_exceptions": [
+        "Exit permits abolished for almost all workers (Law 13/2018; Jan 2020 decision); remain for armed forces and a limited number of employer-designated key posts"
+      ],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 10,
+          "url": "https://www.ilo.org/resource/news/exit-permits-consigned-history-almost-all-migrant-workers-qatar",
+          "type": "secondary",
+          "title": "ILO: exit permits consigned to history",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Exit permits abolished for almost all workers (Law 13/2018; ministerial decision Jan 2020)"
+        }
+      ],
+      "confidence": "low",
+      "confidence_reason": "Abolition documented by ILO (secondary); remaining scope not checked officially.",
+      "needs_human_verification": [
+        "Whether the service should stay in the catalogue"
+      ],
+      "changes_vs_catalogue": "Mostly obsolete; keep only for exempt categories."
+    }
+  ],
+  "missing_services": [
+    {
+      "id": "employer-incoming-worker-services",
+      "official_name": {
+        "en": "Employer services for incoming workers (contract entry, QVC fees, medical booking via Metrash)",
+        "ar": null
+      },
+      "authority": "MOI",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Metrash2 app / MOI website",
+      "applicant": "employer",
+      "government_fees": [],
+      "third_party_fees": [],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [],
+      "steps": [],
+      "conditions_and_exceptions": [
+        "From April 2026 employers can add worker contract details, pay QVC fees and book medical appointments through Metrash before arrival"
+      ],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 8,
+          "url": "https://www.qatarliving.com/en/article/qatar-government-services-online-changes",
+          "type": "secondary",
+          "title": "Qatar Government Services 2026: What Changed (Qatar Living)",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "2026 changes: new Metrash, 20% three-year renewal reduction, QVC employer services April 2026"
+        }
+      ],
+      "confidence": "low",
+      "confidence_reason": "One secondary report.",
+      "needs_human_verification": [
+        "Details on the MOI site"
+      ],
+      "changes_vs_catalogue": "Not in catalogue."
+    },
+    {
+      "id": "hayya-visa",
+      "official_name": {
+        "en": "Hayya tourist / GCC resident e-visa",
+        "ar": "هيا"
+      },
+      "authority": "MOI / Hayya",
+      "authority_current_name": {
+        "en": "Ministry of Interior",
+        "ar": "وزارة الداخلية"
+      },
+      "status": "active",
+      "channel": "Hayya platform (hayya.qa)",
+      "applicant": "visitor",
+      "government_fees": [
+        {
+          "label": "Tourist visa A1",
+          "amount_qar": 100,
+          "unit": "per application",
+          "conditions": "",
+          "source": 14
+        }
+      ],
+      "third_party_fees": [],
+      "validity": null,
+      "processing_time": {
+        "official": null,
+        "typical_days": null
+      },
+      "required_documents": [],
+      "steps": [],
+      "conditions_and_exceptions": [],
+      "penalties_for_late_renewal": null,
+      "sources": [
+        {
+          "n": 14,
+          "url": "https://visitqatar.com/intl-en/plan-your-trip/visas/visa-details",
+          "type": "official",
+          "title": "Visit Qatar visa details",
+          "retrieved_on": "2026-11-26",
+          "language": "en",
+          "note": "Official tourism site: visa-free for 102+ nationalities, Hayya e-visa A1 QAR 100"
+        }
+      ],
+      "confidence": "medium",
+      "confidence_reason": "Official tourism site.",
+      "needs_human_verification": [
+        "Hayya fee table"
+      ],
+      "changes_vs_catalogue": "Not in catalogue."
+    }
+  ],
+  "catalogue_corrections": [
+    "Exit permits no longer needed for almost all workers; catalogue exit-permit service is largely obsolete",
+    "Post-cancellation grace period is now 14 days (June 2026); update rp-cancel messaging",
+    "Free automatic one-month entry-visa extension ended 7 June 2026",
+    "rp-transfer and rp-profession depend on Ministry of Labour contract changes, not only MOI",
+    "Catalogue durations and fees were samples; none are official"
+  ],
+  "research_limits": "Hukoomi (hukoomi.gov.qa) and moi.gov.qa returned 403 (Cloudflare challenge) or 404 to automated fetch, so the official service pages themselves could not be read. Most figures therefore come from news, law firm alerts and Qatar Living guides (secondary), or from search-engine summaries of official pages."
+}

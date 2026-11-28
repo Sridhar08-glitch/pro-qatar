@@ -1,0 +1,1293 @@
+{
+ "category": "labour",
+ "retrieved_on": "2026-11-26",
+ "access_note": "Hukoomi and several MOL pages returned HTTP 403 to automated fetch; Hukoomi content here comes from search-result excerpts.",
+ "services": [
+  {
+   "id": "mol-file",
+   "official_name": {
+    "en": "Register establishment with the Ministry of Labour (establishment registry)",
+    "ar": "تسجيل المنشأة في وزارة العمل"
+   },
+   "authority": "MOL",
+   "authority_current_name": {
+    "en": "Ministry of Labour",
+    "ar": "وزارة العمل"
+   },
+   "status": "active",
+   "channel": "MoCI Single Window (automatic with new CR); MOL Establishments portal otherwise",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Establishment registration with new commercial licence",
+     "amount_qar": 200,
+     "unit": "per registration",
+     "conditions": "Search excerpt says QR200, issued automatically with the new licence; underlying page not identified",
+     "source": 21
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Follows the commercial registration (MoCI/MoI automatic renewal service exists)",
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration",
+     "name_ar": "السجل التجاري",
+     "notes": null,
+     "mandatory": true,
+     "source": 21
+    },
+    {
+     "key": "signatory",
+     "name_en": "Authorised signatory with smart card / National Authentication login",
+     "name_ar": "المفوض بالتوقيع",
+     "notes": "Per Hukoomi conditions for MOL e-services",
+     "mandatory": true,
+     "source": 4
+    }
+   ],
+   "steps": [
+    "Company is registered through the MoCI Single Window; MOL labour file and approvals are created automatically",
+    "If not created automatically, register the establishment on the MOL Establishments portal (authorised signatory logs in through the National Authentication System)"
+   ],
+   "conditions_and_exceptions": [
+    "Establishments with suspended MOL transactions cannot use fast-track services"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.mol.gov.qa/en",
+     "type": "official",
+     "title": "Ministry of Labour home page (name, Companies / Individuals portals, e-appointment absm.mol.gov.qa)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 21,
+     "url": "https://www.moci.gov.qa/en/mec_news/a-new-set-of-services-for-establishing-companies-launched-via-the-single-window-platform/",
+     "type": "official",
+     "title": "MoCI: single window services; labour approvals issued automatically with new CR (2023); QR200 figure from a search excerpt",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 22,
+     "url": "https://hukoomi.gov.qa/en/categories/employment-and-workplace",
+     "type": "official",
+     "title": "Hukoomi: Jobs and Workplace Services category (search excerpts)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Automatic issuance with new CR is official (MoCI 2023). The QR200 figure comes from an unidentified search excerpt. The official Hukoomi/MOL service page could not be opened (HTTP 403 or JS-rendered), so details rest on search excerpts and secondary reports.",
+   "needs_human_verification": [
+    "Whether QR200 is still charged and who collects it",
+    "Whether a separate manual MOL registration is still ever needed in 2026"
+   ],
+   "changes_vs_catalogue": "For new companies this is mostly automatic at CR issuance, so the PRO task is verification and signatory/portal access, not a standalone paid filing."
+  },
+  {
+   "id": "recruit",
+   "official_name": {
+    "en": "Recruitment approval (labour recruitment approval / work visa quota)",
+    "ar": "موافقة الاستقدام"
+   },
+   "authority": "MOL",
+   "authority_current_name": {
+    "en": "Ministry of Labour",
+    "ar": "وزارة العمل"
+   },
+   "status": "active",
+   "channel": "Hukoomi / MOL Establishments portal (e-service, fast-track option); then MOI Metrash2 for the visa",
+   "applicant": "employer",
+   "government_fees": [],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": "Fast-track: approval granted automatically to law-compliant establishments (service launched Feb 2022, secondary)",
+    "typical_days": null
+   },
+   "required_documents": null,
+   "steps": [
+    "Establishment logs in to MOL e-services with smart card via the National Authentication System",
+    "Request recruitment approval (fast-track for compliant establishments, otherwise normal review)",
+    "After approval, the work visa is requested from MOI (Metrash2)"
+   ],
+   "conditions_and_exceptions": [
+    "New establishments: fast-track limited to 10 visa approvals on the first request (secondary)",
+    "Establishments with suspended MOL transactions are not eligible",
+    "Decision 61/2026 (Oct 2026) tightens licensing of overseas recruitment OFFICES (QR750,000 deposit); this is not an employer fee"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.mol.gov.qa/en",
+     "type": "official",
+     "title": "Ministry of Labour home page (name, Companies / Individuals portals, e-appointment absm.mol.gov.qa)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 12,
+     "url": "https://www.clydeco.com/en/insights/2026/07/qatar-updates-the-labour-law-what-employers-need",
+     "type": "secondary",
+     "title": "Clyde and Co (Jul 2026): Law No. 9 of 2026 amending the Labour Law",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 13,
+     "url": "https://www.legit.ng/people/1740019-qatar-announces-deposit-amount-paid-recruiting-foreigners/",
+     "type": "secondary",
+     "title": "Report on Minister of Labour Decision 61 of 2026 (recruitment offices, QR750,000 deposit)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 17,
+     "url": "https://www.legit.ng/world/1740108-qatar-publishes-conditions-fast-track-electronic-service-foreign-worker-visa-approvals/",
+     "type": "secondary",
+     "title": "Report: conditions of fast-track e-service for work visa approvals (service launched Feb 2022)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 22,
+     "url": "https://hukoomi.gov.qa/en/categories/employment-and-workplace",
+     "type": "official",
+     "title": "Hukoomi: Jobs and Workplace Services category (search excerpts)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Process outline from secondary reports on the fast-track service; no official fee or document list retrieved. The official Hukoomi/MOL service page could not be opened (HTTP 403 or JS-rendered), so details rest on search excerpts and secondary reports.",
+   "needs_human_verification": [
+    "Exact MOL fee (if any) for a recruitment approval",
+    "Official document list and quota rules",
+    "Current fast-track conditions"
+   ],
+   "changes_vs_catalogue": "No government fee established; 'quota' wording may be outdated since approvals are request-based and automatic for compliant companies."
+  },
+  {
+   "id": "work-visa",
+   "official_name": {
+    "en": "New employee work visa (entry visa and work permit)",
+    "ar": "تأشيرة عمل وتصريح عمل لموظف جديد"
+   },
+   "authority": "MOL",
+   "authority_current_name": {
+    "en": "Ministry of Labour",
+    "ar": "وزارة العمل"
+   },
+   "status": "active",
+   "channel": "MOL e-services (work permit) + MOI Metrash2 (entry visa) + Qatar Visa Centres abroad",
+   "applicant": "employer",
+   "government_fees": [
+    {
+     "label": "Annual work permit, private sector worker",
+     "amount_qar": 100,
+     "unit": "per worker per year",
+     "conditions": "New, renewal and replacement all QR100. Ministerial Decision 32/2025. Secondary reports agree on QR100 but give the effective date as 25 Sep 2025 (Peninsula) or October 2025 (DLA Piper). Exempt: Qatari nationals, children of Qatari women, GCC citizens.",
+     "source": 7
+    },
+    {
+     "label": "Work-entry visa (MOI)",
+     "amount_qar": 300,
+     "unit": "per visa",
+     "conditions": "Qatar Living 2026 says QR300; another Qatar Living guide says about QR200. Conflict, unconfirmed",
+     "source": 14
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Medical fitness exam",
+     "amount_qar": null,
+     "unit": "per person",
+     "conditions": "Secondary source gives about QR100-150; imprecise",
+     "source": 15
+    },
+    {
+     "label": "Biometrics / fingerprinting",
+     "amount_qar": null,
+     "unit": "per person",
+     "conditions": "About QR100 per a secondary source; unverified",
+     "source": 15
+    }
+   ],
+   "validity": "Work permit: one year, renewable",
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "passport",
+     "name_en": "Valid passport",
+     "name_ar": "جواز السفر",
+     "notes": "Secondary: 6+ months validity recommended",
+     "mandatory": true,
+     "source": 14
+    },
+    {
+     "key": "contract",
+     "name_en": "Employment contract (authenticated)",
+     "name_ar": "عقد العمل",
+     "notes": null,
+     "mandatory": true,
+     "source": 14
+    },
+    {
+     "key": "cert",
+     "name_en": "Attested educational certificates",
+     "name_ar": "الشهادات",
+     "notes": "Secondary; depends on profession",
+     "mandatory": false,
+     "source": 14
+    },
+    {
+     "key": "police",
+     "name_en": "Police clearance",
+     "name_ar": "شهادة حسن سيرة وسلوك",
+     "notes": "Secondary; depends on country",
+     "mandatory": false,
+     "source": 14
+    },
+    {
+     "key": "photo",
+     "name_en": "Passport photos",
+     "name_ar": "صور شخصية",
+     "notes": null,
+     "mandatory": true,
+     "source": 14
+    }
+   ],
+   "steps": [
+    "Employer holds recruitment approval",
+    "Worker signs authenticated contract (Qatar Visa Centre in some countries: contract review, biometrics, medical, paid by employer)",
+    "Employer requests the work visa on Metrash2",
+    "Worker enters; medical, fingerprints, residence permit/QID and work permit follow"
+   ],
+   "conditions_and_exceptions": [
+    "Qatar Visa Centres operate in Bangladesh, India, Nepal, Pakistan, Philippines, Sri Lanka (secondary)",
+    "Fees exempt for Qatari nationals, children of Qatari women, GCC citizens"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 7,
+     "url": "https://thepeninsulaqatar.com/article/26/09/2025/ministry-of-labour-specifies-revised-fees-for-work-permits-worker-recruitment-other-services",
+     "type": "secondary",
+     "title": "The Peninsula: MoL revised fees, Decision 32 of 2025 (effective 25 Sep 2025 per this article)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 8,
+     "url": "https://www.middleeastbriefing.com/news/qatar-revises-work-permit-and-labour-service-fees/",
+     "type": "secondary",
+     "title": "Middle East Briefing: Decision 32 of 2025 fee schedule",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 9,
+     "url": "https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2025/qatar-announces-new-labour-fees-and-exemptions",
+     "type": "secondary",
+     "title": "DLA Piper: new labour fees and exemptions (says effective October 2025)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 14,
+     "url": "https://www.qatarliving.com/en/article/how-to-get-work-visa-qatar",
+     "type": "secondary",
+     "title": "Qatar Living: How to get a work visa in Qatar 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 15,
+     "url": "https://www.qatarliving.com/en/article/employee-sponsorship-costs-qatar-smes",
+     "type": "secondary",
+     "title": "Qatar Living: employee sponsorship costs 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 22,
+     "url": "https://hukoomi.gov.qa/en/categories/employment-and-workplace",
+     "type": "official",
+     "title": "Hukoomi: Jobs and Workplace Services category (search excerpts)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Work permit QR100 is stated consistently by several secondary sources citing Decision 32/2025; visa fee and documents are secondary only and conflict. The official Hukoomi/MOL service page could not be opened (HTTP 403 or JS-rendered), so details rest on search excerpts and secondary reports.",
+   "needs_human_verification": [
+    "Entry visa fee (QR200 vs QR300)",
+    "Official document list on the MOL/MOI page",
+    "Effective date of the QR100 permit fee"
+   ],
+   "changes_vs_catalogue": "Work permit fee is QR100 per year, far below older QR500 pages. Separate the MOL work permit from the MOI visa and QID (see residence category)."
+  },
+  {
+   "id": "contract-auth",
+   "official_name": {
+    "en": "Authentication of employment contract (digital multilingual contract system)",
+    "ar": "توثيق عقد العمل"
+   },
+   "authority": "MOL",
+   "authority_current_name": {
+    "en": "Ministry of Labour",
+    "ar": "وزارة العمل"
+   },
+   "status": "active",
+   "channel": "Hukoomi / MOL digital authentication system",
+   "applicant": "employer",
+   "government_fees": [
+    {
+     "label": "Digital authentication of company employment contract",
+     "amount_qar": 0,
+     "unit": "per contract",
+     "conditions": "Hukoomi excerpt states no fee",
+     "source": 3
+    },
+    {
+     "label": "Attestation of seals, contracts, certificates (Decision 32/2025)",
+     "amount_qar": 20,
+     "unit": "per request",
+     "conditions": "Unclear whether this applies to the digital contract system; exempt for Qatari/GCC cases",
+     "source": 7
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Duration of the contract",
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "contract",
+     "name_en": "Employment contract signed by worker and authorised signatory",
+     "name_ar": "عقد العمل موقع",
+     "notes": "System adds further attachments automatically by contract type",
+     "mandatory": true,
+     "source": 3
+    }
+   ],
+   "steps": [
+    "Create the contract in the system and print it",
+    "Both parties sign; upload the signed contract",
+    "Submit for MOL officer verification",
+    "Contract is e-authenticated; print with the new authentication code"
+   ],
+   "conditions_and_exceptions": [
+    "Old page for relatives-sponsored permits listed QR60 for contract authentication: outdated"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 3,
+     "url": "https://hukoomi.gov.qa/en/categories/workforce-management/digital-authentication-system-for-multilingual-employment-contract",
+     "type": "official",
+     "title": "Hukoomi: Digital Authentication System for Multilingual Employment Contract (search excerpt only; fetch returned 403)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 5,
+     "url": "https://hukoomi.gov.qa/en/service/request-renewal-of-work-permit-for-those-sponsored-by-their-relatives",
+     "type": "official",
+     "title": "Hukoomi: renewal of work permit for those sponsored by relatives (search excerpt; older fees QR500 + QR60)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 7,
+     "url": "https://thepeninsulaqatar.com/article/26/09/2025/ministry-of-labour-specifies-revised-fees-for-work-permits-worker-recruitment-other-services",
+     "type": "secondary",
+     "title": "The Peninsula: MoL revised fees, Decision 32 of 2025 (effective 25 Sep 2025 per this article)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Official Hukoomi excerpt says no fee and gives steps; the QR20 attestation fee may or may not apply. Page body not opened.",
+   "needs_human_verification": [
+    "Whether any QR20 attestation fee applies to contract authentication",
+    "Real processing time"
+   ],
+   "changes_vs_catalogue": "Government fee appears to be zero; catalogue 1-3 days may be longer than the digital process."
+  },
+  {
+   "id": "contract-amend",
+   "official_name": {
+    "en": "Contract amendment",
+    "ar": "تعديل عقد العمل"
+   },
+   "authority": "MOL",
+   "authority_current_name": {
+    "en": "Ministry of Labour",
+    "ar": "وزارة العمل"
+   },
+   "status": "unclear",
+   "channel": "Hukoomi / MOL digital contract system",
+   "applicant": "employer",
+   "government_fees": [],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": null,
+   "steps": [],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 3,
+     "url": "https://hukoomi.gov.qa/en/categories/workforce-management/digital-authentication-system-for-multilingual-employment-contract",
+     "type": "official",
+     "title": "Hukoomi: Digital Authentication System for Multilingual Employment Contract (search excerpt only; fetch returned 403)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 22,
+     "url": "https://hukoomi.gov.qa/en/categories/employment-and-workplace",
+     "type": "official",
+     "title": "Hukoomi: Jobs and Workplace Services category (search excerpts)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "unverified",
+   "confidence_reason": "No page specific to contract amendment was found.",
+   "needs_human_verification": [
+    "Whether a dedicated amendment e-service exists; fee; documents"
+   ],
+   "changes_vs_catalogue": "No researched data; keep catalogue entry marked unverified."
+  },
+  {
+   "id": "transfer",
+   "official_name": {
+    "en": "Change of employer (within the labour market)",
+    "ar": "تغيير صاحب العمل"
+   },
+   "authority": "MOL",
+   "authority_current_name": {
+    "en": "Ministry of Labour",
+    "ar": "وزارة العمل"
+   },
+   "status": "active",
+   "channel": "Hukoomi / MOL Individuals and Establishments portals (National Authentication System login); MOI updates residence",
+   "applicant": "employee",
+   "government_fees": [
+    {
+     "label": "Employer change application",
+     "amount_qar": 0,
+     "unit": "per application",
+     "conditions": "Hukoomi excerpt states no fees; new work permit fee (QR100) may be collected separately, unconfirmed",
+     "source": 4
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "New work permit annual",
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "contract",
+     "name_en": "New authenticated employment contract",
+     "name_ar": "عقد العمل",
+     "notes": "Worker and new employer both authenticate in the system",
+     "mandatory": true,
+     "source": 11
+    }
+   ],
+   "steps": [
+    "Eligibility: no ban on worker or establishment, new employer registration valid, no pending change request, phone number registered in worker's name, residency type work",
+    "Worker or new employer submits via portal; national address registered for all parties",
+    "Both parties authenticate the contract",
+    "Current employer is notified and may comment",
+    "MOL reviews; MOI updates residence/employment status"
+   ],
+   "conditions_and_exceptions": [
+    "Only the new employer and the worker can apply",
+    "Notice period: one month if under two years' service, two months after two years (Law 18/2020, per secondary sources)",
+    "Non-compete clauses may block a change; Law 9/2026 extends post-termination non-compete from one to two years"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 4,
+     "url": "https://hukoomi.gov.qa/en/services/request-to-change-from-one-employer-to-another-within-labor-market",
+     "type": "official",
+     "title": "Hukoomi: Request to Change from One Employer to Another (search excerpt only; fetch 403)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 11,
+     "url": "https://thepeninsulaqatar.com/article/25/03/2026/ministry-of-labour-e-services-make-changing-employers-in-qatar-easier",
+     "type": "secondary",
+     "title": "The Peninsula (25 Mar 2026): MoL e-services for changing employers",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 12,
+     "url": "https://www.clydeco.com/en/insights/2026/07/qatar-updates-the-labour-law-what-employers-need",
+     "type": "secondary",
+     "title": "Clyde and Co (Jul 2026): Law No. 9 of 2026 amending the Labour Law",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 19,
+     "url": "https://www.ilo.org/resource/news/labour-market-mobility-qatar",
+     "type": "secondary",
+     "title": "ILO: labour market mobility in Qatar (NOC removal, Law 18 of 2020)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Official Hukoomi excerpt gives fee, conditions and parties; steps from a March 2026 news report. Not opened directly.",
+   "needs_human_verification": [
+    "Whether the QR100 work permit fee is charged on transfer",
+    "Real processing time",
+    "Notice period text after Law 9/2026"
+   ],
+   "changes_vs_catalogue": "Catalogue lists 'noc' among transfer documents, but no NOC is required since 2020. Applicant is the worker or the new employer, not the old employer."
+  },
+  {
+   "id": "noc",
+   "official_name": {
+    "en": "No-objection certificate (NOC)",
+    "ar": "شهادة عدم ممانعة"
+   },
+   "authority": "MOL",
+   "authority_current_name": {
+    "en": "Ministry of Labour",
+    "ar": "وزارة العمل"
+   },
+   "status": "discontinued",
+   "channel": "n/a",
+   "applicant": "employee",
+   "government_fees": [],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": null,
+   "steps": [],
+   "conditions_and_exceptions": [
+    "Law 18 of 2020 removed the NOC requirement for changing jobs (in force 9 Sep 2020)",
+    "Some banks or bodies may still ask for an employer letter; that is not a government service"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 11,
+     "url": "https://thepeninsulaqatar.com/article/25/03/2026/ministry-of-labour-e-services-make-changing-employers-in-qatar-easier",
+     "type": "secondary",
+     "title": "The Peninsula (25 Mar 2026): MoL e-services for changing employers",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 19,
+     "url": "https://www.ilo.org/resource/news/labour-market-mobility-qatar",
+     "type": "secondary",
+     "title": "ILO: labour market mobility in Qatar (NOC removal, Law 18 of 2020)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Abolition reported by ILO and several secondary sources; no MOL page listing a current NOC service was found.",
+   "needs_human_verification": [
+    "Confirm no residual MOL NOC service exists (for example secondment or special permits)"
+   ],
+   "changes_vs_catalogue": "Remove 'noc' as a government service or relabel it as an employer-issued letter (no government fee). Remove 'noc' from transfer documents."
+  },
+  {
+   "id": "wps",
+   "official_name": {
+    "en": "Wage Protection System (WPS): set-up and monthly salary file",
+    "ar": "نظام حماية الأجور"
+   },
+   "authority": "MOL",
+   "authority_current_name": {
+    "en": "Ministry of Labour",
+    "ar": "وزارة العمل"
+   },
+   "status": "active",
+   "channel": "Banks / exchange houses (WPS salary files) with MOL monitoring",
+   "applicant": "employer",
+   "government_fees": [
+    {
+     "label": "WPS participation",
+     "amount_qar": null,
+     "unit": "-",
+     "conditions": "No government fee found",
+     "source": 10
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Bank salary-file / transfer charges",
+     "amount_qar": null,
+     "unit": "per bank",
+     "conditions": "Bank-specific, not researched",
+     "source": null
+    }
+   ],
+   "validity": "Ongoing monthly obligation",
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "payroll",
+     "name_en": "Payroll file in bank WPS format",
+     "name_ar": "ملف الرواتب",
+     "notes": null,
+     "mandatory": true,
+     "source": 10
+    },
+    {
+     "key": "bank",
+     "name_en": "Employer account in Qatar and employee accounts at a Qatar financial institution",
+     "name_ar": "حساب بنكي",
+     "notes": null,
+     "mandatory": true,
+     "source": 10
+    }
+   ],
+   "steps": [
+    "Pay monthly and annual workers through the WPS to the worker's account at a financial institution in Qatar",
+    "Wages fall due on the 1st of each calendar month (two-week workers: 1st of each two-week period); transfer within 7 days of the due date",
+    "Keep records for MOL monitoring"
+   ],
+   "conditions_and_exceptions": [
+    "Decision 50 of 2026 (gazetted 7 Sep 2026, in force 8 Sep 2026) replaced Article 2 of Decision 4 of 2015",
+    "Law 9 of 2026 widens MOL enforcement: suspension of services, naming violators, higher penalties"
+   ],
+   "penalties_for_late_renewal": "Non-compliance can lead to fines and suspension of MOL services (no new permits or transfers). One secondary source reports fines of QR2,000-10,000: unverified",
+   "sources": [
+    {
+     "n": 10,
+     "url": "https://taxnews.ey.com/news/2026-2050-qatar-amends-wage-protection-system-salary-payment-deadlines-effective-8-september-2026",
+     "type": "secondary",
+     "title": "EY: Decision 50 of 2026 amending Wage Protection System rules, effective 8 Sep 2026",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 12,
+     "url": "https://www.clydeco.com/en/insights/2026/07/qatar-updates-the-labour-law-what-employers-need",
+     "type": "secondary",
+     "title": "Clyde and Co (Jul 2026): Law No. 9 of 2026 amending the Labour Law",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 23,
+     "url": "https://www.thepeninsulaqatar.com/article/26/06/2026/qatar-introduces-major-labor-law-reforms-to-boost-market-efficiency-and-investment-climate",
+     "type": "secondary",
+     "title": "The Peninsula (Jun 2026): labour law reforms",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Decision 50/2026 details come from EY and other firms; the Gazette text and MOL portal were not opened.",
+   "needs_human_verification": [
+    "Official text of Decision 50/2026",
+    "Penalty amounts under Law 9/2026",
+    "Any MOL online WPS registration step beyond bank files"
+   ],
+   "changes_vs_catalogue": "Catalogue set-up fee has no government fee behind it. The new rule (transfer within 7 days of due date) should drive the checklist."
+  },
+  {
+   "id": "cancel-wp",
+   "official_name": {
+    "en": "Cancel work permit",
+    "ar": "إلغاء تصريح العمل"
+   },
+   "authority": "MOL",
+   "authority_current_name": {
+    "en": "Ministry of Labour",
+    "ar": "وزارة العمل"
+   },
+   "status": "active",
+   "channel": "MOL e-services (Establishments portal), then MOI Metrash2 for residence cancellation",
+   "applicant": "employer",
+   "government_fees": [
+    {
+     "label": "Work permit cancellation",
+     "amount_qar": null,
+     "unit": "per permit",
+     "conditions": "No fee found",
+     "source": 18
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": null,
+   "steps": [
+    "Employer submits cancellation through MOL e-services; MOI then cancels the residence (see rp-cancel)"
+   ],
+   "conditions_and_exceptions": [
+    "Family-sponsored / GCC / investor special permits have a separate Hukoomi cancellation service, by the establishment or the employee"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 2,
+     "url": "https://www.mol.gov.qa/En/Services",
+     "type": "official",
+     "title": "MOL E-Services and E-Forms listing (page body did not render for our fetch)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 18,
+     "url": "https://hukoomi.gov.qa/en/services/request-to-cancel-a-special-work-permit",
+     "type": "official",
+     "title": "Hukoomi: cancel a special work permit (search excerpt only; family-sponsored / GCC / investor permits)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 22,
+     "url": "https://hukoomi.gov.qa/en/categories/employment-and-workplace",
+     "type": "official",
+     "title": "Hukoomi: Jobs and Workplace Services category (search excerpts)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Only a special-permit cancellation page was seen (excerpt); the standard cancellation page was not found.",
+   "needs_human_verification": [
+    "Standard cancellation flow, fee, documents, and whether final settlement must be cleared first"
+   ],
+   "changes_vs_catalogue": "No researched fee or document list."
+  },
+  {
+   "id": "eosb",
+   "official_name": {
+    "en": "End-of-service settlement (gratuity)",
+    "ar": "مستحقات نهاية الخدمة"
+   },
+   "authority": "MOL",
+   "authority_current_name": {
+    "en": "Ministry of Labour",
+    "ar": "وزارة العمل"
+   },
+   "status": "active",
+   "channel": "Employer payroll; Workers' Support and Insurance Fund for unpaid cases; MOL complaint platform",
+   "applicant": "employer",
+   "government_fees": [
+    {
+     "label": "Government fee for settlement paperwork",
+     "amount_qar": 0,
+     "unit": "-",
+     "conditions": "None found; gratuity is paid by the employer to the worker",
+     "source": 12
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "contract",
+     "name_en": "Employment contract",
+     "name_ar": "عقد العمل",
+     "notes": null,
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "settle",
+     "name_en": "Final settlement statement",
+     "name_ar": "مخالصة نهائية",
+     "notes": "Practice, not an official MOL list",
+     "mandatory": false,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Employer calculates gratuity from last basic salary and pays with final dues",
+    "Disputes go to the Labour Disputes Committee (conciliation first under Law 9/2026)"
+   ],
+   "conditions_and_exceptions": [
+    "Workers' Support and Insurance Fund protects end-of-service entitlements when an employer cannot pay"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 12,
+     "url": "https://www.clydeco.com/en/insights/2026/07/qatar-updates-the-labour-law-what-employers-need",
+     "type": "secondary",
+     "title": "Clyde and Co (Jul 2026): Law No. 9 of 2026 amending the Labour Law",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 22,
+     "url": "https://hukoomi.gov.qa/en/categories/employment-and-workplace",
+     "type": "official",
+     "title": "Hukoomi: Jobs and Workplace Services category (search excerpts)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 23,
+     "url": "https://www.thepeninsulaqatar.com/article/26/06/2026/qatar-introduces-major-labor-law-reforms-to-boost-market-efficiency-and-investment-climate",
+     "type": "secondary",
+     "title": "The Peninsula (Jun 2026): labour law reforms",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "No official page on settlement paperwork; gratuity rule from one secondary snippet.",
+   "needs_human_verification": [
+    "Exact gratuity formula in current law (secondary snippet says 3 weeks per year for first five years, 4 weeks after; older law said 3 weeks)",
+    "Whether MOL offers a settlement attestation service and fee"
+   ],
+   "changes_vs_catalogue": "Mainly calculation and paperwork; no government fee found."
+  },
+  {
+   "id": "labour-case",
+   "official_name": {
+    "en": "Labour complaint and dispute (Unified Platform for Complaints and Whistleblowers; Labour Disputes Committee)",
+    "ar": "الشكاوى والنزاعات العمالية"
+   },
+   "authority": "MOL",
+   "authority_current_name": {
+    "en": "Ministry of Labour",
+    "ar": "وزارة العمل"
+   },
+   "status": "active",
+   "channel": "Hukoomi / MOL unified complaints platform",
+   "applicant": "employee",
+   "government_fees": [
+    {
+     "label": "Filing a labour complaint",
+     "amount_qar": 0,
+     "unit": "per complaint",
+     "conditions": "Hukoomi states no fee",
+     "source": 6
+    }
+   ],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": "Dispute committees aim to decide within 3 weeks of complaint (secondary)",
+    "typical_days": null
+   },
+   "required_documents": null,
+   "steps": [
+    "Log in via National Authentication System and submit the complaint",
+    "Conciliation, then referral to the Labour Disputes Committee",
+    "Track the complaint and print a 'To Whom It May Concern' certificate on the platform"
+   ],
+   "conditions_and_exceptions": [
+    "Employers can also file complaints on the unified platform",
+    "Complaint within one year of the event (secondary)",
+    "Law 9/2026 adds mandatory conciliation with timelines and electronic verification"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 6,
+     "url": "https://hukoomi.gov.qa/en/services/submit-labor-complaint-via-unified-platform-for-complaints-and-whistleblowers",
+     "type": "official",
+     "title": "Hukoomi: Submit Labor Complaint via Unified Platform (search excerpt only)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 12,
+     "url": "https://www.clydeco.com/en/insights/2026/07/qatar-updates-the-labour-law-what-employers-need",
+     "type": "secondary",
+     "title": "Clyde and Co (Jul 2026): Law No. 9 of 2026 amending the Labour Law",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Official Hukoomi excerpt says no fee and says who can file; timelines from secondary reports.",
+   "needs_human_verification": [
+    "Official timelines after Law 9/2026",
+    "Evidence documents accepted"
+   ],
+   "changes_vs_catalogue": "Government fee is zero; our service is support only."
+  },
+  {
+   "id": "domestic",
+   "official_name": {
+    "en": "Domestic worker recruitment and contract (Moawen platform)",
+    "ar": "استقدام العمالة المنزلية - منصة معاون"
+   },
+   "authority": "MOL",
+   "authority_current_name": {
+    "en": "Ministry of Labour",
+    "ar": "وزارة العمل"
+   },
+   "status": "active",
+   "channel": "Moawen platform (moawen.mol.gov.qa, web and app) + MOI Metrash2 recruitment visa approval",
+   "applicant": "sponsor",
+   "government_fees": [],
+   "third_party_fees": [
+    {
+     "label": "Recruitment office fees payable electronically on Moawen",
+     "amount_qar": null,
+     "unit": "per worker",
+     "conditions": "Not found",
+     "source": 16
+    }
+   ],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": null,
+   "steps": [
+    "Get domestic worker recruitment approval via Metrash2, or log in to Moawen if approval exists",
+    "Choose a licensed recruitment office and worker, authenticate contract, pay recruitment fees electronically"
+   ],
+   "conditions_and_exceptions": [
+    "MOL describes Moawen as the only approved digital channel for domestic worker recruitment (secondary); phased launch from Sep 2025",
+    "Domestic workers fall under Law 15 of 2017"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 13,
+     "url": "https://www.legit.ng/people/1740019-qatar-announces-deposit-amount-paid-recruiting-foreigners/",
+     "type": "secondary",
+     "title": "Report on Minister of Labour Decision 61 of 2026 (recruitment offices, QR750,000 deposit)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 16,
+     "url": "https://thepeninsulaqatar.com/article/29/09/2025/qatar-unveils-moawen-platform-to-streamline-domestic-worker-recruitment",
+     "type": "secondary",
+     "title": "The Peninsula: Moawen domestic worker recruitment platform",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Platform known from news only; fees, documents and current phase unverified.",
+   "needs_human_verification": [
+    "Current Moawen phase, fees, document list",
+    "Whether a PRO can act as authorised representative"
+   ],
+   "changes_vs_catalogue": "Catalogue implies a manual MOL process; recruitment is now digital on Moawen."
+  },
+  {
+   "id": "absconding",
+   "official_name": {
+    "en": "Absconding report / withdrawal",
+    "ar": "بلاغ تغيّب / سحب البلاغ"
+   },
+   "authority": "MOI",
+   "authority_current_name": {
+    "en": "Ministry of Interior",
+    "ar": "وزارة الداخلية"
+   },
+   "status": "unclear",
+   "channel": "Metrash2 app / MOI",
+   "applicant": "employer",
+   "government_fees": [],
+   "third_party_fees": [],
+   "validity": null,
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": null,
+   "steps": [
+    "Older reports describe an employer report of runaway workers on Metrash2"
+   ],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 20,
+     "url": "https://www.qatarliving.com/en/article/metrash2-report-runaway-workers",
+     "type": "secondary",
+     "title": "Qatar Living: Metrash2 report runaway workers (older article)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "unverified",
+   "confidence_reason": "Only old or non-authoritative material found; no MOI/MOL page confirming current availability.",
+   "needs_human_verification": [
+    "Whether the service still exists and for whom (domestic vs other workers)",
+    "Withdrawal conditions and consequences"
+   ],
+   "changes_vs_catalogue": "Possible discontinuation for ordinary workers after 2020 reforms; do not sell as a current government service until MOI confirms."
+  }
+ ],
+ "missing_services": [
+  {
+   "id": "moawen",
+   "note": "Domestic worker recruitment now runs through Moawen (moawen.mol.gov.qa); consider adding it or merging with 'domestic'.",
+   "source": 16
+  },
+  {
+   "id": "fast-track-visa",
+   "note": "MOL fast-track e-service: automatic work visa approvals for compliant establishments, max 10 on first request for new companies.",
+   "source": 17
+  },
+  {
+   "id": "recruitment-office-licence",
+   "note": "Overseas recruitment office licence: QR2,000 new/renewal, QR1,000 replacement (Decision 32/2025); Decision 61/2026 adds QR750,000 deposit and premises inspection.",
+   "source": 13
+  },
+  {
+   "id": "special-work-permit",
+   "note": "Special work permits (family-sponsored, GCC, permanent residents, investors) are separate Hukoomi MOL services.",
+   "source": 18
+  },
+  {
+   "id": "worker-notice-to-employer",
+   "note": "Hukoomi service: Worker's Notice to Employer (employer change / leave country).",
+   "source": 4
+  },
+  {
+   "id": "establishment-ban",
+   "note": "Hukoomi: inquire about establishment ban and apply for lifting a ban.",
+   "source": 22
+  }
+ ],
+ "catalogue_corrections": [
+  "Authority name 'MOL' is current: Ministry of Labour, site mol.gov.qa (confirmed on the home page title); the older MADLSA name appears only in archived Hukoomi news.",
+  "Work permit fee is QR100 per year (Decision 32/2025), replacing older pages showing QR500 and QR60 contract authentication.",
+  "'noc' is discontinued as a government service since Law 18 of 2020; remove from transfer documents.",
+  "WPS deadline rule changed by Decision 50/2026 (due 1st of month, transfer within 7 days).",
+  "Law No. 9 of 2026 (Gazette 25 Jun 2026) amends the Labour Law: conciliation, non-compete, strikes, enforcement powers, freelance and part-time work.",
+  "'absconding' (MOI): current availability for non-domestic workers unclear."
+ ],
+ "sources_index": [
+  {
+   "n": 1,
+   "url": "https://www.mol.gov.qa/en",
+   "type": "official",
+   "title": "Ministry of Labour home page (name, Companies / Individuals portals, e-appointment absm.mol.gov.qa)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 2,
+   "url": "https://www.mol.gov.qa/En/Services",
+   "type": "official",
+   "title": "MOL E-Services and E-Forms listing (page body did not render for our fetch)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 3,
+   "url": "https://hukoomi.gov.qa/en/categories/workforce-management/digital-authentication-system-for-multilingual-employment-contract",
+   "type": "official",
+   "title": "Hukoomi: Digital Authentication System for Multilingual Employment Contract (search excerpt only; fetch returned 403)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 4,
+   "url": "https://hukoomi.gov.qa/en/services/request-to-change-from-one-employer-to-another-within-labor-market",
+   "type": "official",
+   "title": "Hukoomi: Request to Change from One Employer to Another (search excerpt only; fetch 403)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 5,
+   "url": "https://hukoomi.gov.qa/en/service/request-renewal-of-work-permit-for-those-sponsored-by-their-relatives",
+   "type": "official",
+   "title": "Hukoomi: renewal of work permit for those sponsored by relatives (search excerpt; older fees QR500 + QR60)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 6,
+   "url": "https://hukoomi.gov.qa/en/services/submit-labor-complaint-via-unified-platform-for-complaints-and-whistleblowers",
+   "type": "official",
+   "title": "Hukoomi: Submit Labor Complaint via Unified Platform (search excerpt only)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 7,
+   "url": "https://thepeninsulaqatar.com/article/26/09/2025/ministry-of-labour-specifies-revised-fees-for-work-permits-worker-recruitment-other-services",
+   "type": "secondary",
+   "title": "The Peninsula: MoL revised fees, Decision 32 of 2025 (effective 25 Sep 2025 per this article)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 8,
+   "url": "https://www.middleeastbriefing.com/news/qatar-revises-work-permit-and-labour-service-fees/",
+   "type": "secondary",
+   "title": "Middle East Briefing: Decision 32 of 2025 fee schedule",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 9,
+   "url": "https://knowledge.dlapiper.com/dlapiperknowledge/globalemploymentlatestdevelopments/2025/qatar-announces-new-labour-fees-and-exemptions",
+   "type": "secondary",
+   "title": "DLA Piper: new labour fees and exemptions (says effective October 2025)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 10,
+   "url": "https://taxnews.ey.com/news/2026-2050-qatar-amends-wage-protection-system-salary-payment-deadlines-effective-8-september-2026",
+   "type": "secondary",
+   "title": "EY: Decision 50 of 2026 amending Wage Protection System rules, effective 8 Sep 2026",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 11,
+   "url": "https://thepeninsulaqatar.com/article/25/03/2026/ministry-of-labour-e-services-make-changing-employers-in-qatar-easier",
+   "type": "secondary",
+   "title": "The Peninsula (25 Mar 2026): MoL e-services for changing employers",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 12,
+   "url": "https://www.clydeco.com/en/insights/2026/07/qatar-updates-the-labour-law-what-employers-need",
+   "type": "secondary",
+   "title": "Clyde and Co (Jul 2026): Law No. 9 of 2026 amending the Labour Law",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 13,
+   "url": "https://www.legit.ng/people/1740019-qatar-announces-deposit-amount-paid-recruiting-foreigners/",
+   "type": "secondary",
+   "title": "Report on Minister of Labour Decision 61 of 2026 (recruitment offices, QR750,000 deposit)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 14,
+   "url": "https://www.qatarliving.com/en/article/how-to-get-work-visa-qatar",
+   "type": "secondary",
+   "title": "Qatar Living: How to get a work visa in Qatar 2026",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 15,
+   "url": "https://www.qatarliving.com/en/article/employee-sponsorship-costs-qatar-smes",
+   "type": "secondary",
+   "title": "Qatar Living: employee sponsorship costs 2026",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 16,
+   "url": "https://thepeninsulaqatar.com/article/29/09/2025/qatar-unveils-moawen-platform-to-streamline-domestic-worker-recruitment",
+   "type": "secondary",
+   "title": "The Peninsula: Moawen domestic worker recruitment platform",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 17,
+   "url": "https://www.legit.ng/world/1740108-qatar-publishes-conditions-fast-track-electronic-service-foreign-worker-visa-approvals/",
+   "type": "secondary",
+   "title": "Report: conditions of fast-track e-service for work visa approvals (service launched Feb 2022)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 18,
+   "url": "https://hukoomi.gov.qa/en/services/request-to-cancel-a-special-work-permit",
+   "type": "official",
+   "title": "Hukoomi: cancel a special work permit (search excerpt only; family-sponsored / GCC / investor permits)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 19,
+   "url": "https://www.ilo.org/resource/news/labour-market-mobility-qatar",
+   "type": "secondary",
+   "title": "ILO: labour market mobility in Qatar (NOC removal, Law 18 of 2020)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 20,
+   "url": "https://www.qatarliving.com/en/article/metrash2-report-runaway-workers",
+   "type": "secondary",
+   "title": "Qatar Living: Metrash2 report runaway workers (older article)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 21,
+   "url": "https://www.moci.gov.qa/en/mec_news/a-new-set-of-services-for-establishing-companies-launched-via-the-single-window-platform/",
+   "type": "official",
+   "title": "MoCI: single window services; labour approvals issued automatically with new CR (2023); QR200 figure from a search excerpt",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 22,
+   "url": "https://hukoomi.gov.qa/en/categories/employment-and-workplace",
+   "type": "official",
+   "title": "Hukoomi: Jobs and Workplace Services category (search excerpts)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 23,
+   "url": "https://www.thepeninsulaqatar.com/article/26/06/2026/qatar-introduces-major-labor-law-reforms-to-boost-market-efficiency-and-investment-climate",
+   "type": "secondary",
+   "title": "The Peninsula (Jun 2026): labour law reforms",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+.cal { display: grid; gap: 8px; }
+.head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.title { font-weight: 700; font-size: 16px; }
+.grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; }
+.dow { text-align: center; font-size: 12px; font-weight: 700; color: var(--ink-3); padding: 6px 0; }
+.day { position: relative; min-height: 44px; border: 0; border-radius: var(--r-sm); background: transparent; cursor: pointer; font-variant-numeric: tabular-nums; font-size: 14px; display: grid; place-items: center; align-content: center; gap: 2px; color: var(--ink); }
+.day:hover { background: var(--bg-2); }
+.out { color: var(--ink-3); }
+.today { box-shadow: inset 0 0 0 2px var(--accent); }
+.sel { background: var(--ink); color: var(--bg); }
+.sel:hover { background: var(--ink); }
+.dots { display: flex; gap: 3px; height: 6px; }
+.dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--ink-3); }
+.dots .ok { background: var(--ok-solid); } .dots .warn { background: var(--warn-solid); } .dots .bad { background: var(--bad-solid); } .dots .info { background: var(--info-solid); }

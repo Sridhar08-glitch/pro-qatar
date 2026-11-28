@@ -1,0 +1,1740 @@
+{
+ "category": "company",
+ "retrieved_on": "2026-11-26",
+ "services": [
+  {
+   "id": "trade-name",
+   "official_name": {
+    "en": "Trade name search and reservation",
+    "ar": "البحث عن اسم تجاري وحجزه"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry (MOCI)",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "Single Window (sw.gov.qa), MOCIQATAR app, MOCI website, service centres",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Paid trade name reservation (6 months / 180 days)",
+     "amount_qar": 1000,
+     "unit": "per reservation",
+     "conditions": "Fee on approval; free reservation available for up to 3 days; Latin-script name reportedly +500 and trademark-based name +1,000 (secondary only)",
+     "source": 3
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Free reservation up to 3 days; paid reservation 180 days with one 180-day extension if not yet incorporated (secondary)",
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     1,
+     2
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "id",
+     "name_en": "ID / passport of applicant",
+     "name_ar": "هوية / جواز سفر مقدم الطلب",
+     "notes": null,
+     "mandatory": true,
+     "source": 3
+    },
+    {
+     "key": "nameopts",
+     "name_en": "Proposed trade name options",
+     "name_ar": "خيارات الاسم التجاري",
+     "notes": null,
+     "mandatory": true,
+     "source": 3
+    }
+   ],
+   "steps": [
+    "Search name on MOCI site or Single Window",
+    "Submit reservation request with name options",
+    "Pay fee on approval if reserving beyond the free 3 days",
+    "Name approved and held for the reservation period"
+   ],
+   "conditions_and_exceptions": [
+    "Name must not duplicate or resemble an existing name or trademark, not be misleading, not use country names",
+    "Signboard must match the CR name exactly"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 3,
+     "url": "https://www.qatarliving.com/en/article/reserving-registering-trade-name-qatar",
+     "type": "secondary",
+     "title": "Qatar Living: Reserving and registering a trade name",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 4,
+     "url": "https://www.qatarliving.com/en/article/qatar-company-formation-timeline-cost",
+     "type": "secondary",
+     "title": "Qatar Living: Qatar company formation timeline and cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 8,
+     "url": "https://www.moci.gov.qa/?p=31483",
+     "type": "official",
+     "title": "MOCI Q&A on commercial records (2-3 working days; Single Window sw.gov.qa)",
+     "retrieved_on": "2026-11-26",
+     "language": "ar"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Official MOCI page only confirms the search/reserve service exists; fee and validity come from one Qatar Living article.",
+   "needs_human_verification": [
+    "Confirm 1,000 QAR per 6 months fee and the free 3-day option on sw.gov.qa",
+    "Confirm Latin-script and trademark-name surcharges"
+   ],
+   "changes_vs_catalogue": "Catalogue docs (owner, nameopts) broadly consistent. Government fee was not previously recorded."
+  },
+  {
+   "id": "cr-llc",
+   "official_name": {
+    "en": "Registration in the commercial register: LLC (W.L.L.)",
+    "ar": "القيد في السجل التجاري - شركة ذات مسؤولية محدودة"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry (MOCI)",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI Single Window (sw.gov.qa), MOCIQATAR app, or MOCI service centres",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Commercial registration with one main activity",
+     "amount_qar": 500,
+     "unit": "per year",
+     "conditions": "Cut from up to 10,000 by Ministerial Decision 60/2024, effective 11 July 2024",
+     "source": 1
+    },
+    {
+     "label": "Additional activity",
+     "amount_qar": 300,
+     "unit": "per activity",
+     "conditions": "Secondary source only",
+     "source": 4
+    },
+    {
+     "label": "Review and certification of LLC articles of association",
+     "amount_qar": 500,
+     "unit": "per document",
+     "conditions": "From a web-search summary of the MOCI fee schedule; PDF not opened",
+     "source": 11
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Lease registration, legalisation and translation of foreign documents",
+     "amount_qar": null,
+     "notes": "Varies; not researched",
+     "source": 4
+    }
+   ],
+   "validity": "1 year, renewed annually (renewal fee 500)",
+   "processing_time": {
+    "official": "2-3 working days (MOCI, commercial registration)",
+    "typical_days": [
+     2,
+     10
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "owner",
+     "name_en": "Owner / partner ID or passport (QID for residents)",
+     "name_ar": "هوية / جواز سفر المالك",
+     "notes": null,
+     "mandatory": true,
+     "source": 9
+    },
+    {
+     "key": "moa",
+     "name_en": "Articles of association (for companies)",
+     "name_ar": "عقد التأسيس",
+     "notes": null,
+     "mandatory": true,
+     "source": 9
+    },
+    {
+     "key": "lease",
+     "name_en": "Lease contract for premises",
+     "name_ar": "عقد إيجار",
+     "notes": null,
+     "mandatory": true,
+     "source": 9
+    },
+    {
+     "key": "activity",
+     "name_en": "Approved business activities",
+     "name_ar": "الأنشطة التجارية",
+     "notes": null,
+     "mandatory": true,
+     "source": 9
+    },
+    {
+     "key": "poa",
+     "name_en": "Power of attorney if filed by a representative",
+     "name_ar": "توكيل",
+     "notes": null,
+     "mandatory": false,
+     "source": 9
+    },
+    {
+     "key": "name",
+     "name_en": "Approved reserved trade name",
+     "name_ar": "اسم تجاري محجوز",
+     "notes": null,
+     "mandatory": true,
+     "source": 3
+    }
+   ],
+   "steps": [
+    "Reserve trade name",
+    "Prepare articles and have them reviewed/certified by MOCI",
+    "Select activities and obtain any external approvals",
+    "Submit CR application on Single Window and pay fees",
+    "CR issued; then permit, establishment card, tax registration"
+   ],
+   "conditions_and_exceptions": [
+    "Foreign ownership and minimum capital depend on activity (a 200,000 QAR LLC figure appears only in one secondary guide, not confirmed)",
+    "Notarisation of articles at Ministry of Justice is fee-exempt for first-time incorporation (Decision 5/2026)"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qna.org.qa/en/News-Area/News/2024-06/26/0055-moci-reduces-some-service-fees-by-up-to-90-percent",
+     "type": "official",
+     "title": "QNA: MOCI reduces some service fees (Ministerial Decision 60/2024)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://www.sovereigngroup.com/news/qatar-slashes-official-fees-for-businesses/",
+     "type": "secondary",
+     "title": "Sovereign Group: Qatar slashes official fees",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 4,
+     "url": "https://www.qatarliving.com/en/article/qatar-company-formation-timeline-cost",
+     "type": "secondary",
+     "title": "Qatar Living: Qatar company formation timeline and cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 5,
+     "url": "https://qna.org.qa/en/News-Area/News/2026-1/15/qatar-cuts-justice-ministry-fees-and-expands-exemptions-to-boost-investment-climate",
+     "type": "official",
+     "title": "QNA: Justice Ministry cuts fees (Ministerial Decision 5/2026)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 8,
+     "url": "https://www.moci.gov.qa/?p=31483",
+     "type": "official",
+     "title": "MOCI Q&A on commercial records (2-3 working days; Single Window sw.gov.qa)",
+     "retrieved_on": "2026-11-26",
+     "language": "ar"
+    },
+    {
+     "n": 9,
+     "url": "https://www.wafeq.com/en-qa/business-hub/for-business/obtaining-a-commercial-register-in-qatar",
+     "type": "secondary",
+     "title": "Wafeq: Qatar commercial registration guide",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 11,
+     "url": "https://www.moci.gov.qa/downloads/fees-en.pdf",
+     "type": "official",
+     "title": "MOCI official fee schedule PDF (URL returned 404 on 26 Nov 2026; figures only seen in a web-search result summary, not opened)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Core 500 QAR CR fee confirmed by official news on Decision 60/2024; documents and other fees from secondary sources.",
+   "needs_human_verification": [
+    "Obtain the current MOCI fee schedule (fees-en.pdf returned 404) or confirm on sw.gov.qa at application time",
+    "Confirm the Single Window requirements for the specific company type",
+    "Exact document list for foreign shareholders (attested documents)",
+    "Whether the AOA review fee is 500 for an LLC"
+   ],
+   "changes_vs_catalogue": "Government fee far lower than historical. Catalogue docs (owner, moa, lease, activity, poa) plausible; reserved name should be added."
+  },
+  {
+   "id": "cr-sole",
+   "official_name": {
+    "en": "Registration in the commercial register: sole proprietorship",
+    "ar": "القيد في السجل التجاري - مؤسسة فردية"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry (MOCI)",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI Single Window (sw.gov.qa), MOCIQATAR app, or MOCI service centres",
+   "applicant": "individual",
+   "government_fees": [
+    {
+     "label": "Commercial registration with one main activity",
+     "amount_qar": 500,
+     "unit": "per year",
+     "conditions": "Decision 60/2024",
+     "source": 1
+    },
+    {
+     "label": "Additional activity",
+     "amount_qar": 300,
+     "unit": "per activity",
+     "conditions": "Secondary",
+     "source": 4
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "1 year, renewed annually",
+   "processing_time": {
+    "official": "2-3 working days (MOCI, commercial registration)",
+    "typical_days": [
+     2,
+     10
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "owner",
+     "name_en": "Owner ID/passport (QID)",
+     "name_ar": "هوية المالك",
+     "notes": null,
+     "mandatory": true,
+     "source": 9
+    },
+    {
+     "key": "lease",
+     "name_en": "Lease contract",
+     "name_ar": "عقد إيجار",
+     "notes": null,
+     "mandatory": true,
+     "source": 9
+    },
+    {
+     "key": "activity",
+     "name_en": "Business activity",
+     "name_ar": "النشاط",
+     "notes": null,
+     "mandatory": true,
+     "source": 9
+    },
+    {
+     "key": "name",
+     "name_en": "Reserved trade name",
+     "name_ar": "اسم تجاري",
+     "notes": null,
+     "mandatory": true,
+     "source": 3
+    }
+   ],
+   "steps": [
+    "Reserve name",
+    "Submit on Single Window",
+    "Pay fee",
+    "CR issued"
+   ],
+   "conditions_and_exceptions": [
+    "Eligibility of non-Qataris for sole proprietorship not confirmed"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qna.org.qa/en/News-Area/News/2024-06/26/0055-moci-reduces-some-service-fees-by-up-to-90-percent",
+     "type": "official",
+     "title": "QNA: MOCI reduces some service fees (Ministerial Decision 60/2024)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 4,
+     "url": "https://www.qatarliving.com/en/article/qatar-company-formation-timeline-cost",
+     "type": "secondary",
+     "title": "Qatar Living: Qatar company formation timeline and cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 8,
+     "url": "https://www.moci.gov.qa/?p=31483",
+     "type": "official",
+     "title": "MOCI Q&A on commercial records (2-3 working days; Single Window sw.gov.qa)",
+     "retrieved_on": "2026-11-26",
+     "language": "ar"
+    },
+    {
+     "n": 9,
+     "url": "https://www.wafeq.com/en-qa/business-hub/for-business/obtaining-a-commercial-register-in-qatar",
+     "type": "secondary",
+     "title": "Wafeq: Qatar commercial registration guide",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Fee official via news; documents secondary.",
+   "needs_human_verification": [
+    "Obtain the current MOCI fee schedule (fees-en.pdf returned 404) or confirm on sw.gov.qa at application time",
+    "Confirm the Single Window requirements for the specific company type",
+    "Whether non-Qataris can register a sole proprietorship"
+   ],
+   "changes_vs_catalogue": "None material."
+  },
+  {
+   "id": "cr-branch",
+   "official_name": {
+    "en": "Registration of a branch of a foreign company",
+    "ar": "قيد فرع شركة أجنبية"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry (MOCI)",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI Single Window (sw.gov.qa), MOCIQATAR app, or MOCI service centres",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Commercial registration with one main activity",
+     "amount_qar": 500,
+     "unit": "per year",
+     "conditions": "Assumed to apply to branches; not separately confirmed",
+     "source": 1
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Attestation/legalisation of parent company documents",
+     "amount_qar": null,
+     "notes": "Home-country notary, MOFA and embassy; varies",
+     "source": 4
+    }
+   ],
+   "validity": "1 year, renewed annually",
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     7,
+     21
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "moa",
+     "name_en": "Parent company articles and incorporation certificate, attested",
+     "name_ar": "عقد التأسيس والشهادة مصدقة",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": 4
+    },
+    {
+     "key": "poa",
+     "name_en": "Board resolution / power of attorney for the branch",
+     "name_ar": "قرار مجلس / توكيل",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": 4
+    },
+    {
+     "key": "lease",
+     "name_en": "Lease contract in Qatar",
+     "name_ar": "عقد إيجار",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": 4
+    },
+    {
+     "key": "owner",
+     "name_en": "Passport of branch manager",
+     "name_ar": "جواز المدير",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": 4
+    }
+   ],
+   "steps": [
+    "Attest parent documents",
+    "Apply on Single Window",
+    "MOCI and sector-authority approvals",
+    "CR issued"
+   ],
+   "conditions_and_exceptions": [
+    "Branch rules and approvals vary by activity; MOCI procedures manual unreadable"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qna.org.qa/en/News-Area/News/2024-06/26/0055-moci-reduces-some-service-fees-by-up-to-90-percent",
+     "type": "official",
+     "title": "QNA: MOCI reduces some service fees (Ministerial Decision 60/2024)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 4,
+     "url": "https://www.qatarliving.com/en/article/qatar-company-formation-timeline-cost",
+     "type": "secondary",
+     "title": "Qatar Living: Qatar company formation timeline and cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 13,
+     "url": "https://www.moci.gov.qa/wp-content/uploads/2023/05/Ministry-of-Commerce-and-Industry-Procedures-Manual_EN.pdf",
+     "type": "official",
+     "title": "MOCI Procedures Manual EN (404 on 26 Nov 2026; could not read)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Only the base CR fee is official; branch-specific fees and documents not found.",
+   "needs_human_verification": [
+    "Obtain the current MOCI fee schedule (fees-en.pdf returned 404) or confirm on sw.gov.qa at application time",
+    "Confirm the Single Window requirements for the specific company type",
+    "Branch-specific fees and document list"
+   ],
+   "changes_vs_catalogue": "Documents unverified."
+  },
+  {
+   "id": "cr-partner",
+   "official_name": {
+    "en": "Amendment: change of partners / shareholders",
+    "ar": "تعديل السجل التجاري - تغيير الشركاء"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry (MOCI)",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI Single Window (sw.gov.qa), MOCIQATAR app, or MOCI service centres",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Review and certification of amendment to articles of association",
+     "amount_qar": 1000,
+     "unit": "per amendment",
+     "conditions": "Web-search summary of the MOCI fee schedule (other amendments 1,000); PDF not opened",
+     "source": 11
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Notarisation of amended articles at Ministry of Justice",
+     "amount_qar": null,
+     "notes": "Exemption covers first-time incorporation only; amendment fee not found",
+     "source": 5
+    }
+   ],
+   "validity": "n/a",
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "moa",
+     "name_en": "Amended articles / share transfer agreement",
+     "name_ar": "عقد التعديل",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": 11
+    },
+    {
+     "key": "cr",
+     "name_en": "Current commercial registration",
+     "name_ar": "السجل التجاري",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "owner",
+     "name_en": "IDs of outgoing and incoming partners",
+     "name_ar": "هويات الشركاء",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "poa",
+     "name_en": "Power of attorney",
+     "name_ar": "توكيل",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": false,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Prepare amendment contract",
+    "Notarise at Ministry of Justice",
+    "Submit on Single Window and pay",
+    "Updated CR issued"
+   ],
+   "conditions_and_exceptions": [
+    "Foreign-capital amendments have a separate MOCI document list (Arabic PDF listed in search, not read)"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 5,
+     "url": "https://qna.org.qa/en/News-Area/News/2026-1/15/qatar-cuts-justice-ministry-fees-and-expands-exemptions-to-boost-investment-climate",
+     "type": "official",
+     "title": "QNA: Justice Ministry cuts fees (Ministerial Decision 5/2026)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 11,
+     "url": "https://www.moci.gov.qa/downloads/fees-en.pdf",
+     "type": "official",
+     "title": "MOCI official fee schedule PDF (URL returned 404 on 26 Nov 2026; figures only seen in a web-search result summary, not opened)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Fee from an unopened search summary; no official page read.",
+   "needs_human_verification": [
+    "Confirm amendment fee and documents on sw.gov.qa",
+    "Confirm MOJ notarisation fee for amendments"
+   ],
+   "changes_vs_catalogue": "Documents unverified."
+  },
+  {
+   "id": "cr-activity",
+   "official_name": {
+    "en": "Add or amend business activity",
+    "ar": "إضافة أو تعديل النشاط التجاري"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry (MOCI)",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI Single Window (sw.gov.qa), MOCIQATAR app, or MOCI service centres",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Additional activity registration",
+     "amount_qar": 300,
+     "unit": "per activity",
+     "conditions": "Secondary only",
+     "source": 4
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "n/a",
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration",
+     "name_ar": "السجل التجاري",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "activity",
+     "name_en": "New activity request",
+     "name_ar": "طلب النشاط",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Submit on Single Window",
+    "External approval if regulated",
+    "Pay and receive amended CR"
+   ],
+   "conditions_and_exceptions": [
+    "Regulated activities need approval from the relevant authority"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 2,
+     "url": "https://www.sovereigngroup.com/news/qatar-slashes-official-fees-for-businesses/",
+     "type": "secondary",
+     "title": "Sovereign Group: Qatar slashes official fees",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 4,
+     "url": "https://www.qatarliving.com/en/article/qatar-company-formation-timeline-cost",
+     "type": "secondary",
+     "title": "Qatar Living: Qatar company formation timeline and cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Fee only from secondary sources.",
+   "needs_human_verification": [
+    "Confirm per-activity fee"
+   ],
+   "changes_vs_catalogue": "Documents unverified."
+  },
+  {
+   "id": "cr-capital",
+   "official_name": {
+    "en": "Capital increase or decrease",
+    "ar": "زيادة أو تخفيض رأس المال"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry (MOCI)",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI Single Window (sw.gov.qa), MOCIQATAR app, or MOCI service centres",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Review and certification of amendment to articles",
+     "amount_qar": 1000,
+     "unit": "per amendment",
+     "conditions": "Web-search summary of the MOCI fee schedule; not opened",
+     "source": 11
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "n/a",
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration",
+     "name_ar": "السجل التجاري",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "moa",
+     "name_en": "Amended articles and partners' resolution",
+     "name_ar": "عقد التعديل وقرار الشركاء",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": 10
+    },
+    {
+     "key": "bank",
+     "name_en": "Bank certificate",
+     "name_ar": "شهادة بنكية",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Partners' resolution (extraordinary assembly for joint stock)",
+    "Company Affairs Department approval",
+    "Amend articles and notarise",
+    "Update CR"
+   ],
+   "conditions_and_exceptions": [
+    "Capital increase needs an extraordinary general assembly decision and Company Affairs approval (joint stock; search summary)"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 10,
+     "url": "https://www.legal500.com/intelligence/qatar/corporate-commercial-law/qatar-significantly-reduces-business-fees",
+     "type": "secondary",
+     "title": "Legal500/Mondaq: Qatar significantly reduces business fees",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 11,
+     "url": "https://www.moci.gov.qa/downloads/fees-en.pdf",
+     "type": "official",
+     "title": "MOCI official fee schedule PDF (URL returned 404 on 26 Nov 2026; figures only seen in a web-search result summary, not opened)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Mostly secondary.",
+   "needs_human_verification": [
+    "Fee and bank evidence requirements"
+   ],
+   "changes_vs_catalogue": "Unverified."
+  },
+  {
+   "id": "cr-address",
+   "official_name": {
+    "en": "Change of registered address",
+    "ar": "تغيير العنوان"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry (MOCI)",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI Single Window (sw.gov.qa), MOCIQATAR app, or MOCI service centres",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Amendment fee",
+     "amount_qar": null,
+     "unit": "per amendment",
+     "conditions": "Not found",
+     "source": null
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "n/a",
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration",
+     "name_ar": "السجل التجاري",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "lease",
+     "name_en": "New lease contract",
+     "name_ar": "عقد إيجار",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Submit on Single Window",
+    "Premises inspection if required",
+    "Updated CR and permit"
+   ],
+   "conditions_and_exceptions": [
+    "Commercial permit (premises licence) probably must also be amended"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 8,
+     "url": "https://www.moci.gov.qa/?p=31483",
+     "type": "official",
+     "title": "MOCI Q&A on commercial records (2-3 working days; Single Window sw.gov.qa)",
+     "retrieved_on": "2026-11-26",
+     "language": "ar"
+    }
+   ],
+   "confidence": "unverified",
+   "confidence_reason": "No fee or document list found.",
+   "needs_human_verification": [
+    "Entire service"
+   ],
+   "changes_vs_catalogue": "All unverified."
+  },
+  {
+   "id": "cr-name",
+   "official_name": {
+    "en": "Change of trade name",
+    "ar": "تغيير الاسم التجاري"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry (MOCI)",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI Single Window (sw.gov.qa), MOCIQATAR app, or MOCI service centres",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Trade name reservation (if paid)",
+     "amount_qar": 1000,
+     "unit": "per reservation",
+     "conditions": "Amendment fee itself not found",
+     "source": 3
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "n/a",
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration",
+     "name_ar": "السجل التجاري",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "nameopts",
+     "name_en": "New name options",
+     "name_ar": "اسم جديد",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": 3
+    }
+   ],
+   "steps": [
+    "Reserve new name",
+    "Amend articles if a company",
+    "Submit amendment",
+    "Update signboard and licences"
+   ],
+   "conditions_and_exceptions": [
+    "Signboard must match the new name"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 3,
+     "url": "https://www.qatarliving.com/en/article/reserving-registering-trade-name-qatar",
+     "type": "secondary",
+     "title": "Qatar Living: Reserving and registering a trade name",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Only the name reservation fee is known.",
+   "needs_human_verification": [
+    "Amendment fee, documents"
+   ],
+   "changes_vs_catalogue": "Unverified."
+  },
+  {
+   "id": "cr-manager",
+   "official_name": {
+    "en": "Change of manager / authorised signatory",
+    "ar": "تغيير المدير / المفوض بالتوقيع"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry (MOCI)",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI Single Window (sw.gov.qa), MOCIQATAR app, or MOCI service centres",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Amendment fee",
+     "amount_qar": null,
+     "unit": "per amendment",
+     "conditions": "Not found",
+     "source": null
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "n/a",
+   "processing_time": {
+    "official": null,
+    "typical_days": null
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Commercial registration",
+     "name_ar": "السجل التجاري",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "signatory",
+     "name_en": "Manager ID and appointment resolution",
+     "name_ar": "قرار التعيين",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "poa",
+     "name_en": "Power of attorney",
+     "name_ar": "توكيل",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": false,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Partners' resolution",
+    "Notarise if articles are amended",
+    "Submit on Single Window"
+   ],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 8,
+     "url": "https://www.moci.gov.qa/?p=31483",
+     "type": "official",
+     "title": "MOCI Q&A on commercial records (2-3 working days; Single Window sw.gov.qa)",
+     "retrieved_on": "2026-11-26",
+     "language": "ar"
+    }
+   ],
+   "confidence": "unverified",
+   "confidence_reason": "Nothing official found.",
+   "needs_human_verification": [
+    "Entire service"
+   ],
+   "changes_vs_catalogue": "Unverified."
+  },
+  {
+   "id": "cr-renew",
+   "official_name": {
+    "en": "Renewal of commercial registration",
+    "ar": "تجديد السجل التجاري"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry (MOCI)",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI Single Window (sw.gov.qa), MOCIQATAR app, or MOCI service centres",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Annual CR renewal",
+     "amount_qar": 500,
+     "unit": "per year",
+     "conditions": "Cut from up to 10,000 by Decision 60/2024; effective 11 July 2024",
+     "source": 1
+    },
+    {
+     "label": "Annual commercial permit renewal (separate service)",
+     "amount_qar": 500,
+     "unit": "per year",
+     "conditions": "See cl-renew",
+     "source": 1
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "1 year",
+   "processing_time": {
+    "official": "2-3 working days (MOCI, commercial registration)",
+    "typical_days": [
+     2,
+     10
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Existing commercial registration",
+     "name_ar": "السجل التجاري",
+     "notes": null,
+     "mandatory": true,
+     "source": 8
+    },
+    {
+     "key": "lease",
+     "name_en": "Valid lease/permit",
+     "name_ar": "عقد إيجار",
+     "notes": "Reported requirement, not confirmed",
+     "mandatory": false,
+     "source": 9
+    }
+   ],
+   "steps": [
+    "Log in to Single Window",
+    "Select renewal and pay",
+    "Renewed CR issued online"
+   ],
+   "conditions_and_exceptions": [
+    "Late fines exist but the amount was not found"
+   ],
+   "penalties_for_late_renewal": "Not found (a late-renewal fine may apply; amount not established)",
+   "sources": [
+    {
+     "n": 1,
+     "url": "https://www.qna.org.qa/en/News-Area/News/2024-06/26/0055-moci-reduces-some-service-fees-by-up-to-90-percent",
+     "type": "official",
+     "title": "QNA: MOCI reduces some service fees (Ministerial Decision 60/2024)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 2,
+     "url": "https://www.sovereigngroup.com/news/qatar-slashes-official-fees-for-businesses/",
+     "type": "secondary",
+     "title": "Sovereign Group: Qatar slashes official fees",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 8,
+     "url": "https://www.moci.gov.qa/?p=31483",
+     "type": "official",
+     "title": "MOCI Q&A on commercial records (2-3 working days; Single Window sw.gov.qa)",
+     "retrieved_on": "2026-11-26",
+     "language": "ar"
+    },
+    {
+     "n": 10,
+     "url": "https://www.legal500.com/intelligence/qatar/corporate-commercial-law/qatar-significantly-reduces-business-fees",
+     "type": "secondary",
+     "title": "Legal500/Mondaq: Qatar significantly reduces business fees",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Fee stated by official news and two secondary sources; process details thin.",
+   "needs_human_verification": [
+    "Late-renewal penalty",
+    "Whether the lease is required"
+   ],
+   "changes_vs_catalogue": "Government fee is 500 QAR per year; check the catalogue shows only our own fee on top."
+  },
+  {
+   "id": "cr-extract",
+   "official_name": {
+    "en": "CR extract and certificates",
+    "ar": "مستخرج السجل التجاري"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry (MOCI)",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI Single Window (sw.gov.qa), MOCIQATAR app, or MOCI service centres",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Extract / certificate fee",
+     "amount_qar": null,
+     "unit": "per certificate",
+     "conditions": "Not found in any source",
+     "source": null
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Not established",
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     0,
+     1
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "CR number",
+     "name_ar": "السجل التجاري",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "id",
+     "name_en": "Authorised signatory ID",
+     "name_ar": "هوية المفوض",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Request via Single Window",
+    "Pay",
+    "Download certificate"
+   ],
+   "conditions_and_exceptions": [],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 8,
+     "url": "https://www.moci.gov.qa/?p=31483",
+     "type": "official",
+     "title": "MOCI Q&A on commercial records (2-3 working days; Single Window sw.gov.qa)",
+     "retrieved_on": "2026-11-26",
+     "language": "ar"
+    }
+   ],
+   "confidence": "unverified",
+   "confidence_reason": "No fee or validity found.",
+   "needs_human_verification": [
+    "Fee and validity"
+   ],
+   "changes_vs_catalogue": "Unverified."
+  },
+  {
+   "id": "moa",
+   "official_name": {
+    "en": "Articles of association drafting and notarisation",
+    "ar": "عقد التأسيس وتوثيقه"
+   },
+   "authority": "MOJ",
+   "authority_current_name": {
+    "en": "Ministry of Justice (notarisation); MOCI reviews the articles",
+    "ar": "وزارة العدل"
+   },
+   "status": "active",
+   "channel": "MOJ notary (online / service centre) and MOCI Single Window",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Notarisation of company incorporation contract (first time)",
+     "amount_qar": 0,
+     "unit": "per document",
+     "conditions": "Exempt by Ministerial Decision 5/2026",
+     "source": 5
+    },
+    {
+     "label": "MOCI review and certification of LLC articles",
+     "amount_qar": 500,
+     "unit": "per document",
+     "conditions": "Web-search summary only",
+     "source": 11
+    },
+    {
+     "label": "MOCI review of joint stock articles",
+     "amount_qar": 2000,
+     "unit": "per document",
+     "conditions": "Web-search summary only",
+     "source": 11
+    }
+   ],
+   "third_party_fees": [
+    {
+     "label": "Drafting by a lawyer",
+     "amount_qar": null,
+     "notes": "Private fee, not government",
+     "source": null
+    }
+   ],
+   "validity": "n/a",
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     1,
+     5
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "owner",
+     "name_en": "Partners' IDs/passports",
+     "name_ar": "هويات الشركاء",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "activity",
+     "name_en": "Activities",
+     "name_ar": "الأنشطة",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Draft articles on the MOCI template",
+    "Notarise (free for first incorporation)",
+    "MOCI review"
+   ],
+   "conditions_and_exceptions": [
+    "Amendments and later notarisations are not covered by the exemption"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 4,
+     "url": "https://www.qatarliving.com/en/article/qatar-company-formation-timeline-cost",
+     "type": "secondary",
+     "title": "Qatar Living: Qatar company formation timeline and cost",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 5,
+     "url": "https://qna.org.qa/en/News-Area/News/2026-1/15/qatar-cuts-justice-ministry-fees-and-expands-exemptions-to-boost-investment-climate",
+     "type": "official",
+     "title": "QNA: Justice Ministry cuts fees (Ministerial Decision 5/2026)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 11,
+     "url": "https://www.moci.gov.qa/downloads/fees-en.pdf",
+     "type": "official",
+     "title": "MOCI official fee schedule PDF (URL returned 404 on 26 Nov 2026; figures only seen in a web-search result summary, not opened)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "medium",
+   "confidence_reason": "Exemption is from official news (QNA); other fees unverified.",
+   "needs_human_verification": [
+    "Notarisation fee for amendments",
+    "Effective date of Decision 5/2026"
+   ],
+   "changes_vs_catalogue": "Government notarisation of first-time incorporation is now free."
+  },
+  {
+   "id": "qfc-setup",
+   "official_name": {
+    "en": "QFC company set-up",
+    "ar": "تأسيس شركة في مركز قطر للمال"
+   },
+   "authority": "QFC",
+   "authority_current_name": {
+    "en": "Qatar Financial Centre Authority",
+    "ar": "مركز قطر للمال"
+   },
+   "status": "active",
+   "channel": "QFC Authority portal",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Application fee (non-regulated activities, excluding single family office)",
+     "amount_qar": null,
+     "unit": "per application",
+     "conditions": "Reported as USD 500 (cut about 90% in Feb 2025); QAR not computed",
+     "source": 6
+    },
+    {
+     "label": "Annual fee (typical)",
+     "amount_qar": null,
+     "unit": "per year",
+     "conditions": "Reported as USD 5,000, prorated in year one; search summary only",
+     "source": 6
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Annual licence",
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     10,
+     30
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "owner",
+     "name_en": "Shareholder ID / corporate documents",
+     "name_ar": "وثائق المساهمين",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "plan",
+     "name_en": "Business plan",
+     "name_ar": "خطة عمل",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Submit application to QFC",
+    "Approval",
+    "Licence"
+   ],
+   "conditions_and_exceptions": [
+    "Regulated activities go through the QFC Regulatory Authority with separate fees"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 6,
+     "url": "https://www.gulf-times.com/article/700483/business/qfc-cuts-application-fees-by-90-to-stimulate-growth-and-ease-entry",
+     "type": "secondary",
+     "title": "Gulf Times: QFC cuts application fees by 90%",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Amounts are in USD from a news article; QAR deliberately left null.",
+   "needs_human_verification": [
+    "Fees on qfc.qa by entity type"
+   ],
+   "changes_vs_catalogue": "Fees are in USD, not QAR."
+  },
+  {
+   "id": "qfz-setup",
+   "official_name": {
+    "en": "Qatar Free Zones set-up",
+    "ar": "تأسيس شركة في المناطق الحرة"
+   },
+   "authority": "QFZ",
+   "authority_current_name": {
+    "en": "Qatar Free Zones Authority (QFZA)",
+    "ar": "هيئة المناطق الحرة في قطر"
+   },
+   "status": "active",
+   "channel": "QFZA portal",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Application fee",
+     "amount_qar": 300,
+     "unit": "per application",
+     "conditions": "Search summary of a secondary source",
+     "source": 12
+    },
+    {
+     "label": "Registration, LLC",
+     "amount_qar": 5700,
+     "unit": "one-off",
+     "conditions": "Same",
+     "source": 12
+    },
+    {
+     "label": "Registration, branch",
+     "amount_qar": 3700,
+     "unit": "one-off",
+     "conditions": "Same",
+     "source": 12
+    },
+    {
+     "label": "Annual licence fee",
+     "amount_qar": 5000,
+     "unit": "per year",
+     "conditions": "Same",
+     "source": 12
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "Annual",
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     10,
+     30
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "owner",
+     "name_en": "Legalised corporate documents",
+     "name_ar": "وثائق مصدقة",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": 7
+    },
+    {
+     "key": "plan",
+     "name_en": "Expression of interest / business plan",
+     "name_ar": "خطة",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": 7
+    }
+   ],
+   "steps": [
+    "Expression of interest",
+    "Letter of intent",
+    "Submit documents",
+    "Licence",
+    "Sign lease"
+   ],
+   "conditions_and_exceptions": [
+    "Qatar Living says QFZA publishes no all-inclusive price list"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 7,
+     "url": "https://www.qatarliving.com/en/article/starting-business-qatar-free-zone-setup-costs",
+     "type": "secondary",
+     "title": "Qatar Living: Free zone set-up costs",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    },
+    {
+     "n": 12,
+     "url": "https://gsl.org/en/offers/registration-of-a-company-in-qatar-free-zones/",
+     "type": "secondary",
+     "title": "GSL: QFZ registration (fees seen only in a search-result summary)",
+     "retrieved_on": "2026-11-26",
+     "language": "en"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Fees from a secondary summary that was not opened.",
+   "needs_human_verification": [
+    "All fees on the QFZA website"
+   ],
+   "changes_vs_catalogue": "Unverified."
+  },
+  {
+   "id": "liquidation",
+   "official_name": {
+    "en": "Liquidation of company and cancellation of CR",
+    "ar": "تصفية الشركة وشطب السجل التجاري"
+   },
+   "authority": "MOCI",
+   "authority_current_name": {
+    "en": "Ministry of Commerce and Industry (MOCI)",
+    "ar": "وزارة التجارة والصناعة"
+   },
+   "status": "active",
+   "channel": "MOCI service centres or online (Single Window)",
+   "applicant": "company",
+   "government_fees": [
+    {
+     "label": "Liquidation / cancellation fee",
+     "amount_qar": null,
+     "unit": "per application",
+     "conditions": "Not found",
+     "source": null
+    }
+   ],
+   "third_party_fees": [],
+   "validity": "n/a",
+   "processing_time": {
+    "official": null,
+    "typical_days": [
+     14,
+     45
+    ]
+   },
+   "required_documents": [
+    {
+     "key": "cr",
+     "name_en": "Valid commercial record",
+     "name_ar": "السجل التجاري",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "moa",
+     "name_en": "Articles of association",
+     "name_ar": "عقد التأسيس",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "res",
+     "name_en": "Partners' liquidation resolution and liquidator appointment",
+     "name_ar": "قرار التصفية",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "acc",
+     "name_en": "Liquidator acceptance letter",
+     "name_ar": "قبول المصفي",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    },
+    {
+     "key": "id",
+     "name_en": "ID",
+     "name_ar": "هوية",
+     "notes": "Document list not taken from an official page; verify",
+     "mandatory": true,
+     "source": null
+    }
+   ],
+   "steps": [
+    "Partners resolve voluntary liquidation",
+    "Appoint liquidator and publish",
+    "Settle debts, obtain clearances",
+    "Apply to strike CR off"
+   ],
+   "conditions_and_exceptions": [
+    "Document list from a web-search summary; the MOCI liquidation form was not opened"
+   ],
+   "penalties_for_late_renewal": null,
+   "sources": [
+    {
+     "n": 8,
+     "url": "https://www.moci.gov.qa/?p=31483",
+     "type": "official",
+     "title": "MOCI Q&A on commercial records (2-3 working days; Single Window sw.gov.qa)",
+     "retrieved_on": "2026-11-26",
+     "language": "ar"
+    }
+   ],
+   "confidence": "low",
+   "confidence_reason": "Documents from a search summary only; no fee found.",
+   "needs_human_verification": [
+    "Fees, GTA tax clearance, labour clearance"
+   ],
+   "changes_vs_catalogue": "Documents unverified."
+  }
+ ],
+ "missing_services": [
+  {
+   "id": "single-window",
+   "official_name": {
+    "en": "MOCI Single Window platform (sw.gov.qa)",
+    "ar": "النافذة الواحدة"
+   },
+   "note": "Main channel for company set-up; MOCI says CR takes 2-3 working days. Commercial permit (500 QAR/year) is in catalogue category licences."
+  }
+ ],
+ "catalogue_corrections": [
+  "Government fee for CR issuance and renewal is 500 QAR per year since 11 July 2024 (Decision 60/2024).",
+  "Notarisation of a first-time incorporation contract is exempt from MOJ fees (Decision 5/2026).",
+  "QFC fees are quoted in USD (application 500).",
+  "MOCI fee schedule and procedures manual URLs returned 404; locate current links."
+ ],
+ "sources_index": [
+  {
+   "n": 1,
+   "url": "https://www.qna.org.qa/en/News-Area/News/2024-06/26/0055-moci-reduces-some-service-fees-by-up-to-90-percent",
+   "type": "official",
+   "title": "QNA: MOCI reduces some service fees (Ministerial Decision 60/2024)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 2,
+   "url": "https://www.sovereigngroup.com/news/qatar-slashes-official-fees-for-businesses/",
+   "type": "secondary",
+   "title": "Sovereign Group: Qatar slashes official fees",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 3,
+   "url": "https://www.qatarliving.com/en/article/reserving-registering-trade-name-qatar",
+   "type": "secondary",
+   "title": "Qatar Living: Reserving and registering a trade name",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 4,
+   "url": "https://www.qatarliving.com/en/article/qatar-company-formation-timeline-cost",
+   "type": "secondary",
+   "title": "Qatar Living: Qatar company formation timeline and cost",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 5,
+   "url": "https://qna.org.qa/en/News-Area/News/2026-1/15/qatar-cuts-justice-ministry-fees-and-expands-exemptions-to-boost-investment-climate",
+   "type": "official",
+   "title": "QNA: Justice Ministry cuts fees (Ministerial Decision 5/2026)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 6,
+   "url": "https://www.gulf-times.com/article/700483/business/qfc-cuts-application-fees-by-90-to-stimulate-growth-and-ease-entry",
+   "type": "secondary",
+   "title": "Gulf Times: QFC cuts application fees by 90%",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 7,
+   "url": "https://www.qatarliving.com/en/article/starting-business-qatar-free-zone-setup-costs",
+   "type": "secondary",
+   "title": "Qatar Living: Free zone set-up costs",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 8,
+   "url": "https://www.moci.gov.qa/?p=31483",
+   "type": "official",
+   "title": "MOCI Q&A on commercial records (2-3 working days; Single Window sw.gov.qa)",
+   "retrieved_on": "2026-11-26",
+   "language": "ar"
+  },
+  {
+   "n": 9,
+   "url": "https://www.wafeq.com/en-qa/business-hub/for-business/obtaining-a-commercial-register-in-qatar",
+   "type": "secondary",
+   "title": "Wafeq: Qatar commercial registration guide",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 10,
+   "url": "https://www.legal500.com/intelligence/qatar/corporate-commercial-law/qatar-significantly-reduces-business-fees",
+   "type": "secondary",
+   "title": "Legal500/Mondaq: Qatar significantly reduces business fees",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 11,
+   "url": "https://www.moci.gov.qa/downloads/fees-en.pdf",
+   "type": "official",
+   "title": "MOCI official fee schedule PDF (URL returned 404 on 26 Nov 2026; figures only seen in a web-search result summary, not opened)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 12,
+   "url": "https://gsl.org/en/offers/registration-of-a-company-in-qatar-free-zones/",
+   "type": "secondary",
+   "title": "GSL: QFZ registration (fees seen only in a search-result summary)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  },
+  {
+   "n": 13,
+   "url": "https://www.moci.gov.qa/wp-content/uploads/2023/05/Ministry-of-Commerce-and-Industry-Procedures-Manual_EN.pdf",
+   "type": "official",
+   "title": "MOCI Procedures Manual EN (404 on 26 Nov 2026; could not read)",
+   "retrieved_on": "2026-11-26",
+   "language": "en"
+  }
+ ]
+}

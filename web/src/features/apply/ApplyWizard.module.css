@@ -1,0 +1,21 @@
+.page { display: grid; gap: 20px; max-width: 980px; margin-inline: auto; }
+.steps { padding: 4px 0 8px; }
+.panel { display: grid; gap: 16px; }
+.panel h2 { font-size: 22px; }
+.lead { color: var(--ink-3); }
+.actions { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: center; padding-top: 8px; }
+.actions .end { margin-inline-start: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+.sum { display: grid; gap: 8px; padding: 16px; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--surface-2); }
+.sumRow { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; }
+.sumRow span:first-child { color: var(--ink-3); }
+.banner { display: flex; gap: 12px; padding: 12px 14px; border-radius: var(--r-md); font-size: 14px; align-items: flex-start; }
+.info { background: var(--info-bg); color: var(--info); }
+.warn { background: var(--warn-bg); color: var(--warn); }
+.ok { background: var(--ok-bg); color: var(--ok); }
+.slots { display: grid; gap: 12px; }
+.method { display: grid; gap: 12px; }
+.done { text-align: center; display: grid; gap: 16px; justify-items: center; padding: 24px 0; }
+.ref { font-family: var(--font-mono); font-size: 28px; font-weight: 700; letter-spacing: .02em; }
+.tick { width: 64px; height: 64px; border-radius: 50%; background: var(--ok-bg); color: var(--ok); display: grid; place-items: center; }
+.two { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+@media (max-width: 640px) { .two { grid-template-columns: 1fr; } .actions .end { width: 100%; } .actions .end > * { flex: 1; } }
