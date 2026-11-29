@@ -1,0 +1,83 @@
+version: "3.9"
+
+volumes:
+  postgres_data:
+  private_media:
+
+networks:
+  proqatar:
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-proqatar}
+      POSTGRES_USER: ${POSTGRES_USER:-proqatar}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-proqatar}
+    networks:
+      - proqatar
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-proqatar}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build: ./backend
+    restart: unless-stopped
+    ports:
+      - "8300:8000"
+    volumes:
+      - private_media:/app/private_media
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-proqatar}:${POSTGRES_PASSWORD:-proqatar}@db:5432/${POSTGRES_DB:-proqatar}
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY}
+      PRIVATE_STORAGE_ROOT: /app/private_media
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS:-*}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:3300}
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - proqatar
+    env_file:
+      - .env
+
+  web:
+    build: ./web
+    restart: unless-stopped
+    ports:
+      - "3300:3000"
+    environment:
+      NEXT_PUBLIC_API_URL: ${NEXT_PUBLIC_API_URL:-http://backend:8000/api/v1}
+      SESSION_SECRET: ${SESSION_SECRET}
+      NODE_ENV: production
+    depends_on:
+      - backend
+    networks:
+      - proqatar
+    env_file:
+      - .env
+
+  seed:
+    build: ./backend
+    profiles:
+      - seed
+    environment:
+      DATABASE_URL: postgresql://${POSTGRES_USER:-proqatar}:${POSTGRES_PASSWORD:-proqatar}@db:5432/${POSTGRES_DB:-proqatar}
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY}
+      PRIVATE_STORAGE_ROOT: /app/private_media
+      ALLOWED_HOSTS: "*"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - proqatar
+    entrypoint: ["sh", "-c", "python manage.py migrate --noinput && python manage.py seed_catalogue && python manage.py seed_demo"]
+    volumes:
+      - private_media:/app/private_media
+    env_file:
+      - .env

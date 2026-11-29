@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ProQatar — Hero Section Options</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Inter', sans-serif; background: #f0f0f0; }
+
+  /* ── Navigation bar (same across all options) ── */
+  .nav {
+    background: #fff;
+    border-bottom: 1px solid #e8e8ec;
+    padding: 0 40px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .nav-logo { display: flex; align-items: center; gap: 10px; }
+  .nav-logo-mark {
+    width: 36px; height: 36px; border-radius: 8px;
+    background: #8a1538;
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-weight: 700; font-size: 16px; letter-spacing: -.5px;
+  }
+  .nav-logo-text { font-weight: 700; font-size: 17px; color: #15151a; letter-spacing: -.3px; }
+  .nav-logo-text span { color: #8a1538; }
+  .nav-links { display: flex; gap: 28px; list-style: none; }
+  .nav-links a { font-size: 14px; color: #484852; text-decoration: none; font-weight: 500; }
+  .nav-links a:hover { color: #8a1538; }
+  .nav-actions { display: flex; gap: 10px; align-items: center; }
+  .btn-ghost { padding: 8px 16px; border: 1px solid #e8e8ec; border-radius: 8px; font-size: 14px; font-weight: 500; color: #15151a; cursor: pointer; background: none; text-decoration: none; }
+  .btn-primary { padding: 8px 18px; border-radius: 8px; font-size: 14px; font-weight: 600; color: #fff; cursor: pointer; background: #8a1538; border: none; text-decoration: none; }
+
+  /* ── Option label ── */
+  .option-label {
+    background: #15151a;
+    color: #fff;
+    padding: 12px 40px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+  }
+  .option-label span { color: #c9a24b; }
+
+  /* ── Divider between options ── */
+  .divider { height: 32px; background: #e0e0e0; }
+
+  /* ════════════════════════════════════════════
+     OPTION 1 — Split: text left, visual right
+     Clean, professional, enterprise feel
+  ════════════════════════════════════════════ */
+  .h1 {
+    background: #fff;
+    min-height: 560px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: hidden;
+  }
+  .h1-left {
+    padding: 80px 60px 80px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 28px;
+  }
+  .h1-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fcf2f5;
+    color: #8a1538;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .6px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 100px;
+    width: fit-content;
+  }
+  .h1-eyebrow::before {
+    content: '';
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: #8a1538;
+    display: block;
+  }
+  .h1-headline {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(36px, 3.5vw, 52px);
+    font-weight: 800;
+    line-height: 1.1;
+    color: #15151a;
+    letter-spacing: -.03em;
+  }
+  .h1-headline em { font-style: normal; color: #8a1538; }
+  .h1-sub {
+    font-size: 17px;
+    color: #484852;
+    line-height: 1.65;
+    max-width: 420px;
+  }
+  .h1-actions { display: flex; gap: 12px; align-items: center; }
+  .cta-main {
+    padding: 14px 28px;
+    background: #8a1538;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .cta-main svg { width: 16px; height: 16px; }
+  .cta-sec {
+    padding: 14px 24px;
+    background: none;
+    color: #15151a;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .h1-trust { display: flex; gap: 20px; padding-top: 8px; }
+  .h1-trust-item { display: flex; align-items: center; gap: 7px; font-size: 13px; color: #6b6b77; font-weight: 500; }
+  .h1-trust-item svg { color: #22c55e; flex-shrink: 0; }
+  .h1-right {
+    background: linear-gradient(145deg, #fcf2f5 0%, #f8f4f2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .h1-right::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: rgba(138, 21, 56, .07);
+  }
+  .h1-right::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: -40px;
+    width: 200px; height: 200px;
+    border-radius: 50%;
+    background: rgba(201, 162, 75, .1);
+  }
+  .h1-card-stack {
+    position: relative;
+    width: 320px;
+    z-index: 1;
+  }
+  .h1-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px 24px;
+    box-shadow: 0 4px 24px rgba(20,20,30,.1);
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .h1-card-icon {
+    width: 44px; height: 44px; border-radius: 10px;
+    background: #fcf2f5;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+  }
+  .h1-card-title { font-size: 14px; font-weight: 600; color: #15151a; }
+  .h1-card-sub { font-size: 12px; color: #6b6b77; margin-top: 2px; }
+  .h1-badge {
+    position: absolute;
+    top: 10px; right: -20px;
+    background: #8a1538;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    box-shadow: 0 4px 16px rgba(138,21,56,.4);
+  }
+
+  /* ════════════════════════════════════════════
+     OPTION 2 — Bold centered, minimal
+     Impact headline, single CTA, sparse layout
+  ════════════════════════════════════════════ */
+  .h2 {
+    background: #fff;
+    padding: 100px 40px 90px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+  }
+  .h2-kicker {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #8a1538;
+  }
+  .h2-headline {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(44px, 5.5vw, 80px);
+    font-weight: 900;
+    line-height: 1.0;
+    letter-spacing: -.04em;
+    color: #15151a;
+    max-width: 900px;
+  }
+  .h2-headline em { font-style: normal; color: #8a1538; }
+  .h2-line {
+    display: block;
+    width: 48px; height: 4px;
+    background: linear-gradient(90deg, #8a1538, #c9a24b);
+    border-radius: 2px;
+    margin: 0 auto;
+  }
+  .h2-sub {
+    font-size: 18px;
+    color: #484852;
+    line-height: 1.6;
+    max-width: 540px;
+    text-align: center;
+  }
+  .h2-cta-wrap { display: flex; gap: 14px; justify-content: center; align-items: center; }
+  .h2-cta-main {
+    padding: 16px 36px;
+    background: #8a1538;
+    color: #fff;
+    border-radius: 100px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    letter-spacing: -.01em;
+    box-shadow: 0 4px 20px rgba(138,21,56,.35);
+  }
+  .h2-cta-sec {
+    padding: 16px 28px;
+    color: #15151a;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .h2-stats {
+    display: flex;
+    gap: 56px;
+    padding-top: 24px;
+    border-top: 1px solid #e8e8ec;
+    width: 100%;
+    max-width: 640px;
+    justify-content: center;
+  }
+  .h2-stat { text-align: center; }
+  .h2-stat-n { font-size: 32px; font-weight: 800; color: #15151a; letter-spacing: -.03em; }
+  .h2-stat-n span { color: #8a1538; }
+  .h2-stat-l { font-size: 13px; color: #6b6b77; margin-top: 4px; }
+
+  /* ════════════════════════════════════════════
+     OPTION 3 — Search-first / utility
+     Prominent search bar, category chips below
+  ════════════════════════════════════════════ */
+  .h3 {
+    background: #fff;
+    padding: 80px 40px 72px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 36px;
+  }
+  .h3-top { text-align: center; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+  .h3-headline {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(32px, 4vw, 56px);
+    font-weight: 800;
+    letter-spacing: -.035em;
+    color: #15151a;
+    line-height: 1.1;
+  }
+  .h3-headline em { font-style: normal; color: #8a1538; }
+  .h3-sub { font-size: 16px; color: #6b6b77; }
+  .h3-search {
+    width: 100%;
+    max-width: 640px;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    border: 2px solid #e8e8ec;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 32px rgba(20,20,30,.08);
+    transition: border-color .2s;
+  }
+  .h3-search:focus-within { border-color: #8a1538; }
+  .h3-search-icon {
+    padding: 0 16px 0 20px;
+    color: #6b6b77;
+    flex-shrink: 0;
+  }
+  .h3-search input {
+    flex: 1;
+    padding: 18px 0;
+    font-size: 15px;
+    border: none;
+    outline: none;
+    color: #15151a;
+    background: transparent;
+    font-family: inherit;
+  }
+  .h3-search input::placeholder { color: #9b9ba4; }
+  .h3-search-btn {
+    margin: 8px;
+    padding: 10px 24px;
+    background: #8a1538;
+    color: #fff;
+    border-radius: 10px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    font-family: inherit;
+  }
+  .h3-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    max-width: 700px;
+  }
+  .h3-chip {
+    padding: 8px 18px;
+    border: 1px solid #e8e8ec;
+    border-radius: 100px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #484852;
+    cursor: pointer;
+    background: #fff;
+    display: flex; align-items: center; gap: 7px;
+    text-decoration: none;
+  }
+  .h3-chip:hover { border-color: #8a1538; color: #8a1538; background: #fcf2f5; }
+  .h3-chip-emoji { font-size: 15px; }
+  .h3-popular { font-size: 12px; font-weight: 600; color: #9b9ba4; letter-spacing: .5px; text-transform: uppercase; }
+
+  /* ════════════════════════════════════════════
+     OPTION 4 — Magazine / editorial
+     Bold number on left, stacked type right
+  ════════════════════════════════════════════ */
+  .h4 {
+    background: #fff;
+    overflow: hidden;
+    position: relative;
+  }
+  .h4-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 72px 80px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 64px;
+    align-items: center;
+  }
+  .h4-number {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 180px;
+    font-weight: 900;
+    line-height: 1;
+    color: #f0eaec;
+    letter-spacing: -.06em;
+    user-select: none;
+    position: relative;
+  }
+  .h4-number::after {
+    content: '+';
+    position: absolute;
+    bottom: 20px; right: -20px;
+    font-size: 60px;
+    color: #c9a24b;
+  }
+  .h4-right { display: flex; flex-direction: column; gap: 24px; }
+  .h4-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #c9a24b;
+  }
+  .h4-tag::before {
+    content: '';
+    display: block;
+    width: 24px; height: 2px;
+    background: #c9a24b;
+  }
+  .h4-headline {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(32px, 3vw, 48px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -.03em;
+    color: #15151a;
+  }
+  .h4-sub { font-size: 16px; color: #484852; line-height: 1.6; max-width: 460px; }
+  .h4-row { display: flex; align-items: center; gap: 20px; }
+  .h4-cta {
+    padding: 14px 32px;
+    background: #8a1538;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .h4-micro { font-size: 13px; color: #6b6b77; }
+  .h4-services {
+    display: flex; gap: 10px; flex-wrap: wrap;
+  }
+  .h4-sv {
+    padding: 6px 14px;
+    background: #f5f5f7;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #484852;
+    display: flex; align-items: center; gap: 5px;
+  }
+  .h4-sv span { color: #8a1538; font-weight: 700; }
+
+  /* ════════════════════════════════════════════
+     OPTION 5 — Half maroon panel split
+     Bold two-tone, premium feel
+  ════════════════════════════════════════════ */
+  .h5 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 560px;
+  }
+  .h5-dark {
+    background: #8a1538;
+    padding: 80px 60px 80px 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 28px;
+    position: relative;
+    overflow: hidden;
+  }
+  .h5-dark::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    border: 60px solid rgba(255,255,255,.06);
+  }
+  .h5-dark::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: 40px;
+    width: 180px; height: 180px;
+    border-radius: 50%;
+    background: rgba(201,162,75,.15);
+  }
+  .h5-eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,.55);
+  }
+  .h5-headline {
+    font-family: 'Instrument Serif', serif;
+    font-size: clamp(38px, 3.5vw, 56px);
+    font-weight: 400;
+    line-height: 1.15;
+    color: #fff;
+    position: relative;
+    z-index: 1;
+  }
+  .h5-headline em { font-style: italic; color: #c9a24b; }
+  .h5-sub { font-size: 15px; color: rgba(255,255,255,.7); line-height: 1.65; max-width: 380px; position: relative; z-index: 1; }
+  .h5-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 28px;
+    background: #fff;
+    color: #8a1538;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    width: fit-content;
+    position: relative;
+    z-index: 1;
+  }
+  .h5-cta-arrow { font-size: 18px; }
+  .h5-light {
+    background: #fff;
+    padding: 60px 60px 60px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+  }
+  .h5-light-title { font-size: 13px; font-weight: 700; color: #9b9ba4; letter-spacing: .5px; text-transform: uppercase; margin-bottom: 4px; }
+  .h5-service-list { display: flex; flex-direction: column; gap: 12px; }
+  .h5-service-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    border: 1px solid #e8e8ec;
+    border-radius: 12px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: border-color .15s, box-shadow .15s;
+  }
+  .h5-service-item:hover { border-color: #8a1538; box-shadow: 0 2px 12px rgba(138,21,56,.1); }
+  .h5-si-icon { font-size: 24px; flex-shrink: 0; }
+  .h5-si-name { font-size: 14px; font-weight: 600; color: #15151a; }
+  .h5-si-meta { font-size: 12px; color: #6b6b77; margin-top: 2px; }
+  .h5-si-arrow { margin-left: auto; color: #9b9ba4; font-size: 16px; }
+
+  /* ════════════════════════════════════════════
+     OPTION 6 — Process / step hero
+     Shows the 1-2-3 flow as the hero content
+  ════════════════════════════════════════════ */
+  .h6 {
+    background: #fff;
+    padding: 80px 80px 72px;
+  }
+  .h6-inner { max-width: 1100px; margin: 0 auto; }
+  .h6-top {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 60px;
+  }
+  .h6-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #9b9ba4;
+  }
+  .h6-label hr { border: none; border-top: 1px solid #e8e8ec; width: 40px; }
+  .h6-headline {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(32px, 3.5vw, 50px);
+    font-weight: 800;
+    letter-spacing: -.035em;
+    color: #15151a;
+    line-height: 1.1;
+  }
+  .h6-headline em { font-style: normal; color: #8a1538; }
+  .h6-sub { font-size: 16px; color: #6b6b77; }
+  .h6-steps {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr auto 1fr;
+    gap: 0;
+    align-items: start;
+  }
+  .h6-step {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    padding: 32px 24px;
+    border-radius: 16px;
+    border: 1px solid #e8e8ec;
+    background: #fafafb;
+  }
+  .h6-step-num {
+    width: 48px; height: 48px;
+    border-radius: 50%;
+    background: #8a1538;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 800;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .h6-step-icon { font-size: 32px; }
+  .h6-step-title { font-size: 16px; font-weight: 700; color: #15151a; }
+  .h6-step-desc { font-size: 13px; color: #6b6b77; line-height: 1.5; }
+  .h6-arrow {
+    display: flex;
+    align-items: flex-start;
+    padding-top: 48px;
+    color: #c9a24b;
+    font-size: 28px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+  .h6-bottom {
+    text-align: center;
+    margin-top: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  .h6-cta {
+    padding: 15px 40px;
+    background: #8a1538;
+    color: #fff;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(138,21,56,.3);
+  }
+  .h6-micro { font-size: 13px; color: #9b9ba4; }
+
+  /* ════════════════════════════════════════════
+     OPTION 7 — Stacked asymmetric + accent line
+     Left-heavy, modern editorial feel
+  ════════════════════════════════════════════ */
+  .h7 {
+    background: #fff;
+    overflow: hidden;
+    border-bottom: 1px solid #e8e8ec;
+  }
+  .h7-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 72px 80px 0;
+    display: grid;
+    grid-template-columns: 1.1fr .9fr;
+    gap: 40px;
+    align-items: end;
+  }
+  .h7-left {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-bottom: 72px;
+  }
+  .h7-band {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .h7-band-line {
+    width: 32px; height: 3px;
+    background: linear-gradient(90deg, #8a1538, #c9a24b);
+    border-radius: 2px;
+  }
+  .h7-band-text { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #8a1538; }
+  .h7-headline {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(38px, 3.8vw, 60px);
+    font-weight: 900;
+    line-height: 1.0;
+    letter-spacing: -.04em;
+    color: #15151a;
+  }
+  .h7-headline .block2 {
+    display: block;
+    color: #8a1538;
+  }
+  .h7-headline .block3 {
+    display: block;
+    font-weight: 400;
+    font-style: italic;
+    font-family: 'Instrument Serif', serif;
+    font-size: .8em;
+    color: #484852;
+    letter-spacing: -.02em;
+    margin-top: 4px;
+  }
+  .h7-desc { font-size: 15px; color: #6b6b77; line-height: 1.65; max-width: 440px; }
+  .h7-row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+  .h7-cta-primary {
+    padding: 13px 28px;
+    background: #15151a;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .h7-cta-primary:hover { background: #8a1538; }
+  .h7-cta-sec {
+    padding: 13px 20px;
+    border: 1.5px solid #e8e8ec;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #484852;
+    text-decoration: none;
+  }
+  .h7-right {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-bottom: 40px;
+  }
+  .h7-feat-block {
+    background: #fafafb;
+    border: 1px solid #e8e8ec;
+    border-radius: 14px;
+    padding: 20px 22px;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+  }
+  .h7-feat-icon {
+    width: 40px; height: 40px; border-radius: 10px;
+    background: #fff;
+    border: 1px solid #e8e8ec;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+  .h7-feat-title { font-size: 14px; font-weight: 600; color: #15151a; }
+  .h7-feat-desc { font-size: 12px; color: #6b6b77; margin-top: 3px; line-height: 1.4; }
+  .h7-feat-block.featured { background: #fcf2f5; border-color: #f7c2d0; }
+  .h7-feat-block.featured .h7-feat-icon { background: #8a1538; border-color: #8a1538; }
+
+  /* ════════════════════════════════════════════
+     OPTION 8 — Full-bleed top bar + category grid
+     Compact header, large service category tiles
+  ════════════════════════════════════════════ */
+  .h8 { background: #fff; }
+  .h8-top {
+    background: #8a1538;
+    padding: 48px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+  }
+  .h8-left { flex: 1; display: flex; flex-direction: column; gap: 12px; }
+  .h8-label { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: rgba(255,255,255,.5); }
+  .h8-headline {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: clamp(28px, 3vw, 44px);
+    font-weight: 800;
+    letter-spacing: -.03em;
+    line-height: 1.1;
+    color: #fff;
+  }
+  .h8-headline em { font-style: normal; color: #c9a24b; }
+  .h8-sub { font-size: 14px; color: rgba(255,255,255,.65); line-height: 1.6; max-width: 380px; }
+  .h8-right { display: flex; flex-direction: column; gap: 12px; align-items: flex-end; }
+  .h8-cta {
+    padding: 12px 28px;
+    background: #fff;
+    color: #8a1538;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .h8-trust { display: flex; gap: 16px; align-items: center; }
+  .h8-trust-item { font-size: 12px; color: rgba(255,255,255,.65); display: flex; align-items: center; gap: 5px; }
+  .h8-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    border-top: 1px solid #e8e8ec;
+  }
+  .h8-tile {
+    padding: 28px 24px;
+    border-right: 1px solid #e8e8ec;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background .15s;
+  }
+  .h8-tile:last-child { border-right: none; }
+  .h8-tile:hover { background: #fafafb; }
+  .h8-tile-icon { font-size: 28px; }
+  .h8-tile-name { font-size: 14px; font-weight: 600; color: #15151a; }
+  .h8-tile-count { font-size: 12px; color: #6b6b77; }
+  .h8-tile.active { background: #fcf2f5; }
+  .h8-tile.active .h8-tile-name { color: #8a1538; }
+
+  /* ════════════════════════════════════════════
+     Shared nav SVG icons inline helpers
+  ════════════════════════════════════════════ */
+  .icon-check { width:14px; height:14px; color: #22c55e; }
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════
+     SHARED NAV (shown once at top only for reference)
+══════════════════════════════════════════════════ -->
+<nav class="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-mark">P</div>
+    <div class="nav-logo-text">Pro<span>Qatar</span></div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#">Services</a></li>
+    <li><a href="#">Pricing</a></li>
+    <li><a href="#">Track</a></li>
+    <li><a href="#">About</a></li>
+  </ul>
+  <div class="nav-actions">
+    <a href="#" class="btn-ghost">Log in</a>
+    <a href="#" class="btn-primary">Get Started</a>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════════
+     OPTION 1 — Split: text left, visual right
+══════════════════════════════════════════════════ -->
+<div class="option-label">Hero <span>Option 1</span> — Split Layout (Text Left / Cards Right)</div>
+<section class="h1">
+  <div class="h1-left">
+    <div class="h1-eyebrow">Qatar's #1 PRO Services Platform</div>
+    <h1 class="h1-headline">
+      Business compliance,<br>
+      <em>handled for you</em>
+    </h1>
+    <p class="h1-sub">
+      From company formation to visa renewals, ProQatar handles every government service your business needs in Qatar — fast, online, and tracked.
+    </p>
+    <div class="h1-actions">
+      <a href="#" class="cta-main">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        Start for free
+      </a>
+      <a href="#" class="cta-sec">
+        See all services →
+      </a>
+    </div>
+    <div class="h1-trust">
+      <div class="h1-trust-item">
+        <svg class="icon-check" viewBox="0 0 14 14" fill="currentColor"><path d="M12 3L5.5 10 2 6.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        No hidden fees
+      </div>
+      <div class="h1-trust-item">
+        <svg class="icon-check" viewBox="0 0 14 14" fill="currentColor"><path d="M12 3L5.5 10 2 6.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Live status tracking
+      </div>
+      <div class="h1-trust-item">
+        <svg class="icon-check" viewBox="0 0 14 14" fill="currentColor"><path d="M12 3L5.5 10 2 6.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Arabic & English
+      </div>
+    </div>
+  </div>
+  <div class="h1-right">
+    <div class="h1-card-stack">
+      <div class="h1-badge">✓ Submitted in 4 min</div>
+      <div class="h1-card">
+        <div class="h1-card-icon">🏢</div>
+        <div>
+          <div class="h1-card-title">Commercial Registration</div>
+          <div class="h1-card-sub">Ministry of Commerce · 3–5 days</div>
+        </div>
+      </div>
+      <div class="h1-card">
+        <div class="h1-card-icon">🪪</div>
+        <div>
+          <div class="h1-card-title">Residence Permit Renewal</div>
+          <div class="h1-card-sub">Immigration · 7–10 days</div>
+        </div>
+      </div>
+      <div class="h1-card">
+        <div class="h1-card-icon">📄</div>
+        <div>
+          <div class="h1-card-title">Labour Contract Attestation</div>
+          <div class="h1-card-sub">MOCIIP · 2–4 days</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════
+     OPTION 2 — Bold centered, minimal
+══════════════════════════════════════════════════ -->
+<div class="option-label">Hero <span>Option 2</span> — Bold Centered / Minimal</div>
+<section class="h2">
+  <p class="h2-kicker">Qatar PRO Services · Est. 2024</p>
+  <h1 class="h2-headline">
+    Your <em>government</em><br>paperwork, done.
+  </h1>
+  <span class="h2-line"></span>
+  <p class="h2-sub">
+    ProQatar connects you with every government service your business needs in Qatar. Apply online, track progress live, and receive documents delivered to your door.
+  </p>
+  <div class="h2-cta-wrap">
+    <a href="#" class="h2-cta-main">Start your application</a>
+    <a href="#" class="h2-cta-sec">
+      Watch how it works
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.5"/><path d="M6 5l3 2-3 2V5z" fill="currentColor"/></svg>
+    </a>
+  </div>
+  <div class="h2-stats">
+    <div class="h2-stat">
+      <div class="h2-stat-n">116<span>+</span></div>
+      <div class="h2-stat-l">Government services</div>
+    </div>
+    <div class="h2-stat">
+      <div class="h2-stat-n">48<span>h</span></div>
+      <div class="h2-stat-l">Average turnaround</div>
+    </div>
+    <div class="h2-stat">
+      <div class="h2-stat-n">12<span>k</span></div>
+      <div class="h2-stat-l">Applications processed</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════
+     OPTION 3 — Search-first / utility
+══════════════════════════════════════════════════ -->
+<div class="option-label">Hero <span>Option 3</span> — Search-First / Utility</div>
+<section class="h3">
+  <div class="h3-top">
+    <h1 class="h3-headline">
+      Find any <em>Qatar</em> government service
+    </h1>
+    <p class="h3-sub">116 services · instant quotes · live tracking</p>
+  </div>
+  <div class="h3-search">
+    <span class="h3-search-icon">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><circle cx="8" cy="8" r="6" stroke="#6b6b77" stroke-width="1.8"/><path d="M13 13l3 3" stroke="#6b6b77" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </span>
+    <input type="text" placeholder="e.g. CR renewal, residence permit, labour card…" />
+    <button class="h3-search-btn">Search services</button>
+  </div>
+  <div class="h3-chips">
+    <span class="h3-popular">Popular:</span>
+    <a href="#" class="h3-chip"><span class="h3-chip-emoji">🏢</span> CR Renewal</a>
+    <a href="#" class="h3-chip"><span class="h3-chip-emoji">🪪</span> Residence Permit</a>
+    <a href="#" class="h3-chip"><span class="h3-chip-emoji">✈️</span> Entry Visa</a>
+    <a href="#" class="h3-chip"><span class="h3-chip-emoji">📋</span> Company Setup</a>
+    <a href="#" class="h3-chip"><span class="h3-chip-emoji">🛂</span> Work Permit</a>
+    <a href="#" class="h3-chip"><span class="h3-chip-emoji">📄</span> Attestation</a>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════
+     OPTION 4 — Magazine / editorial
+══════════════════════════════════════════════════ -->
+<div class="option-label">Hero <span>Option 4</span> — Magazine / Editorial</div>
+<section class="h4">
+  <div class="h4-inner">
+    <div class="h4-number">116</div>
+    <div class="h4-right">
+      <div class="h4-tag">Qatar Government Services</div>
+      <h1 class="h4-headline">
+        One platform for<br>every business<br>PRO need in Qatar
+      </h1>
+      <p class="h4-sub">
+        Company setup, visa processing, labour contracts, CR renewals — all in one place, online, with real-time progress tracking and bilingual support.
+      </p>
+      <div class="h4-row">
+        <a href="#" class="h4-cta">Get started free →</a>
+        <span class="h4-micro">No credit card required</span>
+      </div>
+      <div class="h4-services">
+        <div class="h4-sv"><span>↗</span> Company Formation</div>
+        <div class="h4-sv"><span>↗</span> Visa &amp; Immigration</div>
+        <div class="h4-sv"><span>↗</span> Labour Services</div>
+        <div class="h4-sv"><span>↗</span> Trade Licences</div>
+        <div class="h4-sv"><span>↗</span> Vehicle Registration</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════
+     OPTION 5 — Half maroon panel split
+══════════════════════════════════════════════════ -->
+<div class="option-label">Hero <span>Option 5</span> — Half Maroon Panel</div>
+<section class="h5">
+  <div class="h5-dark">
+    <span class="h5-eyebrow">Qatar PRO Services Platform</span>
+    <h1 class="h5-headline">
+      Your business,<br>
+      fully <em>compliant</em><br>
+      in Qatar.
+    </h1>
+    <p class="h5-sub">
+      We handle the paperwork with government authorities so you can focus on growing your business. Apply online in minutes.
+    </p>
+    <a href="#" class="h5-cta">
+      Start now <span class="h5-cta-arrow">→</span>
+    </a>
+  </div>
+  <div class="h5-light">
+    <div class="h5-light-title">Most requested services</div>
+    <div class="h5-service-list">
+      <a href="#" class="h5-service-item">
+        <span class="h5-si-icon">🏢</span>
+        <div>
+          <div class="h5-si-name">Commercial Registration</div>
+          <div class="h5-si-meta">Ministry of Commerce · 3–5 days</div>
+        </div>
+        <span class="h5-si-arrow">›</span>
+      </a>
+      <a href="#" class="h5-service-item">
+        <span class="h5-si-icon">🪪</span>
+        <div>
+          <div class="h5-si-name">Residence Permit</div>
+          <div class="h5-si-meta">Immigration Department · 7–10 days</div>
+        </div>
+        <span class="h5-si-arrow">›</span>
+      </a>
+      <a href="#" class="h5-service-item">
+        <span class="h5-si-icon">👷</span>
+        <div>
+          <div class="h5-si-name">Work Permit (New)</div>
+          <div class="h5-si-meta">MOCIIP · 5–7 days</div>
+        </div>
+        <span class="h5-si-arrow">›</span>
+      </a>
+      <a href="#" class="h5-service-item">
+        <span class="h5-si-icon">📋</span>
+        <div>
+          <div class="h5-si-name">Company Setup (WLL/LLC)</div>
+          <div class="h5-si-meta">MoCI · 10–14 days</div>
+        </div>
+        <span class="h5-si-arrow">›</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════
+     OPTION 6 — Process / step hero
+══════════════════════════════════════════════════ -->
+<div class="option-label">Hero <span>Option 6</span> — 3-Step Process Hero</div>
+<section class="h6">
+  <div class="h6-inner">
+    <div class="h6-top">
+      <div class="h6-label">
+        <hr> How ProQatar works <hr>
+      </div>
+      <h1 class="h6-headline">
+        Government services in <em>3 simple steps</em>
+      </h1>
+      <p class="h6-sub">No queues. No confusion. Just results.</p>
+    </div>
+    <div class="h6-steps">
+      <div class="h6-step">
+        <div class="h6-step-num">1</div>
+        <div class="h6-step-icon">🔍</div>
+        <div class="h6-step-title">Pick your service</div>
+        <p class="h6-step-desc">Browse 116 government services. See exactly what documents you need and what it costs — before you commit.</p>
+      </div>
+      <div class="h6-arrow">→</div>
+      <div class="h6-step">
+        <div class="h6-step-num">2</div>
+        <div class="h6-step-icon">📤</div>
+        <div class="h6-step-title">Upload &amp; submit</div>
+        <p class="h6-step-desc">Fill the form, upload documents from your phone or computer. Our team reviews and submits to the right authority.</p>
+      </div>
+      <div class="h6-arrow">→</div>
+      <div class="h6-step">
+        <div class="h6-step-num">3</div>
+        <div class="h6-step-icon">✅</div>
+        <div class="h6-step-title">Track &amp; receive</div>
+        <p class="h6-step-desc">Follow every step live. Your approved documents are delivered to your door or available to download instantly.</p>
+      </div>
+    </div>
+    <div class="h6-bottom">
+      <a href="#" class="h6-cta">Start your first application</a>
+      <p class="h6-micro">Free account · no credit card required</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════
+     OPTION 7 — Stacked asymmetric + accent
+══════════════════════════════════════════════════ -->
+<div class="option-label">Hero <span>Option 7</span> — Asymmetric / Modern</div>
+<section class="h7">
+  <div class="h7-inner">
+    <div class="h7-left">
+      <div class="h7-band">
+        <div class="h7-band-line"></div>
+        <span class="h7-band-text">Qatar PRO Platform</span>
+      </div>
+      <h1 class="h7-headline">
+        Handle every
+        <span class="block2">Qatar government</span>
+        <span class="block3">service from one dashboard</span>
+      </h1>
+      <p class="h7-desc">
+        ProQatar is the professional way to manage CR renewals, visa processing, labour permits, and all your government service requirements in Qatar. Apply, track, and receive — without the queues.
+      </p>
+      <div class="h7-row">
+        <a href="#" class="h7-cta-primary">Create free account</a>
+        <a href="#" class="h7-cta-sec">View all 116 services</a>
+      </div>
+    </div>
+    <div class="h7-right">
+      <div class="h7-feat-block featured">
+        <div class="h7-feat-icon">🏢</div>
+        <div>
+          <div class="h7-feat-title">Company Services</div>
+          <div class="h7-feat-desc">CR renewal, trade licence, MoCI registrations, company formation, Baladiya permits</div>
+        </div>
+      </div>
+      <div class="h7-feat-block">
+        <div class="h7-feat-icon">🛂</div>
+        <div>
+          <div class="h7-feat-title">Visa &amp; Immigration</div>
+          <div class="h7-feat-desc">Residence permits, entry visas, exit permits, NOC letters, family sponsorship</div>
+        </div>
+      </div>
+      <div class="h7-feat-block">
+        <div class="h7-feat-icon">👷</div>
+        <div>
+          <div class="h7-feat-title">Labour &amp; HR</div>
+          <div class="h7-feat-desc">Work permits, contract attestation, labour cards, employee transfers</div>
+        </div>
+      </div>
+      <div class="h7-feat-block">
+        <div class="h7-feat-icon">📄</div>
+        <div>
+          <div class="h7-feat-title">Document Services</div>
+          <div class="h7-feat-desc">Attestation, translation, Ministry of Foreign Affairs certification</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════
+     OPTION 8 — Full-bleed maroon top + category grid
+══════════════════════════════════════════════════ -->
+<div class="option-label">Hero <span>Option 8</span> — Maroon Banner + Service Category Grid</div>
+<section class="h8">
+  <div class="h8-top">
+    <div class="h8-left">
+      <span class="h8-label">Qatar's PRO Services Platform</span>
+      <h1 class="h8-headline">
+        Every government service<br>your business needs. <em>Online.</em>
+      </h1>
+      <p class="h8-sub">
+        From company registration to visa renewals — apply online, track live, and receive approved documents without visiting a government office.
+      </p>
+    </div>
+    <div class="h8-right">
+      <a href="#" class="h8-cta">Start free →</a>
+      <div class="h8-trust">
+        <span class="h8-trust-item">✓ 116 services</span>
+        <span class="h8-trust-item">✓ Live tracking</span>
+        <span class="h8-trust-item">✓ AR &amp; EN</span>
+      </div>
+    </div>
+  </div>
+  <div class="h8-grid">
+    <a href="#" class="h8-tile active">
+      <span class="h8-tile-icon">🏢</span>
+      <div class="h8-tile-name">Company</div>
+      <div class="h8-tile-count">28 services</div>
+    </a>
+    <a href="#" class="h8-tile">
+      <span class="h8-tile-icon">🛂</span>
+      <div class="h8-tile-name">Visas</div>
+      <div class="h8-tile-count">24 services</div>
+    </a>
+    <a href="#" class="h8-tile">
+      <span class="h8-tile-icon">👷</span>
+      <div class="h8-tile-name">Labour</div>
+      <div class="h8-tile-count">18 services</div>
+    </a>
+    <a href="#" class="h8-tile">
+      <span class="h8-tile-icon">🚗</span>
+      <div class="h8-tile-name">Vehicle</div>
+      <div class="h8-tile-count">12 services</div>
+    </a>
+    <a href="#" class="h8-tile">
+      <span class="h8-tile-icon">📄</span>
+      <div class="h8-tile-name">Documents</div>
+      <div class="h8-tile-count">34 services</div>
+    </a>
+  </div>
+</section>
+
+<div style="height:40px;background:#e0e0e0;display:flex;align-items:center;justify-content:center;font-size:12px;color:#888;font-family:'Inter',sans-serif;letter-spacing:.5px;text-transform:uppercase;">— End of hero options —</div>
+
+</body>
+</html>

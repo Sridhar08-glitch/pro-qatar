@@ -1,0 +1,36 @@
+version: "3.9"
+
+# Production overrides — use with:
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+
+volumes:
+  nginx_certs:
+
+services:
+  db:
+    restart: unless-stopped
+
+  backend:
+    restart: unless-stopped
+    # Remove host port exposure in prod; nginx proxies instead
+    ports: []
+
+  web:
+    restart: unless-stopped
+    # Remove host port exposure in prod; nginx proxies instead
+    ports: []
+
+  nginx:
+    image: nginx:alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - nginx_certs:/etc/nginx/certs
+    depends_on:
+      - backend
+      - web
+    networks:
+      - proqatar

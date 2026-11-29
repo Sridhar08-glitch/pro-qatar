@@ -2792,6 +2792,14 @@
         "flat": "No change",
         "period": "{days} days"
       }
+    },
+    "shortcuts": {
+      "title": "Keyboard shortcuts",
+      "sub": "Press a key outside of a text field to trigger the action.",
+      "close": "Close",
+      "palette": "Search everything (command palette)",
+      "newRequest": "New request",
+      "shortcutsGroup": "Shortcuts"
     }
   },
   "personal": {
